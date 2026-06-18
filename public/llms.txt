@@ -10,8 +10,9 @@ VapeShopAus is a free directory of vape shops across Australia. We list over 100
 
 - `/` — Homepage with search, featured shops, popular cities, categories, and brands
 - `/vape-shop-in-{city}` — Location pages for each Australian city and suburb (257 pages)
-- `/shop/{slug}` — Individual shop detail pages with reviews, hours, brands, and map links (105 pages)
-- `/brand/{slug}` — Brand pages with product info and stockist shops (20 brands)
+- `/shop/{slug}` — Individual shop detail pages with reviews, hours, brands, and map links (109 pages)
+- `/brand/{slug}` — Brand pages with product info and stockist shops (21 brands)
+- `/brand/{brand}-in-{location}` — Brand + location combo pages for SEO (720+ pages)
 - `/category/{slug}` — Product category pages with related shops and brands (7 categories)
 - `/blog` — Blog index with vaping guides, brand reviews, and Australian vaping news
 - `/blog/{slug}` — Individual blog articles (12 articles)
@@ -42,17 +43,17 @@ Sydney, Melbourne, Brisbane, Perth, Adelaide, Gold Coast, Canberra, Hobart, Darw
 - Coils & Tanks
 
 ## Brands Listed
-IGET, HQD, Elf Bar, Vaporesso, SMOK, GeekVape, Uwell, Voopoo, Aspire, Innokin, Lost Vape, RELX, GunnPod, Naked 100, Nasty Juice, Freemax, WAKA, OXVA, ZQ, Dotmod
+IGET, Alibarbar, HQD, Elf Bar, Vaporesso, SMOK, GeekVape, Uwell, Voopoo, Aspire, Innokin, Lost Vape, RELX, GunnPod, Naked 100, Nasty Juice, Freemax, WAKA, OXVA, ZQ, Dotmod
 
 ## Contact
 - Primary contact: Facebook Messenger (https://m.me/vapeshopaus)
-- Website: https://www.vapeshopaus.com.au
+- Website: https://au.vape-shop-near-me.com
 
 ## Technical Details
 - Built with Astro (static site generation)
 - Hosted on Cloudflare Pages
-- Schema.org JSON-LD markup on all pages (LocalBusiness, FAQPage, BreadcrumbList, BlogPosting, WebSite)
-- XML Sitemap: https://www.vapeshopaus.com.au/sitemap-index.xml
+- Schema.org JSON-LD markup on all pages (LocalBusiness, FAQPage, BreadcrumbList, BlogPosting, WebSite, Organization, AboutPage)
+- XML Sitemap: https://au.vape-shop-near-me.com/sitemap-index.xml
 
 ## Content Licensing
-All content on VapeShopAus is original. Shop data is sourced from publicly available information. Reviews are user-generated content.
+All content on VapeShopAus is original. Shop data is sourced from publicly available information including Google Local. Reviews are user-generated content.

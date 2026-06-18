@@ -2,18 +2,43 @@ import type { Shop, Review, BlogPost } from '../data/types';
 import { SITE_URL, SITE_NAME } from './seo';
 
 export function websiteSchema() {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name: SITE_NAME,
-    url: SITE_URL,
-    description: 'Find the best vape shops near you in Australia. Browse verified stores, read reviews, and compare ratings.',
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: `${SITE_URL}/vape-shop-in-{search_term_string}`,
-      'query-input': 'required name=search_term_string',
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: SITE_NAME,
+      url: SITE_URL,
+      description: 'Find the best vape shops near you in Australia. Browse verified stores, read reviews, and compare ratings across 250+ locations.',
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: `${SITE_URL}/vape-shop-in-{search_term_string}`,
+        'query-input': 'required name=search_term_string',
+      },
     },
-  };
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: `${SITE_URL}/favicon.svg`,
+      description: 'VapeShopAus is Australia\'s most comprehensive vape shop directory, helping vapers find verified stores, read reviews, and discover top brands across all states and territories.',
+      foundingDate: '2024',
+      areaServed: {
+        '@type': 'Country',
+        name: 'Australia',
+      },
+      sameAs: [
+        'https://www.facebook.com/vapeshopaus',
+        'https://m.me/vapeshopaus',
+      ],
+      contactPoint: {
+        '@type': 'ContactPoint',
+        contactType: 'customer service',
+        url: 'https://m.me/vapeshopaus',
+        availableLanguage: 'English',
+      },
+    },
+  ];
 }
 
 export function localBusinessSchema(shop: Shop, reviews: Review[]) {

@@ -1,5 +1,5 @@
 const SITE_NAME = 'VapeShopAus';
-const SITE_URL = 'https://www.vapeshopaus.com.au';
+const SITE_URL = 'https://au.vape-shop-near-me.com';
 
 export { SITE_NAME, SITE_URL };
 

@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://www.vapeshopaus.com.au',
+  site: 'https://au.vape-shop-near-me.com',
   output: 'static',
   integrations: [sitemap()],
   vite: {
