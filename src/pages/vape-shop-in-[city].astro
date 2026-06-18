@@ -203,6 +203,26 @@ const schema = locationShops.length > 0
       </div>
     </section>
 
+    <!-- Find by Brand in This Location -->
+    <section class="mt-12">
+      <h2 class="font-heading font-bold text-xl text-text-primary mb-4">
+        Find Vapes by Brand in {location.name}
+      </h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+        {brands.slice(0, 12).map((brand) => (
+          <a
+            href={`/brand/${brand.slug}/${location.slug}`}
+            class="flex items-center gap-2 bg-white border border-border rounded-lg px-4 py-3 hover:shadow-md hover:border-primary/30 transition-all text-sm"
+          >
+            <div class="w-8 h-8 bg-bg-light rounded-full flex items-center justify-center flex-shrink-0">
+              <span class="font-heading font-bold text-primary text-xs">{brand.name.charAt(0)}</span>
+            </div>
+            <span class="text-text-primary font-semibold">{brand.name}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
     <!-- FAQ -->
     <FAQ faqs={faqs} />
   </div>

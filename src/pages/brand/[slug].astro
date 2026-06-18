@@ -8,6 +8,7 @@ import { generatePageTitle } from '../../utils/seo';
 import { brands } from '../../data/brands';
 import { shops } from '../../data/shops';
 import { categories, getCategoryBySlug } from '../../data/categories';
+import { getAllCities } from '../../data/locations';
 import type { Brand } from '../../data/types';
 
 export function getStaticPaths() {
@@ -122,6 +123,27 @@ const faqs = [
     </section>
 
     <MessengerCTA variant="banner" text={`Need Help Finding ${brand.name}? Message Us`} />
+
+    <!-- Find Brand by City -->
+    <section class="mb-10 mt-10">
+      <h2 class="font-heading font-bold text-2xl text-text-primary mb-6">
+        Find {brand.name} by City
+      </h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+        {getAllCities().slice(0, 20).map(city => (
+          <a
+            href={`/brand/${brand.slug}/${city.slug}`}
+            class="flex items-center gap-2 bg-white border border-border rounded-lg px-4 py-3 hover:shadow-md hover:border-primary/30 transition-all text-sm"
+          >
+            <svg class="w-4 h-4 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span class="text-text-primary font-semibold">{city.name}</span>
+          </a>
+        ))}
+      </div>
+    </section>
 
     <FAQ faqs={faqs} />
   </div>

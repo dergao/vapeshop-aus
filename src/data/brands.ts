@@ -461,6 +461,29 @@ Purchasing Dotmod products in Australia is primarily through specialist vape ret
     origin: 'United States',
     website: 'https://www.dotmod.com',
   },
+  {
+    name: 'Alibarbar',
+    slug: 'alibarbar',
+    logo: '/images/brands/alibarbar.png',
+    description: 'Alibarbar is a fast-growing disposable vape brand making waves in the Australian market with high puff counts, vibrant flavours, and eye-catching designs that appeal to a new generation of vapers.',
+    longDescription: `Alibarbar has rapidly established itself as one of the most exciting new disposable vape brands available in Australia. With bold packaging, impressive puff counts, and a flavour lineup that reads like a tropical cocktail menu, Alibarbar has captured the attention of Australian vapers looking for something fresh and different.
+
+The Alibarbar range is built around the concept of maximum enjoyment with zero maintenance. Each device comes pre-filled and pre-charged, ready to use straight out of the box. The brand's flagship models deliver between 5000 and 10000 puffs, putting them among the longest-lasting disposables available on the Australian market. A rechargeable USB-C port ensures you get every last puff from the generous e-liquid capacity.
+
+Australian vape shops have been quick to add Alibarbar to their shelves, driven by strong customer demand and eye-catching shelf appeal. The brand's distinctive packaging stands out in crowded vape shop displays, and the competitive pricing makes it an easy recommendation for shop staff looking to introduce customers to a reliable disposable option. Typical pricing in Australia ranges from $18 to $40 depending on the model and puff count.
+
+What truly sets Alibarbar apart is the flavour experience. The brand invests heavily in flavour development, resulting in profiles that taste authentic rather than artificial. From creamy dessert blends to crisp fruit combinations and refreshing ice options, every flavour in the Alibarbar range has been fine-tuned for the Australian palate. Best-sellers include Mango Ice, Grape Burst, Strawberry Watermelon, and the unique Blue Razz Lemonade.
+
+Alibarbar products are available at vape shops across Sydney, Melbourne, Brisbane, Perth, Adelaide, Gold Coast, and other Australian cities. Online vape retailers are also rapidly expanding their Alibarbar inventory to meet growing demand. For Australian vapers who want a disposable vape that combines generous capacity, bold flavours, and great value, Alibarbar is quickly becoming the brand to beat.`,
+    productTypes: ['disposable-vapes'],
+    popularProducts: [
+      { name: 'Alibarbar 5000', puffs: '5000', description: 'Compact disposable vape with mesh coil technology, delivering rich flavour across 5000 puffs with a rechargeable battery.' },
+      { name: 'Alibarbar 8000', puffs: '8000', description: 'High-capacity disposable with an ergonomic design, adjustable airflow, and USB-C charging for extended use.' },
+      { name: 'Alibarbar 10000', puffs: '10000', description: 'Ultra-high capacity disposable vape with dual mesh coil system, massive e-liquid reservoir, and the longest battery life in the range.' },
+      { name: 'Alibarbar Ice Series', puffs: '6000', description: 'Menthol-infused disposable range featuring extra-cool ice flavours including Mint Ice, Watermelon Ice, and Lychee Ice.' },
+    ],
+    origin: 'China',
+  },
 ];
 
 /**
