@@ -1,0 +1,99 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import { generatePageTitle } from '../utils/seo';
+
+const title = generatePageTitle('Privacy Policy');
+const description = 'Privacy Policy for VapeShopAus. Learn how we collect, use, and protect your personal information when you use our Australian vape shop directory.';
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8">
+    <Breadcrumb items={[{ name: 'Privacy Policy', url: '/privacy-policy' }]} />
+
+    <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-text-primary mb-6">Privacy Policy</h1>
+    <p class="text-sm text-text-muted mb-8">Last updated: June 2026</p>
+
+    <div class="prose prose-lg max-w-none text-text-secondary space-y-6">
+      <section>
+        <h2 class="font-heading text-text-primary">1. Introduction</h2>
+        <p>VapeShopAus ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website vapeshopaus.com.au (the "Site"). Please read this privacy policy carefully. By using the Site, you consent to the data practices described in this statement.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">2. Information We Collect</h2>
+        <h3 class="font-heading text-text-primary text-lg">Automatically Collected Information</h3>
+        <p>When you visit our Site, we may automatically collect certain information about your device, including:</p>
+        <ul>
+          <li>Browser type and version</li>
+          <li>Operating system</li>
+          <li>IP address (anonymised)</li>
+          <li>Pages visited and time spent on pages</li>
+          <li>Referring website address</li>
+          <li>Geographic location (country/city level)</li>
+        </ul>
+        <h3 class="font-heading text-text-primary text-lg">Information You Provide</h3>
+        <p>We may collect information you voluntarily provide when you contact us through Facebook Messenger or other communication channels, such as your name and message content.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">3. How We Use Your Information</h2>
+        <p>We use the information we collect to:</p>
+        <ul>
+          <li>Operate and maintain our website</li>
+          <li>Improve user experience and website performance</li>
+          <li>Respond to your inquiries and provide customer support</li>
+          <li>Analyse website usage trends and patterns</li>
+          <li>Comply with legal obligations</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">4. Cookies and Tracking Technologies</h2>
+        <p>We use cookies and similar tracking technologies to track activity on our Site. Cookies are small data files placed on your device. You can set your browser to refuse all cookies or to indicate when a cookie is being sent. However, some features of the Site may not function properly without cookies.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">5. Third-Party Services</h2>
+        <p>We may use third-party services that collect, monitor, and analyse data, including:</p>
+        <ul>
+          <li>Google Analytics — for website analytics</li>
+          <li>Facebook Messenger — for customer communication</li>
+          <li>Cloudflare — for website hosting and security</li>
+        </ul>
+        <p>These third-party service providers have their own privacy policies addressing how they use your information.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">6. Data Security</h2>
+        <p>We implement appropriate technical and organisational security measures to protect your personal information. However, no method of transmission over the Internet or electronic storage is 100% secure, and we cannot guarantee absolute security.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">7. Your Rights Under Australian Privacy Law</h2>
+        <p>Under the Australian Privacy Act 1988 and the Australian Privacy Principles (APPs), you have the right to:</p>
+        <ul>
+          <li>Access your personal information held by us</li>
+          <li>Request correction of inaccurate information</li>
+          <li>Make a complaint about our handling of your information</li>
+        </ul>
+        <p>To exercise these rights, please contact us via Facebook Messenger or email.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">8. Children's Privacy</h2>
+        <p>Our Site is not intended for individuals under the age of 18. We do not knowingly collect personal information from children under 18. If we become aware that we have collected personal information from a child under 18, we will take steps to delete that information.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">9. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date. You are advised to review this Privacy Policy periodically for any changes.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">10. Contact Us</h2>
+        <p>If you have questions about this Privacy Policy, please contact us via Facebook Messenger at <a href="https://m.me/vapeshopaus" target="_blank" rel="noopener noreferrer" class="text-link hover:text-link-hover">m.me/vapeshopaus</a>.</p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>

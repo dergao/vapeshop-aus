@@ -1,0 +1,21 @@
+---
+import type { Category } from '../data/types';
+
+interface Props {
+  category: Category;
+  shopCount?: number;
+}
+
+const { category, shopCount } = Astro.props;
+---
+
+<a href={`/category/${category.slug}`} class="group block bg-white border border-border rounded-lg p-5 hover:shadow-lg hover:border-primary/30 transition-all duration-200 text-center">
+  <div class="text-4xl mb-3">{category.icon}</div>
+  <h3 class="font-heading font-bold text-sm text-text-primary group-hover:text-primary transition-colors">
+    {category.name}
+  </h3>
+  <p class="mt-1 text-xs text-text-muted line-clamp-2">{category.description}</p>
+  {shopCount !== undefined && shopCount > 0 && (
+    <span class="mt-2 inline-block text-xs font-semibold text-primary">{shopCount} shops</span>
+  )}
+</a>

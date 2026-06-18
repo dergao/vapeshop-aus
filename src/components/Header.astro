@@ -1,0 +1,56 @@
+---
+const navLinks = [
+  { label: 'Browse Cities', href: '/#cities' },
+  { label: 'Brands', href: '/#brands' },
+  { label: 'Categories', href: '/#categories' },
+  { label: 'Blog', href: '/blog' },
+];
+---
+
+<header class="bg-primary shadow-md sticky top-0 z-40">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="flex items-center justify-between h-16">
+      <a href="/" class="flex items-center gap-2 text-white font-heading font-extrabold text-xl tracking-tight">
+        <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+        VapeShopAus
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6">
+        {navLinks.map((link) => (
+          <a href={link.href} class="text-white/90 hover:text-white text-sm font-semibold transition-colors">
+            {link.label}
+          </a>
+        ))}
+      </nav>
+
+      <button
+        id="mobile-menu-btn"
+        class="md:hidden text-white p-2"
+        aria-label="Open menu"
+      >
+        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="hidden md:hidden bg-primary-dark border-t border-white/10">
+    <nav class="px-4 py-3 space-y-2">
+      {navLinks.map((link) => (
+        <a href={link.href} class="block text-white/90 hover:text-white py-2 text-sm font-semibold">
+          {link.label}
+        </a>
+      ))}
+    </nav>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  btn?.addEventListener('click', () => menu?.classList.toggle('hidden'));
+</script>

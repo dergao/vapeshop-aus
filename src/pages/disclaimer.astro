@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import { generatePageTitle } from '../utils/seo';
+
+const title = generatePageTitle('Disclaimer');
+const description = 'Legal disclaimer for VapeShopAus. Important information about vaping regulations in Australia, health warnings, and our directory service limitations.';
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8">
+    <Breadcrumb items={[{ name: 'Disclaimer', url: '/disclaimer' }]} />
+
+    <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-text-primary mb-6">Disclaimer</h1>
+    <p class="text-sm text-text-muted mb-8">Last updated: June 2026</p>
+
+    <div class="prose prose-lg max-w-none text-text-secondary space-y-6">
+      <section>
+        <h2 class="font-heading text-text-primary">Directory Service Disclaimer</h2>
+        <p>VapeShopAus is a directory and information service only. We do not sell, distribute, or supply any vaping products, e-liquids, nicotine products, or related accessories. All product purchases are made directly between consumers and the individual vape shops listed on our platform.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">Health Warning</h2>
+        <p><strong>WARNING:</strong> Vaping products may contain nicotine, which is an addictive substance. Vaping products are not risk-free and are intended for use by existing adult smokers only. If you do not smoke, do not vape. Keep all vaping products away from children and pets.</p>
+        <p>If you have health concerns about vaping, please consult your healthcare provider or contact the Quitline on <strong>13 7848</strong>.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">Australian Vaping Regulations</h2>
+        <p>Vaping laws in Australia are subject to change. As of 2024, the Australian Government has implemented significant reforms to vaping regulation through the Therapeutic Goods Administration (TGA). Key points include:</p>
+        <ul>
+          <li>Nicotine vaping products are regulated as therapeutic goods</li>
+          <li>Pharmacy-only supply requirements may apply in your state or territory</li>
+          <li>Import restrictions apply to vaping products</li>
+          <li>Regulations vary between states and territories</li>
+        </ul>
+        <p>VapeShopAus does not provide legal advice. We strongly recommend checking the latest regulations from the <a href="https://www.tga.gov.au" target="_blank" rel="noopener noreferrer" class="text-link hover:text-link-hover">TGA website</a> and your relevant state or territory health department before purchasing vaping products.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">Accuracy of Listings</h2>
+        <p>While we make every effort to ensure the accuracy of our listings, VapeShopAus does not guarantee that all information displayed is complete, accurate, or current. Business details including operating hours, product availability, pricing, and contact information may change at any time. We recommend contacting shops directly to verify details.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">Reviews and Ratings</h2>
+        <p>Customer reviews and ratings displayed on VapeShopAus represent the opinions of individual reviewers and do not necessarily reflect the views of VapeShopAus. We are not responsible for the accuracy or content of user-submitted reviews.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">Age Verification</h2>
+        <p>You must be 18 years or older to access this website. By using VapeShopAus, you confirm that you are of legal age to view vaping-related content in your jurisdiction. Vaping products should only be used by adults.</p>
+      </section>
+
+      <section>
+        <h2 class="font-heading text-text-primary">Contact</h2>
+        <p>If you have questions about this disclaimer, please contact us via Facebook Messenger at <a href="https://m.me/vapeshopaus" target="_blank" rel="noopener noreferrer" class="text-link hover:text-link-hover">m.me/vapeshopaus</a>.</p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>

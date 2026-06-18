@@ -1,0 +1,169 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchBar from '../components/SearchBar.astro';
+import ShopCard from '../components/ShopCard.astro';
+import BrandCard from '../components/BrandCard.astro';
+import CategoryCard from '../components/CategoryCard.astro';
+import MessengerCTA from '../components/MessengerCTA.astro';
+import { generatePageTitle } from '../utils/seo';
+import { websiteSchema } from '../utils/schema';
+import { getAllCities } from '../data/locations';
+import { shops } from '../data/shops';
+import { brands } from '../data/brands';
+import { categories } from '../data/categories';
+
+const title = generatePageTitle('Find Vape Shops Near Me in Australia', 'Best Vape Shop Directory 2026');
+const description = 'Find the best vape shops near you in Australia. Browse verified stores in Sydney, Melbourne, Brisbane, Perth, Adelaide and all Australian cities. Read reviews, compare ratings, and discover top vape brands.';
+
+const cities = getAllCities().sort((a, b) => (b.population || 0) - (a.population || 0)).slice(0, 12);
+const featuredShops = shops.filter(s => s.featured).slice(0, 6);
+const topShops = featuredShops.length > 0 ? featuredShops : shops.sort((a, b) => b.rating - a.rating).slice(0, 6);
+const schema = websiteSchema();
+---
+
+<BaseLayout title={title} description={description} schema={schema}>
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-primary to-primary-dark text-white py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 text-center">
+      <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl leading-tight mb-4">
+        Find the Best <span class="text-yellow-300">Vape Shops</span> Near You in Australia
+      </h1>
+      <p class="text-lg sm:text-xl text-white/80 max-w-2xl mx-auto mb-8">
+        Australia's #1 vape shop directory. Browse verified stores, read reviews, compare ratings, and discover top brands across every city and suburb.
+      </p>
+      <div class="flex justify-center mb-8">
+        <SearchBar size="lg" />
+      </div>
+      <div class="flex justify-center">
+        <MessengerCTA variant="hero" text="Need Help? Chat with Us" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Cities -->
+  <section id="cities" class="py-14 bg-bg-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-text-primary text-center mb-2">
+        Find Vape Shops by City
+      </h2>
+      <p class="text-text-secondary text-center mb-8 max-w-xl mx-auto">
+        Browse vape shops across Australia's major cities and suburbs. Click a city to see all verified stores in your area.
+      </p>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+        {cities.map((city) => {
+          const cityShopCount = shops.filter(s => s.city === city.slug || s.suburb === city.slug).length;
+          return (
+            <a
+              href={`/vape-shop-in-${city.slug}`}
+              class="group bg-white border border-border rounded-lg p-4 hover:shadow-lg hover:border-primary/30 transition-all duration-200 text-center"
+            >
+              <h3 class="font-heading font-bold text-base text-text-primary group-hover:text-primary transition-colors">
+                {city.name}
+              </h3>
+              <p class="text-xs text-text-muted mt-1">{city.state}</p>
+              {cityShopCount > 0 && (
+                <span class="text-xs font-semibold text-primary mt-1 inline-block">{cityShopCount} shops</span>
+              )}
+            </a>
+          );
+        })}
+      </div>
+      <div class="text-center mt-6">
+        <a href="/vape-shop-in-sydney" class="text-link hover:text-link-hover font-semibold text-sm">
+          View All Locations →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Shops -->
+  <section class="py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-text-primary text-center mb-2">
+        Top-Rated Vape Shops in Australia
+      </h2>
+      <p class="text-text-secondary text-center mb-8 max-w-xl mx-auto">
+        Discover the highest-rated vape shops chosen by the Australian vaping community.
+      </p>
+      <div class="grid gap-4 md:grid-cols-2">
+        {topShops.map((shop, i) => (
+          <ShopCard shop={shop} rank={i + 1} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section id="categories" class="py-14 bg-bg-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-text-primary text-center mb-2">
+        Browse by Product Category
+      </h2>
+      <p class="text-text-secondary text-center mb-8 max-w-xl mx-auto">
+        Looking for a specific type of vape product? Browse shops by category to find exactly what you need.
+      </p>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+        {categories.map((cat) => {
+          const catShopCount = shops.filter(s => s.productTypes.includes(cat.slug)).length;
+          return <CategoryCard category={cat} shopCount={catShopCount} />;
+        })}
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands -->
+  <section id="brands" class="py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-text-primary text-center mb-2">
+        Popular Vape Brands in Australia
+      </h2>
+      <p class="text-text-secondary text-center mb-8 max-w-xl mx-auto">
+        Explore the most popular vape brands available at Australian vape shops. Click a brand to learn more and find stockists.
+      </p>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+        {brands.slice(0, 10).map((brand) => (
+          <BrandCard brand={brand} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO Content -->
+  <section class="py-14 bg-bg-light">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <h2 class="font-heading font-extrabold text-2xl text-text-primary mb-4">
+        Your Guide to Finding the Best Vape Shops in Australia
+      </h2>
+      <div class="prose max-w-none text-text-secondary text-sm leading-relaxed space-y-4">
+        <p>
+          Looking for a vape shop near you? VapeShopAus is Australia's most comprehensive vape shop directory, helping thousands of vapers across the country find trusted local stores. Whether you're in Sydney, Melbourne, Brisbane, Perth, Adelaide, or any other Australian city, our directory makes it easy to discover the best vape shops in your area.
+        </p>
+        <p>
+          Our directory features detailed listings for vape shops across all Australian states and territories, including New South Wales, Victoria, Queensland, Western Australia, South Australia, Tasmania, the Australian Capital Territory, and the Northern Territory. Each listing includes customer reviews, star ratings, product information, brands carried, opening hours, and contact details.
+        </p>
+        <p>
+          Australian vape shops carry a wide range of products from leading brands including IGET, HQD, Elf Bar, Vaporesso, SMOK, GeekVape, Uwell, and many more. Whether you're looking for disposable vapes, pod systems, vape mods, e-liquids, or accessories, you'll find shops that stock exactly what you need. Our brand pages provide detailed information about each manufacturer, including popular products, pricing guides, and which shops carry their products.
+        </p>
+        <p>
+          Finding the right vape shop is about more than just proximity. That's why we include verified customer reviews and ratings to help you choose shops with the best product quality, customer service, and pricing. Our FAQ sections on city and suburb pages answer common questions about vaping in specific areas, including local availability and popular brands.
+        </p>
+        <p>
+          Need personalised help? Our team is available via Facebook Messenger to recommend vape shops based on your location and preferences. Whether you're a beginner looking for your first starter kit or an experienced vaper searching for a specific mod, we're here to help you find the perfect shop.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="py-12 bg-primary text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <h2 class="font-heading font-extrabold text-2xl sm:text-3xl mb-3">
+        Can't Find What You're Looking For?
+      </h2>
+      <p class="text-white/80 mb-6 max-w-lg mx-auto">
+        Message us on Facebook and our team will help you find the best vape shop near you with personalised recommendations.
+      </p>
+      <MessengerCTA variant="hero" text="Chat with Us on Messenger" />
+    </div>
+  </section>
+</BaseLayout>

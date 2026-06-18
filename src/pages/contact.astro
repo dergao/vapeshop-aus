@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import MessengerCTA from '../components/MessengerCTA.astro';
+import { generatePageTitle } from '../utils/seo';
+
+const title = generatePageTitle('Contact Us');
+const description = 'Get in touch with VapeShopAus. Contact our team via Facebook Messenger for help finding the best vape shops near you in Australia.';
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8">
+    <Breadcrumb items={[{ name: 'Contact Us', url: '/contact' }]} />
+
+    <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-text-primary mb-6">Contact Us</h1>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <p class="text-text-secondary mb-6">
+          Have questions about finding a vape shop near you? Need help choosing the right vape products? Our friendly team is here to help. Reach out to us via Facebook Messenger for fast, personalised assistance.
+        </p>
+
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 bg-messenger/10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-messenger" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.434 5.503 3.678 7.2V22l3.455-1.9c.92.256 1.894.393 2.867.393 5.523 0 10-4.145 10-9.243S17.523 2 12 2zm1.06 12.446l-2.55-2.724-4.98 2.724 5.476-5.81 2.613 2.724 4.917-2.724-5.476 5.81z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-heading font-bold text-text-primary">Facebook Messenger</h3>
+              <p class="text-sm text-text-secondary">Our primary contact channel. Get instant replies!</p>
+              <a href="https://m.me/vapeshopaus" target="_blank" rel="noopener noreferrer" class="text-sm text-link hover:text-link-hover font-semibold">m.me/vapeshopaus</a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-heading font-bold text-text-primary">Response Time</h3>
+              <p class="text-sm text-text-secondary">We typically respond within 1-2 hours during business hours (9am - 6pm AEST).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8">
+          <h2 class="font-heading font-bold text-xl text-text-primary mb-4">How Can We Help?</h2>
+          <ul class="space-y-2 text-sm text-text-secondary">
+            <li class="flex items-center gap-2">
+              <span class="text-success">✓</span>
+              Find the best vape shop in your area
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-success">✓</span>
+              Get brand and product recommendations
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-success">✓</span>
+              Learn about vaping regulations in your state
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-success">✓</span>
+              Report incorrect listing information
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-success">✓</span>
+              Submit your vape shop for listing
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="flex items-start">
+        <MessengerCTA variant="banner" text="Start a Conversation" />
+      </div>
+    </div>
+  </div>
+</BaseLayout>

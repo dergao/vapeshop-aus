@@ -1,0 +1,122 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import ShopCard from '../../components/ShopCard.astro';
+import BrandCard from '../../components/BrandCard.astro';
+import FAQ from '../../components/FAQ.astro';
+import MessengerCTA from '../../components/MessengerCTA.astro';
+import { generatePageTitle } from '../../utils/seo';
+import { categories } from '../../data/categories';
+import { shops } from '../../data/shops';
+import { brands, getBrandsByCategory } from '../../data/brands';
+import type { Category } from '../../data/types';
+
+export function getStaticPaths() {
+  return categories.map((category) => ({
+    params: { slug: category.slug },
+    props: { category },
+  }));
+}
+
+const { category } = Astro.props;
+
+const categoryShops = shops.filter(s => s.productTypes.includes(category.slug)).sort((a, b) => b.rating - a.rating);
+const categoryBrands = getBrandsByCategory(category.slug);
+const otherCategories = categories.filter(c => c.slug !== category.slug);
+
+const title = generatePageTitle(`Best ${category.name} in Australia`, 'Top Vape Shops');
+const description = `Find the best vape shops for ${category.name.toLowerCase()} in Australia. Browse ${categoryShops.length} stores, compare brands like ${categoryBrands.slice(0, 3).map(b => b.name).join(', ')}, and read reviews.`;
+
+const faqs = [
+  {
+    question: `Where can I buy ${category.name.toLowerCase()} in Australia?`,
+    answer: `Our directory lists ${categoryShops.length > 0 ? categoryShops.length : 'numerous'} vape shops across Australia that sell ${category.name.toLowerCase()}. Browse stores in Sydney, Melbourne, Brisbane, Perth, Adelaide, and other cities to find ${category.name.toLowerCase()} near you.`
+  },
+  {
+    question: `What are the best brands for ${category.name.toLowerCase()}?`,
+    answer: `Popular ${category.name.toLowerCase()} brands in Australia include ${categoryBrands.slice(0, 4).map(b => b.name).join(', ')}. Visit our brand pages to learn more about each manufacturer and find local stockists.`
+  },
+  {
+    question: `How much do ${category.name.toLowerCase()} cost in Australia?`,
+    answer: `Prices for ${category.name.toLowerCase()} vary by brand and retailer. Visit the vape shops listed in our directory to compare current prices. Most Australian vape shops offer competitive pricing.`
+  },
+];
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+    <Breadcrumb items={[
+      { name: 'Categories', url: '/#categories' },
+      { name: category.name, url: `/category/${category.slug}` },
+    ]} />
+
+    <div class="mb-8">
+      <div class="text-5xl mb-4">{category.icon}</div>
+      <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-text-primary mb-3">
+        {category.name} — Vape Shops in Australia
+      </h1>
+      <p class="text-text-secondary text-lg">{category.description}</p>
+    </div>
+
+    <!-- Category Long Description -->
+    <section class="mb-10">
+      <div class="prose max-w-none text-text-secondary leading-relaxed whitespace-pre-line">
+        {category.longDescription}
+      </div>
+    </section>
+
+    <!-- Top Brands for This Category -->
+    {categoryBrands.length > 0 && (
+      <section class="mb-10">
+        <h2 class="font-heading font-bold text-2xl text-text-primary mb-6">
+          Top {category.name} Brands
+        </h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          {categoryBrands.slice(0, 10).map((brand) => (
+            <BrandCard brand={brand} />
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Shops for This Category -->
+    <section class="mb-10">
+      <h2 class="font-heading font-bold text-2xl text-text-primary mb-6">
+        {categoryShops.length > 0
+          ? `Vape Shops for ${category.name} (${categoryShops.length})`
+          : `Find ${category.name} Near You`}
+      </h2>
+      {categoryShops.length > 0 ? (
+        <div class="grid gap-4 md:grid-cols-2">
+          {categoryShops.slice(0, 12).map((shop, i) => (
+            <ShopCard shop={shop} rank={i + 1} />
+          ))}
+        </div>
+      ) : (
+        <div class="bg-bg-light rounded-xl p-8 text-center">
+          <p class="text-text-secondary mb-4">Looking for shops that sell {category.name.toLowerCase()}? Message us!</p>
+          <MessengerCTA variant="inline" text="Get Recommendations" />
+        </div>
+      )}
+    </section>
+
+    <MessengerCTA variant="banner" text={`Need Help? Chat with Us About ${category.name}`} />
+
+    <!-- Related Categories -->
+    {otherCategories.length > 0 && (
+      <section class="mt-10">
+        <h2 class="font-heading font-bold text-xl text-text-primary mb-4">Other Product Categories</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+          {otherCategories.map((cat) => (
+            <a href={`/category/${cat.slug}`} class="flex items-center gap-3 bg-white border border-border rounded-lg p-3 hover:shadow-md transition-all">
+              <span class="text-2xl">{cat.icon}</span>
+              <span class="font-semibold text-sm text-text-primary">{cat.name}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <FAQ faqs={faqs} />
+  </div>
+</BaseLayout>

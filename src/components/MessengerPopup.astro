@@ -1,0 +1,97 @@
+---
+const messengerUrl = 'https://m.me/vapeshopaus';
+---
+
+<div id="messenger-popup" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/50 p-4">
+  <div class="bg-white rounded-xl shadow-2xl max-w-md w-full p-6 relative animate-fade-up">
+    <button
+      id="popup-close"
+      class="absolute top-3 right-3 text-text-muted hover:text-text-primary transition-colors"
+      aria-label="Close"
+    >
+      <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <div class="text-center">
+      <div class="w-16 h-16 bg-messenger/10 rounded-full flex items-center justify-center mx-auto mb-4">
+        <svg class="w-8 h-8 text-messenger" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.434 5.503 3.678 7.2V22l3.455-1.9c.92.256 1.894.393 2.867.393 5.523 0 10-4.145 10-9.243S17.523 2 12 2zm1.06 12.446l-2.55-2.724-4.98 2.724 5.476-5.81 2.613 2.724 4.917-2.724-5.476 5.81z"/>
+        </svg>
+      </div>
+      <h3 class="font-heading font-bold text-xl text-text-primary mb-2">
+        Need Help Finding a Vape Shop?
+      </h3>
+      <p class="text-sm text-text-secondary mb-5">
+        Chat with our team on Messenger to get personalised recommendations for the best vape shops near you in Australia.
+      </p>
+      <a
+        href={messengerUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 bg-messenger hover:bg-messenger-hover text-white px-6 py-3 rounded-lg font-bold text-sm transition-colors"
+      >
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.434 5.503 3.678 7.2V22l3.455-1.9c.92.256 1.894.393 2.867.393 5.523 0 10-4.145 10-9.243S17.523 2 12 2zm1.06 12.446l-2.55-2.724-4.98 2.724 5.476-5.81 2.613 2.724 4.917-2.724-5.476 5.81z"/>
+        </svg>
+        Message Us on Facebook
+      </a>
+      <p class="mt-3 text-xs text-text-muted">Free • Instant Reply • No Spam</p>
+    </div>
+  </div>
+</div>
+
+<style>
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fade-up { animation: fade-up 0.3s ease-out; }
+</style>
+
+<script>
+  const popup = document.getElementById('messenger-popup');
+  const closeBtn = document.getElementById('popup-close');
+
+  if (popup && !localStorage.getItem('popup-dismissed')) {
+    let shown = false;
+
+    const showPopup = () => {
+      if (shown) return;
+      shown = true;
+      popup.classList.remove('hidden');
+      popup.classList.add('flex');
+    };
+
+    const sentinel = document.createElement('div');
+    sentinel.style.position = 'absolute';
+    sentinel.style.top = '50%';
+    sentinel.style.width = '1px';
+    sentinel.style.height = '1px';
+    document.body.appendChild(sentinel);
+
+    const observer = new IntersectionObserver((entries) => {
+      if (!entries[0].isIntersecting) showPopup();
+    });
+    observer.observe(sentinel);
+
+    document.documentElement.addEventListener('mouseleave', (e) => {
+      if (e.clientY <= 0) showPopup();
+    });
+
+    closeBtn?.addEventListener('click', () => {
+      popup.classList.add('hidden');
+      popup.classList.remove('flex');
+      localStorage.setItem('popup-dismissed', '1');
+    });
+
+    popup.addEventListener('click', (e) => {
+      if (e.target === popup) {
+        popup.classList.add('hidden');
+        popup.classList.remove('flex');
+        localStorage.setItem('popup-dismissed', '1');
+      }
+    });
+  }
+</script>

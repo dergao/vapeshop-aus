@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import MessengerCTA from '../components/MessengerCTA.astro';
+import { generatePageTitle } from '../utils/seo';
+
+const title = generatePageTitle('About Us');
+const description = 'Learn about VapeShopAus — Australia\'s trusted vape shop directory. Find the best vape shops near you across Sydney, Melbourne, Brisbane, Perth, and all Australian cities.';
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8">
+    <Breadcrumb items={[{ name: 'About Us', url: '/about' }]} />
+
+    <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-text-primary mb-6">About VapeShopAus</h1>
+
+    <div class="prose prose-lg max-w-none text-text-secondary">
+      <p>
+        Welcome to <strong>VapeShopAus</strong>, Australia's most comprehensive vape shop directory. Our mission is to connect vapers across Australia with the best local vape shops in their area, making it easy to find quality products, trusted brands, and knowledgeable staff.
+      </p>
+
+      <h2 id="how-it-works" class="font-heading text-text-primary">How It Works</h2>
+      <p>
+        Finding a vape shop near you has never been easier. Simply search by your city, suburb, or postcode to discover verified vape shops in your area. Each listing includes detailed information about the store's product range, brands carried, customer reviews, ratings, opening hours, and contact details.
+      </p>
+
+      <h2 class="font-heading text-text-primary">What We Offer</h2>
+      <ul>
+        <li><strong>Comprehensive Coverage</strong> — We list vape shops across all Australian states and territories, from Sydney and Melbourne to regional towns.</li>
+        <li><strong>Verified Reviews</strong> — Read authentic customer reviews to find shops with the best service, product quality, and pricing.</li>
+        <li><strong>Brand Directory</strong> — Explore popular vape brands available in Australia, including IGET, Vaporesso, SMOK, GeekVape, and more.</li>
+        <li><strong>Product Categories</strong> — Browse by product type — disposable vapes, pod systems, vape mods, e-liquids, and accessories.</li>
+        <li><strong>Local SEO Pages</strong> — Dedicated pages for every major city and suburb to help you find vape shops near your exact location.</li>
+      </ul>
+
+      <h2 class="font-heading text-text-primary">Our Commitment</h2>
+      <p>
+        VapeShopAus is committed to providing accurate, up-to-date information about vape shops across Australia. We regularly update our listings to ensure you have access to the latest store information, product availability, and customer feedback.
+      </p>
+      <p>
+        We believe in responsible vaping and encourage all users to be aware of local regulations regarding vaping products in their state or territory. For information about Australian vaping laws, please visit the <a href="https://www.tga.gov.au" target="_blank" rel="noopener noreferrer" class="text-link hover:text-link-hover">Therapeutic Goods Administration (TGA)</a> website.
+      </p>
+
+      <h2 class="font-heading text-text-primary">Get in Touch</h2>
+      <p>
+        Have questions or need help finding a vape shop? Our team is here to help. Reach out to us via Facebook Messenger for personalised recommendations.
+      </p>
+    </div>
+
+    <div class="mt-8">
+      <MessengerCTA variant="banner" text="Message Us for Recommendations" />
+    </div>
+  </div>
+</BaseLayout>

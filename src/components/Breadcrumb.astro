@@ -1,0 +1,28 @@
+---
+import { breadcrumbSchema } from '../utils/schema';
+
+interface Props {
+  items: { name: string; url: string }[];
+}
+
+const { items } = Astro.props;
+const allItems = [{ name: 'Home', url: '/' }, ...items];
+const schema = breadcrumbSchema(allItems);
+---
+
+<nav aria-label="Breadcrumb" class="text-sm text-text-muted mb-4">
+  <ol class="flex flex-wrap items-center gap-1">
+    {allItems.map((item, i) => (
+      <li class="flex items-center gap-1">
+        {i > 0 && <span class="text-text-muted/50">›</span>}
+        {i < allItems.length - 1 ? (
+          <a href={item.url} class="text-link hover:text-link-hover transition-colors">{item.name}</a>
+        ) : (
+          <span class="text-text-primary font-semibold">{item.name}</span>
+        )}
+      </li>
+    ))}
+  </ol>
+</nav>
+
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />

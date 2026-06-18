@@ -1,0 +1,45 @@
+---
+interface Props {
+  variant?: 'inline' | 'hero' | 'banner';
+  text?: string;
+}
+
+const { variant = 'inline', text = 'Chat with us on Messenger' } = Astro.props;
+const messengerUrl = 'https://m.me/vapeshopaus';
+
+const styles = {
+  inline: 'bg-messenger hover:bg-messenger-hover text-white px-5 py-2.5 rounded-lg text-sm',
+  hero: 'bg-white hover:bg-gray-100 text-messenger px-8 py-3.5 rounded-lg text-base shadow-lg',
+  banner: 'bg-messenger hover:bg-messenger-hover text-white px-6 py-3 rounded-lg text-sm',
+};
+---
+
+{variant === 'banner' ? (
+  <div class="bg-messenger/5 border border-messenger/20 rounded-xl p-6 text-center">
+    <h3 class="font-heading font-bold text-lg text-text-primary mb-2">Need Help Finding the Right Vape Shop?</h3>
+    <p class="text-sm text-text-secondary mb-4">Our team can recommend the best vape shops based on your location and preferences.</p>
+    <a
+      href={messengerUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class={`inline-flex items-center gap-2 font-bold transition-colors ${styles[variant]}`}
+    >
+      <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.434 5.503 3.678 7.2V22l3.455-1.9c.92.256 1.894.393 2.867.393 5.523 0 10-4.145 10-9.243S17.523 2 12 2zm1.06 12.446l-2.55-2.724-4.98 2.724 5.476-5.81 2.613 2.724 4.917-2.724-5.476 5.81z"/>
+      </svg>
+      {text}
+    </a>
+  </div>
+) : (
+  <a
+    href={messengerUrl}
+    target="_blank"
+    rel="noopener noreferrer"
+    class={`inline-flex items-center gap-2 font-bold transition-colors ${styles[variant]}`}
+  >
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.434 5.503 3.678 7.2V22l3.455-1.9c.92.256 1.894.393 2.867.393 5.523 0 10-4.145 10-9.243S17.523 2 12 2zm1.06 12.446l-2.55-2.724-4.98 2.724 5.476-5.81 2.613 2.724 4.917-2.724-5.476 5.81z"/>
+    </svg>
+    {text}
+  </a>
+)}

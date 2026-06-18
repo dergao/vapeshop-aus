@@ -1,0 +1,26 @@
+---
+import type { Brand } from '../data/types';
+
+interface Props {
+  brand: Brand;
+}
+
+const { brand } = Astro.props;
+---
+
+<a href={`/brand/${brand.slug}`} class="group block bg-white border border-border rounded-lg p-5 hover:shadow-lg hover:border-primary/30 transition-all duration-200 text-center">
+  <div class="w-16 h-16 mx-auto mb-3 bg-bg-light rounded-full flex items-center justify-center">
+    <span class="text-2xl font-heading font-extrabold text-primary">{brand.name.charAt(0)}</span>
+  </div>
+  <h3 class="font-heading font-bold text-sm text-text-primary group-hover:text-primary transition-colors">
+    {brand.name}
+  </h3>
+  <p class="mt-1 text-xs text-text-muted line-clamp-2">{brand.description}</p>
+  <div class="mt-2 flex flex-wrap justify-center gap-1">
+    {brand.productTypes.slice(0, 2).map((type) => (
+      <span class="text-[10px] bg-bg-light text-text-secondary px-1.5 py-0.5 rounded-full">
+        {type.replace(/-/g, ' ')}
+      </span>
+    ))}
+  </div>
+</a>

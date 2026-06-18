@@ -1,0 +1,209 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import SearchBar from '../components/SearchBar.astro';
+import ShopCard from '../components/ShopCard.astro';
+import BrandCard from '../components/BrandCard.astro';
+import FAQ from '../components/FAQ.astro';
+import MessengerCTA from '../components/MessengerCTA.astro';
+import { generatePageTitle } from '../utils/seo';
+import { itemListSchema } from '../utils/schema';
+import { getStateFullName } from '../utils/helpers';
+import { locations, states, getLocationBySlug, getSuburbsByCity, getCitiesByState, getStateByAbbr } from '../data/locations';
+import { shops } from '../data/shops';
+import { brands, getBrandBySlug } from '../data/brands';
+import type { Location } from '../data/types';
+
+export function getStaticPaths() {
+  return locations.filter(l => l.type === 'city' || l.type === 'suburb').map((location) => ({
+    params: { city: location.slug },
+    props: { location },
+  }));
+}
+
+interface Props {
+  location: Location;
+}
+
+const { location } = Astro.props;
+const stateName = getStateFullName(location.state);
+const parentCity = location.parentCity ? getLocationBySlug(location.parentCity) : undefined;
+
+const locationShops = shops.filter(s =>
+  s.city === location.slug || s.suburb === location.slug ||
+  (location.type === 'city' && s.city === location.slug)
+).sort((a, b) => b.rating - a.rating);
+
+const suburbs = location.type === 'city' ? getSuburbsByCity(location.slug) : [];
+const nearbyCities = getCitiesByState(location.state)
+  .filter(c => c.slug !== location.slug && c.slug !== location.parentCity)
+  .slice(0, 8);
+
+const shopBrands = [...new Set(locationShops.flatMap(s => s.brands))];
+const brandObjects = shopBrands.map(b => getBrandBySlug(b)).filter(Boolean).slice(0, 6);
+
+const title = generatePageTitle(
+  `Best Vape Shops in ${location.name} ${location.state}`,
+  'Find Vape Shop Near Me'
+);
+const description = `Find the best vape shops in ${location.name}, ${stateName}. Browse ${locationShops.length > 0 ? locationShops.length : ''} verified vape stores, read reviews, compare ratings. Australia's #1 vape shop directory.`;
+
+const breadcrumbItems = [
+  { name: stateName, url: `/vape-shop-in-${location.state.toLowerCase() === 'act' ? 'canberra' : states.find(s => s.abbreviation === location.state)?.slug || location.state.toLowerCase()}` },
+];
+if (parentCity) {
+  breadcrumbItems.push({ name: parentCity.name, url: `/vape-shop-in-${parentCity.slug}` });
+}
+breadcrumbItems.push({ name: location.name, url: `/vape-shop-in-${location.slug}` });
+
+const faqs = [
+  {
+    question: `Where can I find a vape shop in ${location.name}?`,
+    answer: `VapeShopAus lists ${locationShops.length > 0 ? locationShops.length : 'multiple'} verified vape shops in ${location.name}, ${stateName}. Browse our directory to find stores near you with reviews, ratings, product information, and opening hours. Most vape shops in ${location.name} carry popular brands like IGET, Vaporesso, and SMOK.`
+  },
+  {
+    question: `What are the best vape brands available in ${location.name}?`,
+    answer: `Vape shops in ${location.name} typically stock a wide range of brands including IGET, HQD, Elf Bar, Vaporesso, SMOK, GeekVape, and Uwell. Disposable vapes from IGET are particularly popular, along with refillable pod systems from Vaporesso and SMOK.`
+  },
+  {
+    question: `Are vape shops legal in ${stateName}?`,
+    answer: `Yes, vape shops operate legally in ${stateName}, though Australian vaping regulations have been updated. Nicotine vaping products are regulated by the TGA. We recommend checking the latest regulations for ${stateName} before purchasing. Our directory helps you find compliant vape retailers in ${location.name}.`
+  },
+  {
+    question: `What types of vapes can I buy in ${location.name}?`,
+    answer: `Vape shops in ${location.name} offer disposable vapes, pod systems, vape mods, e-liquids, starter kits, and accessories. Popular categories include IGET disposables, Vaporesso pod systems, and SMOK box mods. Browse our shop listings to see what each store carries.`
+  },
+  {
+    question: `How do I choose the best vape shop in ${location.name}?`,
+    answer: `Check our customer reviews and ratings to find the highest-rated vape shops in ${location.name}. Look for shops with a wide product range, knowledgeable staff, competitive pricing, and good customer service. Our directory makes it easy to compare shops side by side.`
+  },
+];
+
+const schema = locationShops.length > 0
+  ? itemListSchema(locationShops.map(s => ({ name: s.name, url: `/shop/${s.slug}` })))
+  : undefined;
+---
+
+<BaseLayout title={title} description={description} schema={schema}>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+    <Breadcrumb items={breadcrumbItems} />
+
+    <div class="mb-8">
+      <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-text-primary mb-3">
+        Best Vape Shops in {location.name}, {location.state}
+      </h1>
+      <p class="text-text-secondary text-lg max-w-3xl">
+        {location.description}
+      </p>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="mb-8 bg-bg-light rounded-xl p-4 sm:p-6">
+      <SearchBar size="sm" />
+    </div>
+
+    <!-- Shop Listings -->
+    <section>
+      <h2 class="font-heading font-bold text-xl text-text-primary mb-4">
+        {locationShops.length > 0
+          ? `${locationShops.length} Vape Shops in ${location.name}`
+          : `Vape Shops Near ${location.name}`}
+      </h2>
+
+      {locationShops.length > 0 ? (
+        <div class="grid gap-4">
+          {locationShops.map((shop, i) => (
+            <ShopCard shop={shop} rank={i + 1} />
+          ))}
+        </div>
+      ) : (
+        <div class="bg-bg-light rounded-xl p-8 text-center">
+          <p class="text-text-secondary mb-4">
+            No vape shops listed in {location.name} yet. Check nearby areas or contact us for recommendations.
+          </p>
+          <MessengerCTA variant="inline" text="Ask Us for Recommendations" />
+        </div>
+      )}
+    </section>
+
+    <!-- Messenger CTA -->
+    <div class="mt-8">
+      <MessengerCTA variant="banner" text="Need Help? Message Us on Facebook" />
+    </div>
+
+    <!-- Suburbs (for city pages) -->
+    {suburbs.length > 0 && (
+      <section class="mt-12">
+        <h2 class="font-heading font-bold text-xl text-text-primary mb-4">
+          Vape Shops in {location.name} Suburbs
+        </h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+          {suburbs.map((suburb) => (
+            <a
+              href={`/vape-shop-in-${suburb.slug}`}
+              class="bg-white border border-border rounded-lg p-3 hover:shadow-md hover:border-primary/30 transition-all text-sm"
+            >
+              <span class="font-semibold text-text-primary hover:text-primary">{suburb.name}</span>
+              <span class="text-text-muted text-xs block">Vape Shops</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Brands in this area -->
+    {brandObjects.length > 0 && (
+      <section class="mt-12">
+        <h2 class="font-heading font-bold text-xl text-text-primary mb-4">
+          Popular Vape Brands in {location.name}
+        </h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+          {brandObjects.map((brand) => brand && (
+            <BrandCard brand={brand} />
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Nearby Cities -->
+    {nearbyCities.length > 0 && (
+      <section class="mt-12">
+        <h2 class="font-heading font-bold text-xl text-text-primary mb-4">
+          Vape Shops in Nearby Cities
+        </h2>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          {nearbyCities.map((city) => (
+            <a
+              href={`/vape-shop-in-${city.slug}`}
+              class="bg-white border border-border rounded-lg p-3 hover:shadow-md hover:border-primary/30 transition-all text-center text-sm"
+            >
+              <span class="font-semibold text-text-primary">{city.name}</span>
+              <span class="text-text-muted text-xs block">{city.state}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- SEO Content -->
+    <section class="mt-12">
+      <h2 class="font-heading font-bold text-xl text-text-primary mb-4">
+        About Vaping in {location.name}, {stateName}
+      </h2>
+      <div class="prose max-w-none text-sm text-text-secondary leading-relaxed">
+        <p>
+          {location.name} is home to a growing vaping community, with vape shops offering a diverse selection of products to suit every preference. Whether you're searching for the latest disposable vapes from IGET and HQD, premium pod systems from Vaporesso and SMOK, or a wide range of e-liquids and accessories, {location.name}'s vape shops have you covered.
+        </p>
+        <p>
+          As vaping regulations in {stateName} continue to evolve, it's important to buy from trusted, verified retailers. VapeShopAus lists only legitimate vape shops in {location.name} that comply with local and federal regulations. Our directory helps you find shops with genuine products, knowledgeable staff, and competitive pricing.
+        </p>
+        <p>
+          To find the best vape shop near you in {location.name}, browse our listings above, read customer reviews, and compare ratings. You can also filter by product type or brand to find shops that carry exactly what you're looking for. If you need personalised recommendations, our team is available via Facebook Messenger to help you find the perfect shop.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <FAQ faqs={faqs} />
+  </div>
+</BaseLayout>
