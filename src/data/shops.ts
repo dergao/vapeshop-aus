@@ -25,6 +25,7 @@ export const shops: Shop[] = [
     photos: ['/images/shops/sydney-7.jpg'],
     description: 'Visit Vape king Australia in Sydney for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
     featured: true,
+    verified: true,
   },
   {
     name: 'Dark web vape shop',
@@ -50,6 +51,7 @@ export const shops: Shop[] = [
     photos: ['/images/shops/sydney-14.jpg'],
     description: 'Dark web vape shop serves the Sydney community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
     featured: true,
+    verified: true,
   },
   {
     name: 'Vape Central',
@@ -75,6 +77,7 @@ export const shops: Shop[] = [
     photos: ['/images/shops/sydney-3.jpg'],
     description: 'Vape Central is a trusted vape shop in Sydney, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
     featured: true,
+    verified: true,
   },
   {
     name: 'Infinity Vape',
@@ -100,6 +103,7 @@ export const shops: Shop[] = [
     photos: ['/images/shops/sydney-2.jpg'],
     description: 'Infinity Vape is a trusted vape shop in Sydney, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
     featured: true,
+    verified: true,
   },
   {
     name: 'Vape Shop',
@@ -125,6 +129,7 @@ export const shops: Shop[] = [
     photos: ['/images/shops/sydney-12.jpg'],
     description: 'Vape Shop is a trusted vape shop in Sydney, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
     featured: true,
+    verified: true,
   },
   {
     name: 'Sydney vape shop',
@@ -149,6 +154,7 @@ export const shops: Shop[] = [
     brands: ['vaporesso', 'elf-bar', 'aspire', 'relx', 'hqd'],
     photos: ['/images/shops/sydney-1.jpg'],
     description: 'Sydney vape shop is a trusted vape shop in Sydney, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Australiandryherbvaporizerstore',
@@ -173,6 +179,7 @@ export const shops: Shop[] = [
     brands: ['nasty-juice', 'elf-bar', 'hqd'],
     photos: ['/images/shops/sydney-4.jpg'],
     description: 'Visit Australiandryherbvaporizerstore in Sydney for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Smoke Dream Online Vape Store',
@@ -197,6 +204,7 @@ export const shops: Shop[] = [
     brands: ['relx', 'aspire', 'iget'],
     photos: ['/images/shops/sydney-5.jpg'],
     description: 'Discover the best vaping experience at Smoke Dream Online Vape Store in Sydney. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Skyblue delivery vape shop',
@@ -221,6 +229,7 @@ export const shops: Shop[] = [
     brands: ['vaporesso', 'innokin', 'elf-bar'],
     photos: ['/images/shops/sydney-17.jpg'],
     description: 'Discover the best vaping experience at Skyblue delivery vape shop in Sydney. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Mystic Hits',
@@ -245,6 +254,7 @@ export const shops: Shop[] = [
     brands: ['oxva', 'aspire', 'uwell', 'lost-vape', 'hqd'],
     photos: ['/images/shops/sydney-15.jpg'],
     description: 'Mystic Hits is Sydney\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'Get Disposable Vapes',
@@ -269,6 +279,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'vaporesso', 'geekvape', 'hqd', 'lost-vape'],
     photos: ['/images/shops/melbourne-6.jpg'],
     description: 'Visit Get Disposable Vapes in Melbourne for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Mega Vape Shop',
@@ -293,6 +304,7 @@ export const shops: Shop[] = [
     brands: ['aspire', 'dotmod', 'naked-100', 'iget'],
     photos: ['/images/shops/melbourne-19.jpg'],
     description: 'Mega Vape Shop is Melbourne\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'Wholesale Vape shop',
@@ -317,6 +329,7 @@ export const shops: Shop[] = [
     brands: ['voopoo', 'waka', 'hqd'],
     photos: ['/images/shops/melbourne-16.jpg'],
     description: 'Wholesale Vape shop is a trusted vape shop in Melbourne, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Vape lounge Australia',
@@ -341,6 +354,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'gunnpod', 'oxva'],
     photos: ['/images/shops/melbourne-4.jpg'],
     description: 'Vape lounge Australia serves the Melbourne community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Motion Wholesale Vape Shop',
@@ -365,6 +379,7 @@ export const shops: Shop[] = [
     brands: ['waka', 'vaporesso', 'iget', 'smok', 'hqd'],
     photos: ['/images/shops/melbourne-7.jpg'],
     description: 'Motion Wholesale Vape Shop is a trusted vape shop in Melbourne, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Australia Vape Cannabis House',
@@ -389,6 +404,7 @@ export const shops: Shop[] = [
     brands: ['waka', 'naked-100', 'nasty-juice'],
     photos: ['/images/shops/melbourne-14.jpg'],
     description: 'Looking for quality vape products in Melbourne? Australia Vape Cannabis House stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'The vape lounge Australia',
@@ -413,6 +429,7 @@ export const shops: Shop[] = [
     brands: ['oxva', 'innokin', 'vaporesso'],
     photos: ['/images/shops/melbourne-3.jpg'],
     description: 'Visit The vape lounge Australia in Melbourne for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Melbourne Vape Hub',
@@ -437,6 +454,7 @@ export const shops: Shop[] = [
     brands: ['voopoo', 'freemax', 'naked-100', 'aspire', 'relx'],
     photos: ['/images/shops/melbourne-5.jpg'],
     description: 'Visit Melbourne Vape Hub in Melbourne for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'AUSTRA VAPE SHOP💨',
@@ -461,6 +479,7 @@ export const shops: Shop[] = [
     brands: ['lost-vape', 'innokin', 'voopoo', 'geekvape', 'oxva'],
     photos: ['/images/shops/melbourne-10.jpg'],
     description: 'Looking for quality vape products in Melbourne? AUSTRA VAPE SHOP💨 stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Tobacconist Tobacco Channel',
@@ -485,6 +504,7 @@ export const shops: Shop[] = [
     brands: ['smok', 'aspire', 'lost-vape', 'freemax'],
     photos: ['/images/shops/melbourne-1.jpg'],
     description: 'Looking for quality vape products in Melbourne? Tobacconist Tobacco Channel stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Get Disposable Vapes',
@@ -509,6 +529,7 @@ export const shops: Shop[] = [
     brands: ['gunnpod', 'voopoo', 'geekvape', 'iget'],
     photos: ['/images/shops/brisbane-1.jpg'],
     description: 'Discover the best vaping experience at Get Disposable Vapes in Brisbane. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'VAPE DISTRICT',
@@ -533,6 +554,7 @@ export const shops: Shop[] = [
     brands: ['nasty-juice', 'uwell', 'vaporesso', 'lost-vape'],
     photos: ['/images/shops/brisbane-4.jpg'],
     description: 'VAPE DISTRICT is a trusted vape shop in Brisbane, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Vape Vault',
@@ -557,6 +579,7 @@ export const shops: Shop[] = [
     brands: ['voopoo', 'nasty-juice', 'naked-100', 'uwell', 'dotmod'],
     photos: ['/images/shops/brisbane-7.jpg'],
     description: 'Looking for quality vape products in Brisbane? Vape Vault stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Prime Vape Delivery',
@@ -581,6 +604,7 @@ export const shops: Shop[] = [
     brands: ['elf-bar', 'naked-100', 'iget', 'relx', 'voopoo'],
     photos: ['/images/shops/brisbane-17.jpg'],
     description: 'Looking for quality vape products in Brisbane? Prime Vape Delivery stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Fast Vape Delivery 24H',
@@ -605,6 +629,7 @@ export const shops: Shop[] = [
     brands: ['smok', 'vaporesso', 'zq', 'elf-bar', 'innokin'],
     photos: ['/images/shops/brisbane-2.jpg'],
     description: 'Fast Vape Delivery 24H is a trusted vape shop in Brisbane, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Tune store vape shop',
@@ -629,6 +654,7 @@ export const shops: Shop[] = [
     brands: ['innokin', 'elf-bar', 'dotmod', 'hqd', 'zq'],
     photos: ['/images/shops/brisbane-3.jpg'],
     description: 'Visit Tune store vape shop in Brisbane for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Aura vapes south bank',
@@ -653,6 +679,7 @@ export const shops: Shop[] = [
     brands: ['voopoo', 'vaporesso', 'waka', 'smok', 'uwell'],
     photos: ['/images/shops/brisbane-12.jpg'],
     description: 'Visit Aura vapes south bank in Brisbane for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Paradise smoke vape',
@@ -677,6 +704,7 @@ export const shops: Shop[] = [
     brands: ['smok', 'iget', 'zq'],
     photos: ['/images/shops/brisbane-13.jpg'],
     description: 'Discover the best vaping experience at Paradise smoke vape in Brisbane. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'The Vape Cure',
@@ -701,6 +729,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'gunnpod', 'innokin', 'zq'],
     photos: ['/images/shops/perth-4.jpg'],
     description: 'The Vape Cure is Perth\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'The Vape Cube',
@@ -725,6 +754,7 @@ export const shops: Shop[] = [
     brands: ['relx', 'vaporesso', 'dotmod', 'uwell'],
     photos: ['/images/shops/perth-6.jpg'],
     description: 'The Vape Cube is Perth\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'The Vape Form',
@@ -749,6 +779,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'hqd', 'geekvape', 'oxva', 'waka'],
     photos: ['/images/shops/perth-7.jpg'],
     description: 'Discover the best vaping experience at The Vape Form in Perth. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Iget vape shop',
@@ -773,6 +804,7 @@ export const shops: Shop[] = [
     brands: ['naked-100', 'elf-bar', 'geekvape'],
     photos: ['/images/shops/perth-20.jpg'],
     description: 'Iget vape shop serves the Perth community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Vape Central',
@@ -797,6 +829,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'uwell', 'hqd'],
     photos: ['/images/shops/perth-9.jpg'],
     description: 'Vape Central is a trusted vape shop in Perth, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Mega vape shop',
@@ -821,6 +854,7 @@ export const shops: Shop[] = [
     brands: ['freemax', 'aspire', 'naked-100', 'waka'],
     photos: ['/images/shops/perth-12.jpg'],
     description: 'Mega vape shop serves the Perth community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Urban vape shop',
@@ -845,6 +879,7 @@ export const shops: Shop[] = [
     brands: ['voopoo', 'uwell', 'dotmod', 'oxva', 'gunnpod'],
     photos: ['/images/shops/perth-1.jpg'],
     description: 'Urban vape shop is Perth\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'Perth vape shop',
@@ -869,6 +904,7 @@ export const shops: Shop[] = [
     brands: ['elf-bar', 'oxva', 'iget'],
     photos: ['/images/shops/perth-5.jpg'],
     description: 'Perth vape shop is Perth\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'Get Disposable vapes',
@@ -893,6 +929,7 @@ export const shops: Shop[] = [
     brands: ['naked-100', 'gunnpod', 'vaporesso', 'waka', 'nasty-juice'],
     photos: ['/images/shops/adelaide-1.jpg'],
     description: 'Visit Get Disposable vapes in Adelaide for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Vape Nation Adelaide',
@@ -917,6 +954,7 @@ export const shops: Shop[] = [
     brands: ['uwell', 'dotmod', 'relx', 'gunnpod', 'aspire'],
     photos: ['/images/shops/adelaide-10.jpg'],
     description: 'Visit Vape Nation Adelaide in Adelaide for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'AliWakaIget shop',
@@ -941,6 +979,7 @@ export const shops: Shop[] = [
     brands: ['naked-100', 'relx', 'nasty-juice', 'gunnpod'],
     photos: ['/images/shops/adelaide-17.jpg'],
     description: 'Visit AliWakaIget shop in Adelaide for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Cloud sky vape shop',
@@ -965,6 +1004,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'voopoo', 'hqd'],
     photos: ['/images/shops/adelaide-4.jpg'],
     description: 'Looking for quality vape products in Adelaide? Cloud sky vape shop stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'VAPE ON KING CO.',
@@ -989,6 +1029,7 @@ export const shops: Shop[] = [
     brands: ['oxva', 'smok', 'iget', 'dotmod', 'geekvape'],
     photos: ['/images/shops/adelaide-5.jpg'],
     description: 'VAPE ON KING CO. serves the Adelaide community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'TrueBlue Vapes',
@@ -1013,6 +1054,7 @@ export const shops: Shop[] = [
     brands: ['geekvape', 'iget', 'zq', 'oxva', 'naked-100'],
     photos: ['/images/shops/adelaide-16.jpg'],
     description: 'TrueBlue Vapes serves the Adelaide community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Vape store Adelaide',
@@ -1037,6 +1079,7 @@ export const shops: Shop[] = [
     brands: ['zq', 'lost-vape', 'elf-bar', 'vaporesso', 'uwell'],
     photos: ['/images/shops/adelaide-18.jpg'],
     description: 'Discover the best vaping experience at Vape store Adelaide in Adelaide. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Vape sales masters',
@@ -1061,6 +1104,7 @@ export const shops: Shop[] = [
     brands: ['elf-bar', 'geekvape', 'gunnpod', 'vaporesso'],
     photos: ['/images/shops/gold-coast-15.jpg'],
     description: 'Visit Vape sales masters in Gold Coast for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Infinity Vape Co',
@@ -1085,6 +1129,7 @@ export const shops: Shop[] = [
     brands: ['vaporesso', 'lost-vape', 'elf-bar'],
     photos: ['/images/shops/gold-coast-1.jpg'],
     description: 'Infinity Vape Co is Gold Coast\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'Vape store',
@@ -1109,6 +1154,7 @@ export const shops: Shop[] = [
     brands: ['geekvape', 'elf-bar', 'aspire', 'iget', 'smok'],
     photos: ['/images/shops/gold-coast-5.jpg'],
     description: 'Vape store serves the Gold Coast community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Iget vape shop',
@@ -1133,6 +1179,7 @@ export const shops: Shop[] = [
     brands: ['zq', 'dotmod', 'waka', 'geekvape', 'oxva'],
     photos: ['/images/shops/gold-coast-17.jpg'],
     description: 'Visit Iget vape shop in Gold Coast for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Super V Store',
@@ -1157,6 +1204,7 @@ export const shops: Shop[] = [
     brands: ['smok', 'uwell', 'aspire', 'voopoo'],
     photos: ['/images/shops/gold-coast-6.jpg'],
     description: 'Super V Store serves the Gold Coast community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Southport Tobacconist And Vapes',
@@ -1181,6 +1229,7 @@ export const shops: Shop[] = [
     brands: ['aspire', 'naked-100', 'relx', 'vaporesso'],
     photos: ['/images/shops/gold-coast-2.jpg'],
     description: 'Visit Southport Tobacconist And Vapes in Gold Coast for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Thc vape disposable',
@@ -1205,6 +1254,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'elf-bar', 'zq', 'uwell'],
     photos: ['/images/shops/gold-coast-3.jpg'],
     description: 'Looking for quality vape products in Gold Coast? Thc vape disposable stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Luxe Vape Co.',
@@ -1229,6 +1279,7 @@ export const shops: Shop[] = [
     brands: ['oxva', 'voopoo', 'nasty-juice', 'aspire'],
     photos: ['/images/shops/canberra-2.jpg'],
     description: 'Discover the best vaping experience at Luxe Vape Co. in Canberra. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Canberra Vape Express',
@@ -1253,6 +1304,7 @@ export const shops: Shop[] = [
     brands: ['dotmod', 'relx', 'iget', 'smok'],
     photos: ['/images/shops/canberra-3.jpg'],
     description: 'Visit Canberra Vape Express in Canberra for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Vape store',
@@ -1277,6 +1329,7 @@ export const shops: Shop[] = [
     brands: ['vaporesso', 'iget', 'naked-100', 'geekvape'],
     photos: ['/images/shops/canberra-5.jpg'],
     description: 'Vape store serves the Canberra community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'FreshDraw Vape Care',
@@ -1301,6 +1354,7 @@ export const shops: Shop[] = [
     brands: ['naked-100', 'dotmod', 'relx'],
     photos: ['/images/shops/canberra-6.jpg'],
     description: 'Looking for quality vape products in Canberra? FreshDraw Vape Care stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Gateway Tobacconist Woden',
@@ -1325,6 +1379,7 @@ export const shops: Shop[] = [
     brands: ['uwell', 'iget', 'lost-vape'],
     photos: ['/images/shops/canberra-16.jpg'],
     description: 'Discover the best vaping experience at Gateway Tobacconist Woden in Canberra. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Capital Tobacconist and Mart',
@@ -1349,6 +1404,7 @@ export const shops: Shop[] = [
     brands: ['aspire', 'hqd', 'freemax'],
     photos: ['/images/shops/canberra-8.jpg'],
     description: 'Visit Capital Tobacconist and Mart in Canberra for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Tobacconist & Co. Giralang',
@@ -1373,6 +1429,7 @@ export const shops: Shop[] = [
     brands: ['vaporesso', 'elf-bar', 'oxva', 'waka'],
     photos: ['/images/shops/canberra-19.jpg'],
     description: 'Looking for quality vape products in Canberra? Tobacconist & Co. Giralang stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Vape Platinum',
@@ -1397,6 +1454,7 @@ export const shops: Shop[] = [
     brands: ['innokin', 'vaporesso', 'iget', 'hqd'],
     photos: ['/images/shops/hobart-4.jpg'],
     description: 'Vape Platinum serves the Hobart community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Vape Nation Australia',
@@ -1421,6 +1479,7 @@ export const shops: Shop[] = [
     brands: ['elf-bar', 'freemax', 'voopoo', 'gunnpod'],
     photos: ['/images/shops/hobart-6.jpg'],
     description: 'Visit Vape Nation Australia in Hobart for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Coastline Vape Hobart',
@@ -1445,6 +1504,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'naked-100', 'nasty-juice', 'vaporesso', 'smok'],
     photos: ['/images/shops/hobart-7.jpg'],
     description: 'Coastline Vape Hobart is Hobart\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'Vape Store_Ausi',
@@ -1469,6 +1529,7 @@ export const shops: Shop[] = [
     brands: ['freemax', 'relx', 'geekvape'],
     photos: ['/images/shops/hobart-5.jpg'],
     description: 'Visit Vape Store_Ausi in Hobart for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Mix vape shop',
@@ -1493,6 +1554,7 @@ export const shops: Shop[] = [
     brands: ['oxva', 'dotmod', 'vaporesso', 'elf-bar'],
     photos: ['/images/shops/hobart-8.jpg'],
     description: 'Discover the best vaping experience at Mix vape shop in Hobart. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Cannabis Chemist',
@@ -1517,6 +1579,7 @@ export const shops: Shop[] = [
     brands: ['innokin', 'smok', 'freemax'],
     photos: ['/images/shops/hobart-15.jpg'],
     description: 'Cannabis Chemist is a trusted vape shop in Hobart, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Motion Wholesale Vape Store',
@@ -1541,6 +1604,7 @@ export const shops: Shop[] = [
     brands: ['voopoo', 'smok', 'vaporesso', 'elf-bar'],
     photos: ['/images/shops/darwin-1.jpg'],
     description: 'Discover the best vaping experience at Motion Wholesale Vape Store in Darwin. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'IGET VAPE DISTRICT CLOUD',
@@ -1565,6 +1629,7 @@ export const shops: Shop[] = [
     brands: ['relx', 'iget', 'smok', 'oxva'],
     photos: ['/images/shops/darwin-3.jpg'],
     description: 'Discover the best vaping experience at IGET VAPE DISTRICT CLOUD in Darwin. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Mr Convenient',
@@ -1589,6 +1654,7 @@ export const shops: Shop[] = [
     brands: ['vaporesso', 'voopoo', 'oxva'],
     photos: ['/images/shops/darwin-17.jpg'],
     description: 'Mr Convenient is Darwin\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'Cloud Haven Vape shops',
@@ -1613,6 +1679,7 @@ export const shops: Shop[] = [
     brands: ['vaporesso', 'aspire', 'uwell', 'innokin', 'elf-bar'],
     photos: ['/images/shops/darwin-8.jpg'],
     description: 'Visit Cloud Haven Vape shops in Darwin for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Super Vape Store',
@@ -1637,6 +1704,7 @@ export const shops: Shop[] = [
     brands: ['freemax', 'geekvape', 'uwell', 'zq', 'lost-vape'],
     photos: ['/images/shops/darwin-2.jpg'],
     description: 'Super Vape Store is Darwin\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'Cali vapes cannabis shop',
@@ -1661,6 +1729,7 @@ export const shops: Shop[] = [
     brands: ['uwell', 'voopoo', 'geekvape', 'zq', 'smok'],
     photos: ['/images/shops/darwin-9.jpg'],
     description: 'Looking for quality vape products in Darwin? Cali vapes cannabis shop stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Super Vape Store',
@@ -1685,6 +1754,7 @@ export const shops: Shop[] = [
     brands: ['geekvape', 'waka', 'relx', 'innokin'],
     photos: ['/images/shops/newcastle-3.jpg'],
     description: 'Visit Super Vape Store in Newcastle for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Vape Shop',
@@ -1709,6 +1779,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'hqd', 'dotmod', 'elf-bar', 'vaporesso'],
     photos: ['/images/shops/newcastle-1.jpg'],
     description: 'Discover the best vaping experience at Vape Shop in Newcastle. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Vapor vault',
@@ -1733,6 +1804,7 @@ export const shops: Shop[] = [
     brands: ['vaporesso', 'voopoo', 'elf-bar'],
     photos: ['/images/shops/newcastle-2.jpg'],
     description: 'Looking for quality vape products in Newcastle? Vapor vault stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Wollongong Premium Vape Express',
@@ -1757,6 +1829,7 @@ export const shops: Shop[] = [
     brands: ['relx', 'freemax', 'nasty-juice', 'gunnpod', 'vaporesso'],
     photos: ['/images/shops/wollongong-2.jpg'],
     description: 'Wollongong Premium Vape Express serves the Wollongong community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Southern Cross Gift Store Warrawong',
@@ -1781,6 +1854,7 @@ export const shops: Shop[] = [
     brands: ['freemax', 'smok', 'vaporesso', 'uwell', 'voopoo'],
     photos: ['/images/shops/wollongong-7.jpg'],
     description: 'Visit Southern Cross Gift Store Warrawong in Wollongong for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'ASH TOBACCONIST & SHISHA',
@@ -1805,6 +1879,7 @@ export const shops: Shop[] = [
     brands: ['elf-bar', 'gunnpod', 'innokin', 'relx', 'waka'],
     photos: ['/images/shops/wollongong-5.jpg'],
     description: 'Looking for quality vape products in Wollongong? ASH TOBACCONIST & SHISHA stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'TOBACCONIST WOLLONGONG',
@@ -1829,6 +1904,7 @@ export const shops: Shop[] = [
     brands: ['gunnpod', 'elf-bar', 'freemax'],
     photos: ['/images/shops/wollongong-3.jpg'],
     description: 'TOBACCONIST WOLLONGONG serves the Wollongong community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Super Vape Store',
@@ -1853,6 +1929,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'vaporesso', 'nasty-juice', 'dotmod', 'oxva'],
     photos: ['/images/shops/wollongong-13.jpg'],
     description: 'Super Vape Store serves the Wollongong community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Shisha on crown tobbaconist',
@@ -1877,6 +1954,7 @@ export const shops: Shop[] = [
     brands: ['voopoo', 'smok', 'relx', 'vaporesso'],
     photos: ['/images/shops/wollongong-9.jpg'],
     description: 'Looking for quality vape products in Wollongong? Shisha on crown tobbaconist stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'The Geelong Vape Co.',
@@ -1901,6 +1979,7 @@ export const shops: Shop[] = [
     brands: ['vaporesso', 'nasty-juice', 'hqd', 'iget', 'geekvape'],
     photos: ['/images/shops/geelong-13.jpg'],
     description: 'Looking for quality vape products in Geelong? The Geelong Vape Co. stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Geelong Premium Vape Trees',
@@ -1925,6 +2004,7 @@ export const shops: Shop[] = [
     brands: ['lost-vape', 'elf-bar', 'naked-100', 'freemax', 'vaporesso'],
     photos: ['/images/shops/geelong-1.jpg'],
     description: 'Visit Geelong Premium Vape Trees in Geelong for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'vape mill',
@@ -1949,6 +2029,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'aspire', 'hqd'],
     photos: ['/images/shops/geelong-6.jpg'],
     description: 'vape mill is a trusted vape shop in Geelong, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Smoke Mate Tobacconist烟草专卖店',
@@ -1973,6 +2054,7 @@ export const shops: Shop[] = [
     brands: ['relx', 'nasty-juice', 'aspire'],
     photos: ['/images/shops/geelong-4.jpg'],
     description: 'Looking for quality vape products in Geelong? Smoke Mate Tobacconist烟草专卖店 stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Vape Shop AUS',
@@ -1997,6 +2079,7 @@ export const shops: Shop[] = [
     brands: ['naked-100', 'iget', 'hqd', 'geekvape'],
     photos: ['/images/shops/geelong-2.jpg'],
     description: 'Vape Shop AUS serves the Geelong community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Aussie Convenience',
@@ -2021,6 +2104,7 @@ export const shops: Shop[] = [
     brands: ['nasty-juice', 'vaporesso', 'oxva', 'freemax', 'innokin'],
     photos: ['/images/shops/geelong-10.jpg'],
     description: 'Looking for quality vape products in Geelong? Aussie Convenience stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Vaporizer store Australia',
@@ -2045,6 +2129,7 @@ export const shops: Shop[] = [
     brands: ['zq', 'lost-vape', 'iget', 'nasty-juice', 'freemax'],
     photos: ['/images/shops/townsville-2.jpg'],
     description: 'Vaporizer store Australia serves the Townsville community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Townsville Vape & Smoke',
@@ -2069,6 +2154,7 @@ export const shops: Shop[] = [
     brands: ['geekvape', 'freemax', 'voopoo', 'smok'],
     photos: ['/images/shops/townsville-1.jpg'],
     description: 'Visit Townsville Vape & Smoke in Townsville for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Alibabars Vape Shop',
@@ -2093,6 +2179,7 @@ export const shops: Shop[] = [
     brands: ['oxva', 'vaporesso', 'voopoo', 'uwell', 'smok'],
     photos: ['/images/shops/townsville-4.jpg'],
     description: 'Discover the best vaping experience at Alibabars Vape Shop in Townsville. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Cignall Townsville Tobacconist',
@@ -2117,6 +2204,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'relx', 'smok', 'innokin'],
     photos: ['/images/shops/townsville-8.jpg'],
     description: 'Visit Cignall Townsville Tobacconist in Townsville for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Skyline vape store',
@@ -2141,6 +2229,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'relx', 'freemax'],
     photos: ['/images/shops/townsville-3.jpg'],
     description: 'Skyline vape store is a trusted vape shop in Townsville, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Cairns Vape Tree Express',
@@ -2165,6 +2254,7 @@ export const shops: Shop[] = [
     brands: ['dotmod', 'freemax', 'gunnpod', 'relx'],
     photos: ['/images/shops/cairns-3.jpg'],
     description: 'Cairns Vape Tree Express is a trusted vape shop in Cairns, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Premium Vape Spot Cairns',
@@ -2189,6 +2279,7 @@ export const shops: Shop[] = [
     brands: ['gunnpod', 'zq', 'vaporesso', 'dotmod'],
     photos: ['/images/shops/cairns-2.jpg'],
     description: 'Premium Vape Spot Cairns is a trusted vape shop in Cairns, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Smokemart & GiftBox Cairns City',
@@ -2213,6 +2304,7 @@ export const shops: Shop[] = [
     brands: ['elf-bar', 'relx', 'innokin', 'vaporesso', 'gunnpod'],
     photos: ['/images/shops/cairns-7.jpg'],
     description: 'Smokemart & GiftBox Cairns City serves the Cairns community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Super Vape Store',
@@ -2237,6 +2329,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'hqd', 'dotmod', 'relx', 'innokin'],
     photos: ['/images/shops/cairns-13.jpg'],
     description: 'Visit Super Vape Store in Cairns for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Victory Vape Cairns',
@@ -2261,6 +2354,7 @@ export const shops: Shop[] = [
     brands: ['voopoo', 'naked-100', 'nasty-juice'],
     photos: ['/images/shops/cairns-12.jpg'],
     description: 'Victory Vape Cairns serves the Cairns community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Freechoice Stores Tobacconist',
@@ -2285,6 +2379,7 @@ export const shops: Shop[] = [
     brands: ['gunnpod', 'naked-100', 'uwell', 'iget'],
     photos: ['/images/shops/cairns-10.jpg'],
     description: 'Visit Freechoice Stores Tobacconist in Cairns for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Coolum Tobacconist Vape Express',
@@ -2309,6 +2404,7 @@ export const shops: Shop[] = [
     brands: ['vaporesso', 'elf-bar', 'hqd', 'freemax'],
     photos: ['/images/shops/sunshine-coast-5.jpg'],
     description: 'Discover the best vaping experience at Coolum Tobacconist Vape Express in Sunshine Coast. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Get Disposable Vapes',
@@ -2333,6 +2429,7 @@ export const shops: Shop[] = [
     brands: ['naked-100', 'gunnpod', 'uwell', 'vaporesso', 'dotmod'],
     photos: ['/images/shops/sunshine-coast-3.jpg'],
     description: 'Get Disposable Vapes serves the Sunshine Coast community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Noosa Vape House',
@@ -2357,6 +2454,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'hqd', 'geekvape', 'nasty-juice'],
     photos: ['/images/shops/sunshine-coast-9.jpg'],
     description: 'Noosa Vape House is Sunshine Coast\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'The Vape Plaza',
@@ -2381,6 +2479,7 @@ export const shops: Shop[] = [
     brands: ['nasty-juice', 'elf-bar', 'hqd'],
     photos: ['/images/shops/sunshine-coast-17.jpg'],
     description: 'Looking for quality vape products in Sunshine Coast? The Vape Plaza stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: 'Vape Spot AU',
@@ -2405,6 +2504,7 @@ export const shops: Shop[] = [
     brands: ['dotmod', 'hqd', 'uwell', 'aspire', 'waka'],
     photos: ['/images/shops/sunshine-coast-19.jpg'],
     description: 'Vape Spot AU is a trusted vape shop in Sunshine Coast, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Alibarbar Vape Delivery',
@@ -2429,6 +2529,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'vaporesso', 'dotmod', 'zq'],
     photos: ['/images/shops/sunshine-coast-4.jpg'],
     description: 'Visit Alibarbar Vape Delivery in Sunshine Coast for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Noosa Vape Bars House',
@@ -2453,6 +2554,7 @@ export const shops: Shop[] = [
     brands: ['uwell', 'voopoo', 'hqd'],
     photos: ['/images/shops/sunshine-coast-13.jpg'],
     description: 'Noosa Vape Bars House serves the Sunshine Coast community with premium vaping products including disposable vapes, pod systems, mods and e-liquids. Stop in for expert advice and great deals on all your favourite brands.',
+    verified: true,
   },
   {
     name: 'Psychedelics and 420',
@@ -2477,6 +2579,7 @@ export const shops: Shop[] = [
     brands: ['smok', 'innokin', 'vaporesso'],
     photos: ['/images/shops/toowoomba-18.jpg'],
     description: 'Visit Psychedelics and 420 in Toowoomba for the latest vaping products from top Australian and international brands. We pride ourselves on knowledgeable service and a welcoming atmosphere for all customers.',
+    verified: true,
   },
   {
     name: 'Pure cloud district Shop',
@@ -2501,6 +2604,7 @@ export const shops: Shop[] = [
     brands: ['smok', 'iget', 'dotmod', 'gunnpod', 'freemax'],
     photos: ['/images/shops/toowoomba-3.jpg'],
     description: 'Pure cloud district Shop is Toowoomba\'s destination for premium vaping supplies. From starter kits to advanced mods, we carry everything you need. Visit us for personalised recommendations and competitive pricing.',
+    verified: true,
   },
   {
     name: 'Hillary Oben Vape shop',
@@ -2525,6 +2629,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'gunnpod', 'dotmod'],
     photos: ['/images/shops/toowoomba-4.jpg'],
     description: 'Hillary Oben Vape shop is a trusted vape shop in Toowoomba, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'Tayler premium vape shop',
@@ -2549,6 +2654,7 @@ export const shops: Shop[] = [
     brands: ['gunnpod', 'voopoo', 'naked-100', 'freemax'],
     photos: ['/images/shops/toowoomba-11.jpg'],
     description: 'Looking for quality vape products in Toowoomba? Tayler premium vape shop stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
   {
     name: '420 King Clothing Alterations and Rare Collectables',
@@ -2573,6 +2679,7 @@ export const shops: Shop[] = [
     brands: ['smok', 'oxva', 'geekvape'],
     photos: ['/images/shops/toowoomba-1.jpg'],
     description: '420 King Clothing Alterations and Rare Collectables is a trusted vape shop in Toowoomba, offering a wide range of devices, e-liquids and accessories. Our experienced staff help beginners and seasoned vapers find the perfect setup at competitive prices.',
+    verified: true,
   },
   {
     name: 'TSG TOOWOOMBA SOUTH',
@@ -2597,6 +2704,7 @@ export const shops: Shop[] = [
     brands: ['iget', 'waka', 'uwell', 'innokin', 'voopoo'],
     photos: ['/images/shops/toowoomba-12.jpg'],
     description: 'Discover the best vaping experience at TSG TOOWOOMBA SOUTH in Toowoomba. We offer a curated selection of top-quality devices, pods, and e-liquids with knowledgeable staff ready to assist you.',
+    verified: true,
   },
   {
     name: 'Free Choice Tobacconist Store',
@@ -2621,6 +2729,7 @@ export const shops: Shop[] = [
     brands: ['naked-100', 'uwell', 'vaporesso', 'iget', 'oxva'],
     photos: ['/images/shops/toowoomba-13.jpg'],
     description: 'Looking for quality vape products in Toowoomba? Free Choice Tobacconist Store stocks an extensive selection of devices and e-liquids from leading brands. Our friendly team is here to help you find exactly what you need.',
+    verified: true,
   },
 ];
 

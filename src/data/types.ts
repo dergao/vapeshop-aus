@@ -33,6 +33,7 @@ export interface Shop {
   photos: string[];
   description: string;
   featured?: boolean;
+  verified?: boolean;
 }
 
 export interface Brand {
