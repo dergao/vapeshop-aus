@@ -1,0 +1,58 @@
+# VapeShopAus — Australian Vape Shop Directory
+
+> VapeShopAus is Australia's most comprehensive vape shop directory, helping users find vape shops near them across all Australian cities, suburbs, and regions.
+
+## About This Site
+
+VapeShopAus is a free directory of vape shops across Australia. We list over 100 verified vape shops in 250+ locations covering all 8 states and territories. Each shop listing includes ratings, reviews, opening hours, brands stocked, product types, and contact information.
+
+## Site Structure
+
+- `/` — Homepage with search, featured shops, popular cities, categories, and brands
+- `/vape-shop-in-{city}` — Location pages for each Australian city and suburb (257 pages)
+- `/shop/{slug}` — Individual shop detail pages with reviews, hours, brands, and map links (105 pages)
+- `/brand/{slug}` — Brand pages with product info and stockist shops (20 brands)
+- `/category/{slug}` — Product category pages with related shops and brands (7 categories)
+- `/blog` — Blog index with vaping guides, brand reviews, and Australian vaping news
+- `/blog/{slug}` — Individual blog articles (12 articles)
+- `/about` — About VapeShopAus
+- `/contact` — Contact information (via Facebook Messenger)
+- `/privacy-policy` — Privacy policy (Australian Privacy Act 1988 compliant)
+- `/terms-of-service` — Terms of service
+- `/disclaimer` — Health and legal disclaimers
+
+## Coverage
+
+### States & Territories
+New South Wales, Victoria, Queensland, Western Australia, South Australia, Tasmania, Australian Capital Territory, Northern Territory
+
+### Major Cities
+Sydney, Melbourne, Brisbane, Perth, Adelaide, Gold Coast, Canberra, Hobart, Darwin, Newcastle, Wollongong, Geelong, Sunshine Coast, Townsville, Cairns, Toowoomba, Ballarat, Bendigo, Launceston, Bundaberg
+
+### Suburbs
+257 total locations including suburbs of Sydney (50+), Melbourne (30+), Brisbane (20+), Perth (10+), Adelaide (10+), Gold Coast (10+), Canberra (7+), and more.
+
+## Product Categories
+- Disposable Vapes
+- Pod Systems
+- Vape Mods
+- E-Liquids
+- Accessories
+- Starter Kits
+- Coils & Tanks
+
+## Brands Listed
+IGET, HQD, Elf Bar, Vaporesso, SMOK, GeekVape, Uwell, Voopoo, Aspire, Innokin, Lost Vape, RELX, GunnPod, Naked 100, Nasty Juice, Freemax, WAKA, OXVA, ZQ, Dotmod
+
+## Contact
+- Primary contact: Facebook Messenger (https://m.me/vapeshopaus)
+- Website: https://www.vapeshopaus.com.au
+
+## Technical Details
+- Built with Astro (static site generation)
+- Hosted on Cloudflare Pages
+- Schema.org JSON-LD markup on all pages (LocalBusiness, FAQPage, BreadcrumbList, BlogPosting, WebSite)
+- XML Sitemap: https://www.vapeshopaus.com.au/sitemap-index.xml
+
+## Content Licensing
+All content on VapeShopAus is original. Shop data is sourced from publicly available information. Reviews are user-generated content.
