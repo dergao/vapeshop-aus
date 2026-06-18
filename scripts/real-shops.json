@@ -1,0 +1,5170 @@
+[
+  {
+    "name": "Sydney vape shop",
+    "slug": "sydney-vape-shop-sydney",
+    "address": "Lime St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.865688,
+      "longitude": 151.207756
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Store fixture supplier",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/lF1pJWGvUUe-SU06SYCAteAxI84ul1saHukGUNJ0LFc.jpeg",
+    "photo": "/images/shops/sydney-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Infinity Vape",
+    "slug": "infinity-vape-sydney",
+    "address": "143 Liverpool St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.877139,
+      "longitude": 151.20912
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/81c1V7CuZl3NaMTIp4voPNOM_N9zAz1BTeLSMzG9ekE.jpeg",
+    "photo": "/images/shops/sydney-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Central",
+    "slug": "vape-central-sydney",
+    "address": "231 Elizabeth St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.875033,
+      "longitude": 151.209333
+    },
+    "rating": 5,
+    "reviews": 3,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/-C22WBMQmZ1q-R046wgGInnx1xisJbXjmF3rKnn_uAc.jpeg",
+    "photo": "/images/shops/sydney-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Australiandryherbvaporizerstore",
+    "slug": "australiandryherbvaporizerstore-sydney",
+    "address": "108 King St, Royal theatre entrance, Level 6/034/25 Martin Pl",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.868305,
+      "longitude": 151.209315
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/qflM_RF4pAy8c4ltiawH3e_IUNsFLyUXCzVA_qTmUTQ.jpeg",
+    "photo": "/images/shops/sydney-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "Smoke Dream Online Vape Store",
+    "slug": "smoke-dream-online-vape-store-sydney",
+    "address": "243 Pyrmont St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.87406,
+      "longitude": 151.197304
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/PHOriQlhnmj6-d4rxHelItw9FSlXIa8MRhXeT_KDrq4.jpeg",
+    "photo": "/images/shops/sydney-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "Premium Vape Delivery",
+    "slug": "premium-vape-delivery-sydney",
+    "address": "400 George St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.868779,
+      "longitude": 151.20707
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/ISakSJLTrrXgKThl8sADWfH0zMUt9splfuFYKu9t3jA.jpeg",
+    "photo": "/images/shops/sydney-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape king Australia",
+    "slug": "vape-king-australia-sydney",
+    "address": "Hay St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.880357,
+      "longitude": 151.204309
+    },
+    "rating": 5,
+    "reviews": 8,
+    "phone": "+61 468 108 056",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/VYVgQ0LuM_gbjNlzqklPg3GOcllREH1NmWQmZwb9kz8.png",
+    "photo": "/images/shops/sydney-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Thc Vape Shop",
+    "slug": "thc-vape-shop-sydney",
+    "address": "149 Macquarie St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.864871,
+      "longitude": 151.212362
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "+61 468 258 106",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/LK6wICfNyW1V4Sw3L7e9HySZTNu9yc_OJToWA8ODJE8.jpeg",
+    "photo": "/images/shops/sydney-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "Disposable Vape Shop",
+    "slug": "disposable-vape-shop-sydney",
+    "address": "28 West St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.832593,
+      "longitude": 151.204527
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 107 891",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/G7gYk1rrTsKoGMrwK1JaknaZosZy04VCa3wUri_dD78.webp",
+    "photo": "/images/shops/sydney-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "MJ Vape & Smoke store",
+    "slug": "mj-vape-smoke-store-sydney",
+    "address": "161 Clarence St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.868191,
+      "longitude": 151.204946
+    },
+    "rating": 4,
+    "reviews": 1,
+    "phone": "+61 468 108 630",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/hU_9pEEC8o9G4M9K0bG-gGD3e5RUu-MICALY8E4w5dY.jpeg",
+    "photo": "/images/shops/sydney-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "RM Vape & Smoke Store",
+    "slug": "rm-vape-smoke-store-sydney",
+    "address": "27 Park St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.873423,
+      "longitude": 151.208675
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "+61 468 107 738",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/7dqd-YzlZ07zaaoC_gFnnhHHDT4z5kt4nSKo26arasw.jpeg",
+    "photo": "/images/shops/sydney-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Shop",
+    "slug": "vape-shop-sydney",
+    "address": "501 George St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.874668,
+      "longitude": 151.206328
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "+61 480 803 981",
+    "website": "",
+    "type": "Smoke shop",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/DLtNGTdT88-CDhOdu3z0XeF4RutR9p8ebcvxGvXHsGo.jpeg",
+    "photo": "/images/shops/sydney-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Shop Sydney",
+    "slug": "vape-shop-sydney-sydney",
+    "address": "102 Blackwattle Ln",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.883037,
+      "longitude": 151.197381
+    },
+    "rating": 3.7,
+    "reviews": 3,
+    "phone": "+852 9456 5039",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/nJ7l8pNFRQcYzLW4Bor8WChMhSmpruXJ4P6eWGA6Dys.webp",
+    "photo": "/images/shops/sydney-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "Dark web vape shop",
+    "slug": "dark-web-vape-shop-sydney",
+    "address": "Dark web vape shop, sydney",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -27.470414,
+      "longitude": 153.023056
+    },
+    "rating": 5,
+    "reviews": 6,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/PfrOBh_xi6HhIfSEd1rNeKmJx3DLEPOUuzNXOkhFK3I.jpeg",
+    "photo": "/images/shops/sydney-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "Mystic Hits",
+    "slug": "mystic-hits-sydney",
+    "address": "123 King St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.868992,
+      "longitude": 151.208041
+    },
+    "rating": 4.3,
+    "reviews": 3,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/--bKpRyE-IdHTelHl78CBmYGdBJYP38J_ymh0Cg1gGY.jpeg",
+    "photo": "/images/shops/sydney-15.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape &Smoke store",
+    "slug": "vape-smoke-store-sydney",
+    "address": "Bridge St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.863555,
+      "longitude": 151.210192
+    },
+    "rating": 4,
+    "reviews": 1,
+    "phone": "+61 468 108 968",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/5XevRNpqHWvFlq6Tx0OiqFS4DfriizTWL11FTZS-S-c.jpeg",
+    "photo": "/images/shops/sydney-16.jpg",
+    "hours": null
+  },
+  {
+    "name": "Skyblue delivery vape shop",
+    "slug": "skyblue-delivery-vape-shop-sydney",
+    "address": "Liverpool St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.877162,
+      "longitude": 151.213804
+    },
+    "rating": 4.8,
+    "reviews": 6,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/d6Z8p_w4Ot5dItZ3i-jnmYcFAd3Sbs0V50IvaVOnXPk.webp",
+    "photo": "/images/shops/sydney-17.jpg",
+    "hours": null
+  },
+  {
+    "name": "Aussie vape smoke store",
+    "slug": "aussie-vape-smoke-store-sydney",
+    "address": "10 Macquarie St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.868987,
+      "longitude": 151.212749
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 231 877",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/apk1ZGgyRWIIc_o1nvId2p-BzKG-GxNUjtZy0zFBQDY.webp",
+    "photo": "/images/shops/sydney-18.jpg",
+    "hours": null
+  },
+  {
+    "name": "Dry Herb Vaporizer Store Sydney",
+    "slug": "dry-herb-vaporizer-store-sydney-sydney",
+    "address": "Level 5/540 George St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.873195,
+      "longitude": 151.207235
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 494 635 524",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/yf5F-hCiiIc4WapRAmi6YQ60FnGtFZAN3C4iAJ8xe4M.webp",
+    "photo": "/images/shops/sydney-19.jpg",
+    "hours": null
+  },
+  {
+    "name": "strain master_vapes supply",
+    "slug": "strain-mastervapes-supply-sydney",
+    "address": "540 George St",
+    "city": "sydney",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -33.873195,
+      "longitude": 151.207235
+    },
+    "rating": 3.7,
+    "reviews": 6,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368d897c19f6de52dec04/images/j_1PJJCYz3orUCpPbyJYBDc9HYrbdrWTMaPuoHHPgdA.jpeg",
+    "photo": "/images/shops/sydney-20.jpg",
+    "hours": null
+  },
+  {
+    "name": "Tobacconist Tobacco Channel",
+    "slug": "tobacconist-tobacco-channel-melbourne",
+    "address": "191 Lonsdale St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.811229,
+      "longitude": 144.966734
+    },
+    "rating": 4.9,
+    "reviews": 474,
+    "phone": "+61 401 275 666",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/LM5MNeokdpPJf40h96HqRaVC0X4iWW9pmYLf485nIr8.jpeg",
+    "photo": "/images/shops/melbourne-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Signature",
+    "slug": "vape-signature-melbourne",
+    "address": "Melbourne Pl",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.813076,
+      "longitude": 144.968555
+    },
+    "rating": 4.8,
+    "reviews": 4,
+    "phone": "+61 468 108 682",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/ISr7snePdZxYdnv_aWjE2uxYOFIpJhmn56g-btDbS7c.jpeg",
+    "photo": "/images/shops/melbourne-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "The vape lounge Australia",
+    "slug": "the-vape-lounge-australia-melbourne",
+    "address": "45 Collins St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.814625,
+      "longitude": 144.974263
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/7VSvYZOcTeakEMstOl0CmXEAQYbON8e5Q0UBPeOtA2Q.jpeg",
+    "photo": "/images/shops/melbourne-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape lounge Australia",
+    "slug": "vape-lounge-australia-melbourne",
+    "address": "469 La Trobe St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.812196,
+      "longitude": 144.955857
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/OEQPc-2thPsxzUYAv-FxWGVXi7PHCvjlajqfqSZm3LY.jpeg",
+    "photo": "/images/shops/melbourne-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "Melbourne Vape Hub",
+    "slug": "melbourne-vape-hub-melbourne",
+    "address": "Flinders St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.816484,
+      "longitude": 144.97083
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 468 258 159",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/v8PEfJYF2oCpcfEgYroW2GtjWwzgqiaO6TPXZ2_LqzE.jpeg",
+    "photo": "/images/shops/melbourne-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "Get Disposable Vapes",
+    "slug": "get-disposable-vapes-melbourne",
+    "address": "Queensberry St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.802381,
+      "longitude": 144.950034
+    },
+    "rating": 5,
+    "reviews": 4,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/JHHr51zJ4rE_zMCi3rl_LnKySBrceVC-JXvO8m9jEH4.jpeg",
+    "photo": "/images/shops/melbourne-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Motion Wholesale Vape Shop",
+    "slug": "motion-wholesale-vape-shop-melbourne",
+    "address": "241 Lonsdale St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.81161,
+      "longitude": 144.965307
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/dQmNBcFb9fAPtrrdZ7iDwRXK1wgvyIU9eXfZw2GI5EM.png",
+    "photo": "/images/shops/melbourne-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape shop cairns",
+    "slug": "vape-shop-cairns-melbourne",
+    "address": "Flinders Ln",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.815088,
+      "longitude": 144.96897
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/tNookJ98IWTI4IZ1hiBsMBFnfQJZ0fsjsRKTsV255Rc.jpeg",
+    "photo": "/images/shops/melbourne-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "The vape corner",
+    "slug": "the-vape-corner-melbourne",
+    "address": "242 Exhibition St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.809732,
+      "longitude": 144.969887
+    },
+    "rating": 4.7,
+    "reviews": 3,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/PF47Cq6wC5caFO-MJWIwUJw50--ih3zQnc4v_w-9d8g.jpeg",
+    "photo": "/images/shops/melbourne-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "AUSTRA VAPE SHOP💨",
+    "slug": "austra-vape-shop-melbourne",
+    "address": "Melbourne Pl",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.80491,
+      "longitude": 144.95286
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/PJ6RDUnr-OJgP-K3oDs9QG4t_nt3Sn2mA6l4WfB830M.jpeg",
+    "photo": "/images/shops/melbourne-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "Benji. Vape store",
+    "slug": "benji-vape-store-melbourne",
+    "address": "Little Collins St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.817906,
+      "longitude": 144.965231
+    },
+    "rating": 4.9,
+    "reviews": 9,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/tn5PpTHFdLP2E81n0_joFMqR7A7-Cq0U9voA3XtCAnE.jpeg",
+    "photo": "/images/shops/melbourne-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "Thunderbolt Vape Delivery Service",
+    "slug": "thunderbolt-vape-delivery-service-melbourne",
+    "address": "260 Spencer St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.814334,
+      "longitude": 144.952704
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/bw1xYf-Z7ohePSN10ZosrDi7CEfuhkyKGhgW0cA3NSg.jpeg",
+    "photo": "/images/shops/melbourne-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "THC EXOTIC VAPE /CARTS",
+    "slug": "thc-exotic-vape-carts-melbourne",
+    "address": "200 Queen St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.813554,
+      "longitude": 144.960377
+    },
+    "rating": 4.8,
+    "reviews": 4,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEex_cTjvg-8ww9nml0H9n4hKys62Rew9jbIQ38i2_MKhIv7Dvzn8Viu_DkcYgfwitnncamoiBjN3UOksc1zHSujzgivYKVSQ3m_CzcGrSkukJ2cMH5Z0ShSTTeTu2DHjh4QMYCWT6PEXUF=w90-h90-n-k-no-l75",
+    "photo": "/images/shops/melbourne-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "Australia Vape Cannabis House",
+    "slug": "australia-vape-cannabis-house-melbourne",
+    "address": "Victoria Parade",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.809096,
+      "longitude": 144.982348
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/WInWe4Z5qyrODYOCbcKhPffg86CLi5Fz05HFKiQEXNs.jpeg",
+    "photo": "/images/shops/melbourne-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "Luxe vapor Store",
+    "slug": "luxe-vapor-store-melbourne",
+    "address": "Bourke St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.816707,
+      "longitude": 144.9572
+    },
+    "rating": 4.4,
+    "reviews": 5,
+    "phone": "+61 468 107 343",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/f3RqSN0tfKsfirFNhzpS7YAziICyfBcy0Akogn5JCrU.jpeg",
+    "photo": "/images/shops/melbourne-15.jpg",
+    "hours": null
+  },
+  {
+    "name": "Wholesale Vape shop",
+    "slug": "wholesale-vape-shop-melbourne",
+    "address": "1 Bank St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.832001,
+      "longitude": 144.969659
+    },
+    "rating": 5,
+    "reviews": 3,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/_W6ctuQcOw61MW_s27kxmA8-8qh7VN62QmDQD8_mn2E.jpeg",
+    "photo": "/images/shops/melbourne-16.jpg",
+    "hours": null
+  },
+  {
+    "name": "Muha Med Vape Shop",
+    "slug": "muha-med-vape-shop-melbourne",
+    "address": "217 Lonsdale St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.811406,
+      "longitude": 144.965773
+    },
+    "rating": 4.5,
+    "reviews": 2,
+    "phone": "",
+    "website": "",
+    "type": "Variety store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/Lqd1K5lOzp3c7W62uCPYVpbdQVNnbzVE2H6txKBgyqs.webp",
+    "photo": "/images/shops/melbourne-17.jpg",
+    "hours": null
+  },
+  {
+    "name": "Queens vape shop delivery",
+    "slug": "queens-vape-shop-delivery-melbourne",
+    "address": "Degraves St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.817315,
+      "longitude": 144.965805
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/cYTozk3hD8TU0p527AJ4JFzSY0mkWeIjxjGhCp8o6lk.webp",
+    "photo": "/images/shops/melbourne-18.jpg",
+    "hours": null
+  },
+  {
+    "name": "Mega Vape Shop",
+    "slug": "mega-vape-shop-melbourne",
+    "address": "Park St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.834318,
+      "longitude": 144.962985
+    },
+    "rating": 5,
+    "reviews": 4,
+    "phone": "",
+    "website": "",
+    "type": "Store fixture supplier",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/AMA1wcjNSTurbBK0ih45RFUHM3D-_VYhLiaanMQ7leM.jpeg",
+    "photo": "/images/shops/melbourne-19.jpg",
+    "hours": null
+  },
+  {
+    "name": "Thc vape shop",
+    "slug": "thc-vape-shop-melbourne",
+    "address": "221 Queen St",
+    "city": "melbourne",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -37.81342,
+      "longitude": 144.959796
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 258 106",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368e2a688552810a95de0/images/cOZ_yHkSIApWDWeyUtFlSNcBr40USIQned-CfHDwwYc.jpeg",
+    "photo": "/images/shops/melbourne-20.jpg",
+    "hours": null
+  },
+  {
+    "name": "Get Disposable Vapes",
+    "slug": "get-disposable-vapes-brisbane",
+    "address": "Margaret St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.458397,
+      "longitude": 153.042752
+    },
+    "rating": 5,
+    "reviews": 4,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/Zf40ipuXgg3UOYMIZfJZSdsjHH0xtLExqYsXJKCEN3U.jpeg",
+    "photo": "/images/shops/brisbane-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Fast Vape Delivery 24H",
+    "slug": "fast-vape-delivery-24h-brisbane",
+    "address": "127 Creek St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.465657,
+      "longitude": 153.027773
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/n4HEERRAD-QPCzxqkY2lPpNy_t5IduPe3cHcoTwRiZc.webp",
+    "photo": "/images/shops/brisbane-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Tune store vape shop",
+    "slug": "tune-store-vape-shop-brisbane",
+    "address": "123 Eagle St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.46963,
+      "longitude": 153.025244
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/O7zhFeEPwT3h_1bsSGpfc-Jb0eYb5FqvNSk-3Is-Ww8.jpeg",
+    "photo": "/images/shops/brisbane-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "VAPE DISTRICT",
+    "slug": "vape-district-brisbane",
+    "address": "Adelaide St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.46691,
+      "longitude": 153.025769
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "+61 468 236 584",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/P0DTzTm48A9oPqXe9WIT2kuw3SrCXxrJVKygPqN9SWY.jpeg",
+    "photo": "/images/shops/brisbane-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "Cloud Chaser Vape Shop",
+    "slug": "cloud-chaser-vape-shop-brisbane",
+    "address": "88 Charlotte St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.471136,
+      "longitude": 153.026621
+    },
+    "rating": 3.5,
+    "reviews": 4,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/MnEHPVnhSOXEK6NPIm11AHSfR7gR46371KbHYJknEms.jpeg",
+    "photo": "/images/shops/brisbane-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "Moonlight vape shop",
+    "slug": "moonlight-vape-shop-brisbane",
+    "address": "Melbourne St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.475108,
+      "longitude": 153.016396
+    },
+    "rating": 3.7,
+    "reviews": 3,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/7VeElicaoJua1MuTiZM33DdKazLIv5uFtuT1DxS73cc.jpeg",
+    "photo": "/images/shops/brisbane-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Vault",
+    "slug": "vape-vault-brisbane",
+    "address": "Melbourne St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.475162,
+      "longitude": 153.01644
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "+61 468 108 682",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/TQcSKmoW8Y57qtlykpVloJtk9wBf6FdIiQ64R68OJj0.webp",
+    "photo": "/images/shops/brisbane-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Capital Vape Brisbane",
+    "slug": "capital-vape-brisbane-brisbane",
+    "address": "Queen St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.467599,
+      "longitude": 153.027883
+    },
+    "rating": 4.8,
+    "reviews": 4,
+    "phone": "+61 468 257 590",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/wHZ3FrrsaU2cTFy-J0-nBek-BqKGhUYgnoAzGEHloAI.jpeg",
+    "photo": "/images/shops/brisbane-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Shop AUS",
+    "slug": "vape-shop-aus-brisbane",
+    "address": "70 Mary St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.472196,
+      "longitude": 153.02681
+    },
+    "rating": 2.3,
+    "reviews": 4,
+    "phone": "+61 468 228 243",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/LF6F17HvxorT0iOwxCGVbO2pj-bA8L3P-ysrWYYS9BE.webp",
+    "photo": "/images/shops/brisbane-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "IGET VapesOz",
+    "slug": "iget-vapesoz-brisbane",
+    "address": "IGET VapesOz, brisbane",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.382143,
+      "longitude": 152.993196
+    },
+    "rating": 4.8,
+    "reviews": 232,
+    "phone": "",
+    "website": "",
+    "type": "Wholesaler",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/QM_8CZXwZijwCV7jHVdEOfGld7iCbhV-8OzCrbIHzW4.jpeg",
+    "photo": "/images/shops/brisbane-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Shop QLD",
+    "slug": "vape-shop-qld-brisbane",
+    "address": "Sydney St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.470699,
+      "longitude": 153.045764
+    },
+    "rating": 3,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/MZr82oKzOPRmWGe0aDdrd5qXow2vP4Um9ag_OnUxZO0.jpeg",
+    "photo": "/images/shops/brisbane-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "Aura vapes south bank",
+    "slug": "aura-vapes-south-bank-brisbane",
+    "address": "George Croft La",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.476242,
+      "longitude": 153.017041
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 468 227 726",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/20RKyV4ourZVQQCTmu3kqSN7hKdrlqYlfTeKO7VfwNE.webp",
+    "photo": "/images/shops/brisbane-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Paradise smoke vape",
+    "slug": "paradise-smoke-vape-brisbane",
+    "address": "Melbourne St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.489815,
+      "longitude": 152.982519
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/lxZ-MmLyQN-ERMCCHK2QtBh8HR-1q-yfjI0Cy8-X1og.jpeg",
+    "photo": "/images/shops/brisbane-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Super Shop",
+    "slug": "vape-super-shop-brisbane",
+    "address": "241 Adelaide St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.466782,
+      "longitude": 153.027477
+    },
+    "rating": 3,
+    "reviews": 2,
+    "phone": "+61 455 245 333",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/YdDM-R7J94cyGD_XUQgWe-u-uhufzCoA58RlbVJUjjI.jpeg",
+    "photo": "/images/shops/brisbane-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "Disposable vape",
+    "slug": "disposable-vape-brisbane",
+    "address": "Queen St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.465275,
+      "longitude": 153.025256
+    },
+    "rating": 4.7,
+    "reviews": 3,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/zHGgsQPfPZsSi3j0LvlLTwneE0EH5CmI42Eu5f-e_-4.jpeg",
+    "photo": "/images/shops/brisbane-15.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape World Australia",
+    "slug": "vape-world-australia-brisbane",
+    "address": "Vape World Australia, brisbane",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.442092,
+      "longitude": 136.013279
+    },
+    "rating": 4.9,
+    "reviews": 567,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/UGa87cmekEvvK7ty3ZbCIh887CUyi_k3PZCOuXGmohE.jpeg",
+    "photo": "/images/shops/brisbane-16.jpg",
+    "hours": null
+  },
+  {
+    "name": "Prime Vape Delivery",
+    "slug": "prime-vape-delivery-brisbane",
+    "address": "230 Brunswick St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.456235,
+      "longitude": 153.033615
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "+61 480 802 445",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/shwulgNg2KS_qRUtUFYnAbRJEyimhHTWEOCLVvcy4Q0.webp",
+    "photo": "/images/shops/brisbane-17.jpg",
+    "hours": null
+  },
+  {
+    "name": "Aussie Puff Supply",
+    "slug": "aussie-puff-supply-brisbane",
+    "address": "22 Merivale St",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.474062,
+      "longitude": 153.015704
+    },
+    "rating": 3.3,
+    "reviews": 7,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/-KDIdsX6dMT6HoQqyIqOCc8DAro80d3URlszQkkhBhY.jpeg",
+    "photo": "/images/shops/brisbane-18.jpg",
+    "hours": null
+  },
+  {
+    "name": "VapourOxide Australia",
+    "slug": "vapouroxide-australia-brisbane",
+    "address": "VapourOxide Australia, brisbane",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.442092,
+      "longitude": 136.013279
+    },
+    "rating": 4.9,
+    "reviews": 255,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/oixW6qjTdSDpoTpZrRyy0ORF__TpQGbeIOlvm4d5vco.jpeg",
+    "photo": "/images/shops/brisbane-19.jpg",
+    "hours": null
+  },
+  {
+    "name": "Tabuu",
+    "slug": "tabuu-brisbane",
+    "address": "1/349 Montague Rd",
+    "city": "brisbane",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.482895,
+      "longitude": 153.003123
+    },
+    "rating": 4.9,
+    "reviews": 511,
+    "phone": "+61 7 2143 5222",
+    "website": "",
+    "type": "Pharmacy",
+    "thumbnail": "https://serpapi.com/searches/6a3368ee3882c59ddbb16e58/images/bZYHT1lMuvOP-QxkCsQ5bmKNe9RAWOI_58uT1QQMFLs.jpeg",
+    "photo": "/images/shops/brisbane-20.jpg",
+    "hours": null
+  },
+  {
+    "name": "Urban vape shop",
+    "slug": "urban-vape-shop-perth",
+    "address": "24 Mount St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.953242,
+      "longitude": 115.849068
+    },
+    "rating": 5,
+    "reviews": 5,
+    "phone": "+237 6 79 79 63 89",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/rno6AsX9Isgjm5FkOS-PbPPGIEdFWXVwRrQkG8VTe5Q.webp",
+    "photo": "/images/shops/perth-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Shop & Delivery",
+    "slug": "vape-shop-delivery-perth",
+    "address": "652 Newcastle St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.937768,
+      "longitude": 115.843176
+    },
+    "rating": 4.9,
+    "reviews": 10,
+    "phone": "+237 6 73 56 04 28",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/1fVCQuvEeSTs7FkbUTpI19FDhV5t5vjTX-wtsjJDdKk.jpeg",
+    "photo": "/images/shops/perth-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vapes District",
+    "slug": "vapes-district-perth",
+    "address": "Wellington St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.9511,
+      "longitude": 115.857988
+    },
+    "rating": 4.7,
+    "reviews": 3,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/JJghE6A2UG8C_69I-2oemCxoxJl8mVPeJUHTB-NP6jI.jpeg",
+    "photo": "/images/shops/perth-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "The Vape Cure",
+    "slug": "the-vape-cure-perth",
+    "address": "Brisbane St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.943032,
+      "longitude": 115.863519
+    },
+    "rating": 5,
+    "reviews": 8,
+    "phone": "+61 480 802 425",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/JaqTWABPs3I830JlZ0mPGV-tfI2XzL62GnlZORZYavw.webp",
+    "photo": "/images/shops/perth-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "Perth vape shop",
+    "slug": "perth-vape-shop-perth",
+    "address": "Murray St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.950898,
+      "longitude": 115.853044
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 468 207 065",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/dZVa8O-_zjN2SJG0vMhT_H65Y6bgKSZq2WH15TS6Eho.jpeg",
+    "photo": "/images/shops/perth-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "The Vape Cube",
+    "slug": "the-vape-cube-perth",
+    "address": "Brisbane St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.942522,
+      "longitude": 115.863841
+    },
+    "rating": 5,
+    "reviews": 8,
+    "phone": "+61 480 802 425",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/HElKkXt5H_p_CtBd3qMunH2QvErRIwpA2016KCGjX08.webp",
+    "photo": "/images/shops/perth-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "The Vape Form",
+    "slug": "the-vape-form-perth",
+    "address": "Brisbane St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.942995,
+      "longitude": 115.863776
+    },
+    "rating": 5,
+    "reviews": 8,
+    "phone": "+61 480 802 425",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/yflYUDLbspdMQCTrWwZYROeWQqGRFYO6NLWlrubM5Ls.webp",
+    "photo": "/images/shops/perth-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape shop middleway",
+    "slug": "vape-shop-middleway-perth",
+    "address": "Hay St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.953862,
+      "longitude": 115.857719
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/zMDUdk52_IdSw5E0P2Cd8_d8A9UeaSgSco7QwIe5HXA.jpeg",
+    "photo": "/images/shops/perth-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Central",
+    "slug": "vape-central-perth",
+    "address": "95 William St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.952745,
+      "longitude": 115.857029
+    },
+    "rating": 5,
+    "reviews": 6,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/aWiEBlZCR7caQueebRIQfoym7iNBj1aIrB1QuSrCRPU.jpeg",
+    "photo": "/images/shops/perth-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "Moonshine smoke vape shop",
+    "slug": "moonshine-smoke-vape-shop-perth",
+    "address": "Newcastle St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.943511,
+      "longitude": 115.855026
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/uRaOl9tbr5VabnjxK9xYpQv7Wc0ahr0qKPJkfHvzAhA.webp",
+    "photo": "/images/shops/perth-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Shop AUS",
+    "slug": "vape-shop-aus-perth",
+    "address": "380 Murray St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.950955,
+      "longitude": 115.854582
+    },
+    "rating": 4.7,
+    "reviews": 3,
+    "phone": "+61 468 247 351",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/skWINB5nEpeGgkwMUB0ZffHF8Nr0oA0W6EWYY4snUvE.jpeg",
+    "photo": "/images/shops/perth-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "Mega vape shop",
+    "slug": "mega-vape-shop-perth",
+    "address": "Adelaide Terrace",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.959781,
+      "longitude": 115.871857
+    },
+    "rating": 5,
+    "reviews": 6,
+    "phone": "",
+    "website": "",
+    "type": "Drug store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/CVStzIWNIHv88pBL4J7m5WiAwqvM7OpeWWlHyoRCeGc.jpeg",
+    "photo": "/images/shops/perth-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Smoke Dreams Online Vape Store",
+    "slug": "smoke-dreams-online-vape-store-perth",
+    "address": "132 Terrace Rd",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.959465,
+      "longitude": 115.865339
+    },
+    "rating": 4,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/Gnv5IqhtSy1XbzMK7IVj0T6PsDYepwM-4QYDkZx8LSQ.webp",
+    "photo": "/images/shops/perth-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "Aussie Vape house",
+    "slug": "aussie-vape-house-perth",
+    "address": "Newcastle St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.933417,
+      "longitude": 115.861261
+    },
+    "rating": 4.8,
+    "reviews": 4,
+    "phone": "+61 468 228 305",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/Eh_9uTmfvcDjzW9JNaz1BA9FO-t6lwiMewXjNrc5gmc.jpeg",
+    "photo": "/images/shops/perth-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "Perth Vape Express",
+    "slug": "perth-vape-express-perth",
+    "address": "200 Murray St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.952484,
+      "longitude": 115.85994
+    },
+    "rating": 4.7,
+    "reviews": 3,
+    "phone": "+61 468 244 375",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEUbRqym44YoXMY6zNmQxZ86wByAgEvzB8gKrvYEsNZIBIVDMxr8F18HQDlcR4D1a1mq-jG95N79cQjatcb9wkUZk1E7mMBqHhPaTXtLeQ_m5ucB_ej7OlWH6-ygB6pW_LxZAXPU_q2HpXa=w90-h90-n-k-no-l75",
+    "photo": "/images/shops/perth-15.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape xpress hub",
+    "slug": "vape-xpress-hub-perth",
+    "address": "Brisbane St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.944861,
+      "longitude": 115.862643
+    },
+    "rating": 3.9,
+    "reviews": 7,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/1L1zKKV4r76V3nRpDF0F3TeALSA2G-9Z1AoL5_zvLZQ.jpeg",
+    "photo": "/images/shops/perth-16.jpg",
+    "hours": null
+  },
+  {
+    "name": "Velvet clouds co.",
+    "slug": "velvet-clouds-co-perth",
+    "address": "98 St Georges Terrace",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.955221,
+      "longitude": 115.85784
+    },
+    "rating": 3.2,
+    "reviews": 5,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/sBJsdjV-kjzBdRVqvyWs9OXqcw_eLKSDIQGRsrjNQ6Q.jpeg",
+    "photo": "/images/shops/perth-17.jpg",
+    "hours": null
+  },
+  {
+    "name": "Top Run Vape shop",
+    "slug": "top-run-vape-shop-perth",
+    "address": "Glendower St",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.939922,
+      "longitude": 115.871212
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 250 980",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/xDDSDzYmvP-rfTDn--Hzud6X7CKaq8qlWvBV4SdUIMU.webp",
+    "photo": "/images/shops/perth-18.jpg",
+    "hours": null
+  },
+  {
+    "name": "Whole Sale Vape Store",
+    "slug": "whole-sale-vape-store-perth",
+    "address": "100 George Way",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -32.010415,
+      "longitude": 115.935811
+    },
+    "rating": 4.9,
+    "reviews": 7,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/6oSPa-ZEMVAahLqJVpj4r7STkv4qHdnDPoecpDvLDRo.jpeg",
+    "photo": "/images/shops/perth-19.jpg",
+    "hours": null
+  },
+  {
+    "name": "Iget vape shop",
+    "slug": "iget-vape-shop-perth",
+    "address": "453 Orrong Rd",
+    "city": "perth",
+    "state": "WA",
+    "coordinates": {
+      "latitude": -31.988442,
+      "longitude": 115.940075
+    },
+    "rating": 5,
+    "reviews": 8,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3368f74707f130dde971d3/images/sBtkrhIt3U1g8b0U-MgIMBur5QHbSzthJCwCVEGmH3Y.jpeg",
+    "photo": "/images/shops/perth-20.jpg",
+    "hours": null
+  },
+  {
+    "name": "Get Disposable vapes",
+    "slug": "get-disposable-vapes-adelaide",
+    "address": "Hindley St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.924013,
+      "longitude": 138.589869
+    },
+    "rating": 5,
+    "reviews": 4,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/XXpaScEouoYvP8iGjLgRMcSHtCdvp2ShNpMCmDXZEvM.jpeg",
+    "photo": "/images/shops/adelaide-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Shop AUS",
+    "slug": "vape-shop-aus-adelaide",
+    "address": "116 Waymouth St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.925538,
+      "longitude": 138.595483
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 247 351",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/jU3unrsNwXJZeus3ivdg6675KWwxJTocnsdP8R3pfqE.jpeg",
+    "photo": "/images/shops/adelaide-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Disposable Vape",
+    "slug": "disposable-vape-adelaide",
+    "address": "Victoria Square",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.92998,
+      "longitude": 138.612182
+    },
+    "rating": 3,
+    "reviews": 4,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/fv9gACCjDMTFeXzn-fSVjzmauQstgtT9SnbSfUOjEB8.jpeg",
+    "photo": "/images/shops/adelaide-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Cloud sky vape shop",
+    "slug": "cloud-sky-vape-shop-adelaide",
+    "address": "Melbourne St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.907399,
+      "longitude": 138.606723
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/667c5umk_Mt1Mx3DyOUet2bHV6chXM0GLvO3ERX4WOU.jpeg",
+    "photo": "/images/shops/adelaide-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "VAPE ON KING CO.",
+    "slug": "vape-on-king-co-adelaide",
+    "address": "Melbourne St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.907399,
+      "longitude": 138.606723
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/KVf5tmnicFFLq3RfcP765u0f7jTZCN-G4IIYHF8_80s.jpeg",
+    "photo": "/images/shops/adelaide-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "Disposable vapes store Australia",
+    "slug": "disposable-vapes-store-australia-adelaide",
+    "address": "Melbourne St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.907399,
+      "longitude": 138.606723
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/UOFt5MhTNDihi52eiFfxZtD81WNtMFkQT-7syhd6qko.jpeg",
+    "photo": "/images/shops/adelaide-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Sky vape cannabis shop",
+    "slug": "sky-vape-cannabis-shop-adelaide",
+    "address": "Melbourne St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.907399,
+      "longitude": 138.606723
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Variety store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/7QosxotzlVU-TlAslXm3Xp8WtwbtV_2b1XA1iSfoYtQ.jpeg",
+    "photo": "/images/shops/adelaide-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "420 The Vape Shop",
+    "slug": "420-the-vape-shop-adelaide",
+    "address": "Grote St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.929178,
+      "longitude": 138.596949
+    },
+    "rating": 1,
+    "reviews": 2,
+    "phone": "+61 468 108 297",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/SqCJDWaCB8xHSBGqGvEiVW9e1k_s5b18z3osdoW35Ss.jpeg",
+    "photo": "/images/shops/adelaide-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vapes Lord",
+    "slug": "vapes-lord-adelaide",
+    "address": "25 Grenfell St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.924704,
+      "longitude": 138.600832
+    },
+    "rating": 1.9,
+    "reviews": 8,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/3ePDdcqnvQL4b_7tpOeAOZtYS4qybm_fg6E9QHwWvyY.jpeg",
+    "photo": "/images/shops/adelaide-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Nation Adelaide",
+    "slug": "vape-nation-adelaide-adelaide",
+    "address": "82 King William St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.918422,
+      "longitude": 138.620605
+    },
+    "rating": 5,
+    "reviews": 4,
+    "phone": "+61 468 232 084",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/tcF8VT8SHySR7iW86Wm4EC9aJyNi1ZLOio-uxpiUnv8.jpeg",
+    "photo": "/images/shops/adelaide-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "Exotic Vape Shop & Buds",
+    "slug": "exotic-vape-shop-buds-adelaide",
+    "address": "16 Hindmarsh Square",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.923225,
+      "longitude": 138.606278
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/xg2rs-K94FhHJYaGDbhE8q14TMBHXXljK7UYmPHGgyM.jpeg",
+    "photo": "/images/shops/adelaide-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "Disposable vape",
+    "slug": "disposable-vape-adelaide-11",
+    "address": "Peel St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.924602,
+      "longitude": 138.59695
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/Xn3KIJj42Z-bScc8HjQ80WYl8aGnnavjt3Qgz92D0Uw.webp",
+    "photo": "/images/shops/adelaide-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Get Disposable Vapes",
+    "slug": "get-disposable-vapes-adelaide-12",
+    "address": "Glen Osmond Rd",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.950385,
+      "longitude": 138.626447
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/MdP1WhEwD4gSoGOrVMzGlZvM8HxAh0kxgf6FWA8Q86M.jpeg",
+    "photo": "/images/shops/adelaide-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "King&vape shop",
+    "slug": "kingvape-shop-adelaide",
+    "address": "97 Pirie St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.932026,
+      "longitude": 138.598423
+    },
+    "rating": 4.7,
+    "reviews": 7,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/csBAuracdGVRShsQ3ycvBmnJKF20ZxZOGz8wtvfpIqc.jpeg",
+    "photo": "/images/shops/adelaide-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "Tom's vape shop",
+    "slug": "toms-vape-shop-adelaide",
+    "address": "68 Elizabeth St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.926913,
+      "longitude": 138.591959
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+237 6 55 27 82 68",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/PCCTyS14vNT4A6-QKi2atmnC2Ns2icbjHwwocL5_IW0.jpeg",
+    "photo": "/images/shops/adelaide-15.jpg",
+    "hours": null
+  },
+  {
+    "name": "TrueBlue Vapes",
+    "slug": "trueblue-vapes-adelaide",
+    "address": "Victoria Ave",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.963067,
+      "longitude": 138.598695
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "+61 468 107 495",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/v5C107SDIoRHhAWN4rTaEyYifE2Ndsdgd3xIQGVhz2Y.webp",
+    "photo": "/images/shops/adelaide-16.jpg",
+    "hours": null
+  },
+  {
+    "name": "AliWakaIget shop",
+    "slug": "aliwakaiget-shop-adelaide",
+    "address": "Melbourne St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.905748,
+      "longitude": 138.619599
+    },
+    "rating": 5,
+    "reviews": 3,
+    "phone": "+61 468 226 513",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/fcDMAjPCdTv8buUMpTnOy2CUNu9I5rPL9JK_n-GwTvM.jpeg",
+    "photo": "/images/shops/adelaide-17.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape store Adelaide",
+    "slug": "vape-store-adelaide-adelaide",
+    "address": "Jetty Rd",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.980258,
+      "longitude": 138.51675
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "+61 468 258 159",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/cYVAf5-u3fv0btKK0ljIBC3XYgrNj7T17IiKlcYBnRM.jpeg",
+    "photo": "/images/shops/adelaide-18.jpg",
+    "hours": null
+  },
+  {
+    "name": "Hope vape shop",
+    "slug": "hope-vape-shop-adelaide",
+    "address": "Perth St",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.866744,
+      "longitude": 138.561416
+    },
+    "rating": 4.2,
+    "reviews": 5,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/0ZlrA0KVmlGuT_cvUFlEnZuQ-cUzoV4FOZbQKtYcPkk.jpeg",
+    "photo": "/images/shops/adelaide-19.jpg",
+    "hours": null
+  },
+  {
+    "name": "Australia Vape Hub",
+    "slug": "australia-vape-hub-adelaide",
+    "address": "Rundle Mall",
+    "city": "adelaide",
+    "state": "SA",
+    "coordinates": {
+      "latitude": -34.932829,
+      "longitude": 138.603813
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 480 802 217",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336901f7ae8dd2a6db3ee1/images/BrevV_dbKipKsG_SUy8k0MNE9ICaeSNevwx4k5ig4js.webp",
+    "photo": "/images/shops/adelaide-20.jpg",
+    "hours": null
+  },
+  {
+    "name": "Infinity Vape Co",
+    "slug": "infinity-vape-co-gold-coast",
+    "address": "21 Crombie Ave",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -28.003073,
+      "longitude": 153.41335
+    },
+    "rating": 5,
+    "reviews": 5,
+    "phone": "+237 6 79 79 63 89",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/9XUFYvKmjpqc9iDfTk2gyF2OSlTUyhsgw10sqhVtF6A.webp",
+    "photo": "/images/shops/gold-coast-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Southport Tobacconist And Vapes",
+    "slug": "southport-tobacconist-and-vapes-gold-coast",
+    "address": "22 Railway St",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.963135,
+      "longitude": 153.411641
+    },
+    "rating": 4.2,
+    "reviews": 105,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/s7UXOo81CzqbYDcMfVSsElwwOK6HK4er3Paf3odRPwE.jpeg",
+    "photo": "/images/shops/gold-coast-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Thc vape disposable",
+    "slug": "thc-vape-disposable-gold-coast",
+    "address": "42 Nerang Broadbeach Rd",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.994108,
+      "longitude": 153.345416
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 258 106",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/ANjQHGb00QIYvfjSHiSy8lViMFgDIK5HlUK71XKmFE0.webp",
+    "photo": "/images/shops/gold-coast-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Gold Coast Vape Store",
+    "slug": "gold-coast-vape-store-gold-coast",
+    "address": "Cavill Ave",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -28.001835,
+      "longitude": 153.428407
+    },
+    "rating": 2.3,
+    "reviews": 3,
+    "phone": "+61 468 257 794",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHVJIQ9lLL9yBVaS2s5eAiDiTIoo7jtrv2wuOuBfsb4hwn_YX4vlKpLmgHkQTHVFJUlfN0Z3A9iqul6AqqMcDrUoFl8p4l5gIYQvkIvy86yY5N16Dmr25_0rhnMkXmH15ijwhfPWNAMWHVE=w90-h90-n-k-no-l75",
+    "photo": "/images/shops/gold-coast-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape store",
+    "slug": "vape-store-gold-coast",
+    "address": "Vape store, gold-coast",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -32.205415,
+      "longitude": 136.107369
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 494 742 424",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/Ndxg1FhszThG24gVT8XhQ7VEd0rtCYb1UaAUNOkNdYs.jpeg",
+    "photo": "/images/shops/gold-coast-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "Super V Store",
+    "slug": "super-v-store-gold-coast",
+    "address": "8/3 Michigan Dr",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.901106,
+      "longitude": 153.313213
+    },
+    "rating": 4.7,
+    "reviews": 562,
+    "phone": "",
+    "website": "",
+    "type": "Variety store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/dMkQcWw36_SkHpOqNFc9PENeAG8TBAVy9ImYmMOQ3Xw.jpeg",
+    "photo": "/images/shops/gold-coast-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Tobacconist store",
+    "slug": "tobacconist-store-gold-coast",
+    "address": "42 Cavill Ave",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -28.00189,
+      "longitude": 153.427564
+    },
+    "rating": 3.9,
+    "reviews": 37,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/0sqexCxICXEsv6_5mEhZORrpTuVhHRJW69CrXw1kPME.jpeg",
+    "photo": "/images/shops/gold-coast-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Infinity vape",
+    "slug": "infinity-vape-gold-coast",
+    "address": "Cavill Ave",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -28.001835,
+      "longitude": 153.428407
+    },
+    "rating": 3,
+    "reviews": 2,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/TcILWIcufmnpw31M5PJmMIoP-NcXFRI9OACHPpNNNig.jpeg",
+    "photo": "/images/shops/gold-coast-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape shops Gold Coast",
+    "slug": "vape-shops-gold-coast-gold-coast",
+    "address": "590 Pine Ridge Rd",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.926048,
+      "longitude": 153.373129
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "+61 494 605 930",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/lbylIEbLKCRbvS49PR41lk7pmHsPinB4VhiOZy8x07c.jpeg",
+    "photo": "/images/shops/gold-coast-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "Gold Coast Vape delivery",
+    "slug": "gold-coast-vape-delivery-gold-coast",
+    "address": "Orchid Ave",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -28.000801,
+      "longitude": 153.429568
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "+61 468 207 065",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/EvyptIzSrb-K2dIVqDyv-QlMxiUtRs7m4JuW65KgRLw.jpeg",
+    "photo": "/images/shops/gold-coast-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "THE VAPE FOR MIKE HOME",
+    "slug": "the-vape-for-mike-home-gold-coast",
+    "address": "Gold Coast Oceanway",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -28.068036,
+      "longitude": 153.44408
+    },
+    "rating": 3.7,
+    "reviews": 3,
+    "phone": "+61 480 804 453",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/IKaTiW3emxH8iCLbbLZoY6xr_S06IqD7earMgaNiR1c.jpeg",
+    "photo": "/images/shops/gold-coast-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "Gold Coast Vape Hub",
+    "slug": "gold-coast-vape-hub-gold-coast",
+    "address": "3177 Gold Coast Hwy",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.999436,
+      "longitude": 153.428842
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 228 868",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/BowdEMcF9NbwwymBxr3A88NY7Q_mdbcyLR13Sp0ooyw.webp",
+    "photo": "/images/shops/gold-coast-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Get Disposable Vapes",
+    "slug": "get-disposable-vapes-gold-coast",
+    "address": "Seaworld Dr",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.965622,
+      "longitude": 153.399689
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/IQ_fTOen53ss77XtqYoWOgVcKKFwxxUgJCSewj9Xglo.jpeg",
+    "photo": "/images/shops/gold-coast-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "Nox Thc vape smoke store au",
+    "slug": "nox-thc-vape-smoke-store-au-gold-coast",
+    "address": "20 Seaworld Dr",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.969098,
+      "longitude": 153.427492
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 231 877",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/AEuTTn0zxP7K6AzSelp6Q0vPn7i2dNDPJC3sqPwgQFk.jpeg",
+    "photo": "/images/shops/gold-coast-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape sales masters",
+    "slug": "vape-sales-masters-gold-coast",
+    "address": "Convery Cres",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -28.017637,
+      "longitude": 153.342422
+    },
+    "rating": 5,
+    "reviews": 6,
+    "phone": "+61 468 251 506",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/J1g2IoABkqFREMqdv1yPuJs1gYu6khlQ1P_vdMgHuOc.jpeg",
+    "photo": "/images/shops/gold-coast-15.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape wholesale Store",
+    "slug": "vape-wholesale-store-gold-coast",
+    "address": "167 Currumburra Rd",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.98129,
+      "longitude": 153.383013
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/Yam4g8JgIr117LBtLg75ta-jm86Ov9c-TWREeZsQ3jE.jpeg",
+    "photo": "/images/shops/gold-coast-16.jpg",
+    "hours": null
+  },
+  {
+    "name": "Iget vape shop",
+    "slug": "iget-vape-shop-gold-coast",
+    "address": "178A Alison Rd",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -28.024148,
+      "longitude": 153.363895
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/bopvdRUONbjIJfCCFYGkiHRjLPrDTt94wOQh2zrHEIk.jpeg",
+    "photo": "/images/shops/gold-coast-17.jpg",
+    "hours": null
+  },
+  {
+    "name": "Gold Coast Smoke and Vape Shop",
+    "slug": "gold-coast-smoke-and-vape-shop-gold-coast",
+    "address": "Gold Coast Smoke and Vape Shop, gold-coast",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -37.972566,
+      "longitude": 145.053135
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 108 482",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/SW9OTyCPWzHO2wrVKfH17ldEyoyBO_t-f0XXjchkzXg.jpeg",
+    "photo": "/images/shops/gold-coast-18.jpg",
+    "hours": null
+  },
+  {
+    "name": "Legendary Vape SHOP",
+    "slug": "legendary-vape-shop-gold-coast",
+    "address": "Gold Coast Hwy",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -28.107359,
+      "longitude": 153.464755
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/kWa24n0bJu1jkOXEwQii56hsBdGpyxZOuNKg1vuwZSY.webp",
+    "photo": "/images/shops/gold-coast-19.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Varry Shop Australia",
+    "slug": "vape-varry-shop-australia-gold-coast",
+    "address": "Coomera Grand Dr",
+    "city": "gold-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.944054,
+      "longitude": 153.307779
+    },
+    "rating": 1,
+    "reviews": 2,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33690bc986af478fdadcd9/images/cq87lVN7Qs56v3_-NyvhCYNtByBt2FVb86H8Wi38Xwk.jpeg",
+    "photo": "/images/shops/gold-coast-20.jpg",
+    "hours": null
+  },
+  {
+    "name": "The Vape delivery store canberra",
+    "slug": "the-vape-delivery-store-canberra-canberra",
+    "address": "Bunda St",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.279034,
+      "longitude": 149.133251
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 108 268",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/pBKAh6YCqv41hjmQUMI13NOI4mTXV3snqFehmGkQxSE.jpeg",
+    "photo": "/images/shops/canberra-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Luxe Vape Co.",
+    "slug": "luxe-vape-co-canberra",
+    "address": "Northbourne Ave",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.268824,
+      "longitude": 149.130993
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "+61 485 828 488",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/B-3Cfu3lm5XAQZNnTxAB6LLMTrlr1z5A4h3zsfA7FB8.jpeg",
+    "photo": "/images/shops/canberra-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Canberra Vape Express",
+    "slug": "canberra-vape-express-canberra",
+    "address": "Lonsdale St",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.273421,
+      "longitude": 149.132672
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 468 108 384",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/Ts0jPywUhONcMaeudjgPnnMFPgu0Kv0SlwhOZzye32A.jpeg",
+    "photo": "/images/shops/canberra-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Hub Australia",
+    "slug": "vape-hub-australia-canberra",
+    "address": "New South Wales Cres",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.315013,
+      "longitude": 149.133616
+    },
+    "rating": 4.3,
+    "reviews": 3,
+    "phone": "+61 468 245 448",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/Pib7lKreMsWro8e7WEQvLhm5EIKd8yUfbSCr2LKbpQg.jpeg",
+    "photo": "/images/shops/canberra-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape store",
+    "slug": "vape-store-canberra",
+    "address": "101-103 London Cct",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.279176,
+      "longitude": 149.129817
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 494 722 347",
+    "website": "",
+    "type": "Smoke shop",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/ck1WPp13nfKlAMjZ3-1l-g2RmLRfU_ZTsfYi3R-x6eg.jpeg",
+    "photo": "/images/shops/canberra-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "FreshDraw Vape Care",
+    "slug": "freshdraw-vape-care-canberra",
+    "address": "Sydney Ave",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.311952,
+      "longitude": 149.13041
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 468 242 101",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/8ALJCW5ADSp2q4nzkpa4LFEOJRCSNbLJYagD1ENb_44.jpeg",
+    "photo": "/images/shops/canberra-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "BongsnBits",
+    "slug": "bongsnbits-canberra",
+    "address": "Adam&Eve Building, 107 Gladstone St",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.322675,
+      "longitude": 149.181288
+    },
+    "rating": 3.6,
+    "reviews": 20,
+    "phone": "+61 2 6162 0083",
+    "website": "",
+    "type": "Smoke shop",
+    "thumbnail": "https://serpapi.com/images/i/UklGRtACAABXRUJQVlA4IMQCAAAQCgCdASpcAFwAPtFoqlGoJiOio5v4wQAaCWNszmq5rhfcOIADV6KS1KGiFiAeetm5fPf9H5sOVyJ1SX9GuyUU_cJVGUAA6ADsvTonbRUwWW4h4qrR9xrGAAD-9jQ636Raa5IqDfZY43y_SGG9Gu_rPtU78gqPWWhaTUM3AktqAHzxUI0o2qe4T5jTILf_jTU0HHCEopYT2QEC2YcwIYl1WMYn9DxFdZb70JX_exCXuDfgdHoeJzobgAjiUB8ZcoPi-KZXmc67Ua76G_S4YOR3tjs42TieYS2N1P7BIjOKMvLZWUZISdHEp-usPrEf4df6n6md_gNMP_71foP_4JR_96_z3wqWn8_3QU1Zh9fYG_PnCBaR17fXhSZxz2dN6I3ZLB7zlH-IjeubWo3E6zhQhTCT1FpJXWiZnuNiziE086dqBVZt1OZ-0fpx_-r9Z_8XIr_fxJprd5ZAAR8MXHfKPLv_NjhPel_9w_euv6p_e-xrxH_Te5hWRvHOvLxl5X9ua8eB1cykzNi9ntrJ_K2gWmEGI8wQoyrsqAb3GKojA_8dNbNQVAVictCMpLFL2j67MKCXLNR_q6xLg_wKplrunBLfMC9yf_gr6d7_-JjMiwL6Z0CmGn98_db56Ef-Y_PG8hpok-fec5KrmxpGkfJ5BaB64z2XJq3LzAnUTZ6QLpEVA-i-_ozjRMjvUd_fUctJt23El27g_6PqwqrS5LtFnWcqKouR-EwG_jyGmeO5E_rHxDE5TXcTlJS_eZl0S27R0qhjqsAtZ_bfMUZGxR8RuSG-j5P3wbKd8REtfhQbKeBpGc4f9TL_HMqEv1EyExKY1gPlZlz3EamzyxPj5fJ9fOQEozMhfrx9rF7HUw3zG021Ng8gTvzBBPasob-vTmcvBA-zKDIjAog1dJqG8XQZnl5tPDkNuieu7Y7hWaiFVVwIAAA.webp",
+    "photo": "/images/shops/canberra-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Capital Tobacconist and Mart",
+    "slug": "capital-tobacconist-and-mart-canberra",
+    "address": "G2/42 Mort St",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.272432,
+      "longitude": 149.132073
+    },
+    "rating": 4.8,
+    "reviews": 102,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/3Qoc8ZNsX3bCeMOBGKtrRHZegg8Go-3W8xfrd3dLg_4.jpeg",
+    "photo": "/images/shops/canberra-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "Premium Vape Trees",
+    "slug": "premium-vape-trees-canberra",
+    "address": "26 Narellan St",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.277278,
+      "longitude": 149.133216
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 268 724",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/Nsjdxd45AIHIUnKWyg0bfP4ZhmDiOkHc1rx6J8wvgPw.jpeg",
+    "photo": "/images/shops/canberra-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "Flavors Shop Vape",
+    "slug": "flavors-shop-vape-canberra",
+    "address": "Hobart Pl",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.279247,
+      "longitude": 149.126698
+    },
+    "rating": 4,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Drug store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/U_yeo9SDli1PZJcZ8gOFCKwQW7nt6VzhM63_dyZaDWQ.jpeg",
+    "photo": "/images/shops/canberra-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "Aussie vape connect",
+    "slug": "aussie-vape-connect-canberra",
+    "address": "Canberra Ave",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.316193,
+      "longitude": 149.142483
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 480 804 914",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/elWxU2pP2jEB17S34CVHcbcPFPn6GS1isZUaRbqEhrU.jpeg",
+    "photo": "/images/shops/canberra-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "the Big puff",
+    "slug": "the-big-puff-canberra",
+    "address": "65 Northbourne Ave",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.277239,
+      "longitude": 149.129046
+    },
+    "rating": 2.6,
+    "reviews": 5,
+    "phone": "",
+    "website": "",
+    "type": "Cannabis store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/WjANnuIO45qzzqFS93Y_cj5TD84cy2BXAAURvmKdxoI.png",
+    "photo": "/images/shops/canberra-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Get Disposable Vapes",
+    "slug": "get-disposable-vapes-canberra",
+    "address": "Perth Ave",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.305311,
+      "longitude": 149.116894
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/eGjlXE039c6FDpIc-ZQh7X6gzgtg9_aDa9EeBCPfIHo.jpeg",
+    "photo": "/images/shops/canberra-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "The Lonsdale Tobacconist & Convenience",
+    "slug": "the-lonsdale-tobacconist-convenience-canberra",
+    "address": "129/24 Lonsdale St",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.272907,
+      "longitude": 149.133201
+    },
+    "rating": 4.1,
+    "reviews": 34,
+    "phone": "+61 449 846 204",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/KNfcJ2ncnkBPIFo2dX28KQw0PjNG0lhnebCDT_3u0y4.jpeg",
+    "photo": "/images/shops/canberra-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "DISPOSABLE VAPE SHOP & DELIVERY 24H",
+    "slug": "disposable-vape-shop-delivery-24h-canberra",
+    "address": "337 Canberra Ave",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.336738,
+      "longitude": 149.178683
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/3t6x0ibz3-Tv1wfKrYcq27Zj090MmRHaTD_C7MHwe_0.webp",
+    "photo": "/images/shops/canberra-15.jpg",
+    "hours": null
+  },
+  {
+    "name": "Gateway Tobacconist Woden",
+    "slug": "gateway-tobacconist-woden-canberra",
+    "address": "6 Furzer St",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.340918,
+      "longitude": 149.083709
+    },
+    "rating": 4.8,
+    "reviews": 142,
+    "phone": "+61 427 749 489",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFibThSSWiRJRMYi_wRaupVZnCoYXyB1o11hMLf5pA7DuAQbleCFKrWXICBZfRETAw67f2h1hZOB1oJm5NHQ8h4_nTrvhFwtd0xe90gmdJTB_SqDCtSSq3meIUwvccbFou5WXWH4BmzJIcz=w90-h90-n-k-no-l75",
+    "photo": "/images/shops/canberra-16.jpg",
+    "hours": null
+  },
+  {
+    "name": "the brown store",
+    "slug": "the-brown-store-canberra",
+    "address": "86 Northbourne Ave",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.273763,
+      "longitude": 149.130461
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/vfqnLUMccL-vaYSAGtn6AsiEOaF0kH4FoRdk0wn21O4.jpeg",
+    "photo": "/images/shops/canberra-17.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape store Gazoo",
+    "slug": "vape-store-gazoo-canberra",
+    "address": "Hobart Pl",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.27908,
+      "longitude": 149.126687
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Drug store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/RBOPbtlECR-lURs2ikFrWaLf2bge9d3xBSow-IeR440.webp",
+    "photo": "/images/shops/canberra-18.jpg",
+    "hours": null
+  },
+  {
+    "name": "Tobacconist & Co. Giralang",
+    "slug": "tobacconist-co-giralang-canberra",
+    "address": "unit a6/70 Canopus Cres",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.213054,
+      "longitude": 149.0955
+    },
+    "rating": 4.7,
+    "reviews": 26,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE8lTTkBSQQBF_T-xUPL_KwLtfhp7g9M0C0BJKShR_n39Z4fczcYeEE3rov6Z3jQEDGwnj1F0kSTMgPfw2ThdK19xiDFRHZPMAmN3mxXJhKJZGuX4GJHpLdnFaOFemisfV826X0D1Pws5z9=w90-h90-n-k-no-l75",
+    "photo": "/images/shops/canberra-19.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape colony 4453",
+    "slug": "vape-colony-4453-canberra",
+    "address": "Sydney Ave",
+    "city": "canberra",
+    "state": "ACT",
+    "coordinates": {
+      "latitude": -35.312044,
+      "longitude": 149.130091
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 226 590",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336916ff7aa225c3182e57/images/Ao-hfq4w3sOoa4xnwwrO037Avy93e9npIEEJRwyzSo8.jpeg",
+    "photo": "/images/shops/canberra-20.jpg",
+    "hours": null
+  },
+  {
+    "name": "Hobart Vape And Smoke",
+    "slug": "hobart-vape-and-smoke-hobart",
+    "address": "40 Elizabeth St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.882113,
+      "longitude": 147.3285
+    },
+    "rating": 4.5,
+    "reviews": 2,
+    "phone": "+61 468 257 590",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/zfF9WvY1YKPTtJZhefGCMM0hVPyuZbpVApjpJCNVoe0.jpeg",
+    "photo": "/images/shops/hobart-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Premium Vape Hobart",
+    "slug": "premium-vape-hobart-hobart",
+    "address": "Salamanca Pl",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.886695,
+      "longitude": 147.33329
+    },
+    "rating": 4.8,
+    "reviews": 4,
+    "phone": "+61 468 108 384",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/PYCZPNTFpnLnlLbl_J1BYqW9BehmJs6WEUjwy8Rq15U.jpeg",
+    "photo": "/images/shops/hobart-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Shop AUS",
+    "slug": "vape-shop-aus-hobart",
+    "address": "339 Liverpool St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.887283,
+      "longitude": 147.320296
+    },
+    "rating": 4,
+    "reviews": 4,
+    "phone": "+61 468 247 351",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/j_Eu40xCyyy1otVlS1fg0t1MwQXmmnPO_YM3c1VtffE.jpeg",
+    "photo": "/images/shops/hobart-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Platinum",
+    "slug": "vape-platinum-hobart",
+    "address": "Brisbane St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.880411,
+      "longitude": 147.322212
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "+61 468 107 191",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/8y_7eNIQ8QHvCstiVbnbLRcDuDcCuDli_kzkfgogQDY.webp",
+    "photo": "/images/shops/hobart-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Store_Ausi",
+    "slug": "vape-storeausi-hobart",
+    "address": "Brooke St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.883826,
+      "longitude": 147.330835
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 468 244 527",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/f-DBSuG9Yg3rlSMCFdb5Ci2txoENPVkdKJFHxVhLpWg.jpeg",
+    "photo": "/images/shops/hobart-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Nation Australia",
+    "slug": "vape-nation-australia-hobart",
+    "address": "Brisbane St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.879112,
+      "longitude": 147.323551
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "+61 468 240 342",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/BL10hCu6gQJb9dznmfLkkKowxfH_cOJCtv7gsJ1znko.webp",
+    "photo": "/images/shops/hobart-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Coastline Vape Hobart",
+    "slug": "coastline-vape-hobart-hobart",
+    "address": "173 Elizabeth St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.87961,
+      "longitude": 147.323766
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "+61 480 803 123",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/HTI4JZ7dyTH0AKLh14izNGz1RYR8m25WH565sYf3cDo.webp",
+    "photo": "/images/shops/hobart-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Mix vape shop",
+    "slug": "mix-vape-shop-hobart",
+    "address": "Brisbane St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.87791,
+      "longitude": 147.323047
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Drug store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/mExvU0CgZk9nMvZabV05GSPB8ln8bf9VCG90pb3StqU.jpeg",
+    "photo": "/images/shops/hobart-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "vape shop hub",
+    "slug": "vape-shop-hub-hobart",
+    "address": "Brisbane St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.874201,
+      "longitude": 147.321727
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/aNhnyS2LW_EJ8YP1ds1K0qBhFqLZW5ZUGoofCscLfzQ.webp",
+    "photo": "/images/shops/hobart-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "HOME FOR VAPES",
+    "slug": "home-for-vapes-hobart",
+    "address": "Brisbane St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.8806,
+      "longitude": 147.321991
+    },
+    "rating": 4.7,
+    "reviews": 13,
+    "phone": "+61 480 802 004",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/OilZgFIl4bVKx7FGHkBtCMmcJbjXJj3WufunkcDArtE.jpeg",
+    "photo": "/images/shops/hobart-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "Counters Vape Shop",
+    "slug": "counters-vape-shop-hobart",
+    "address": "210 Bathurst St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.885396,
+      "longitude": 147.319789
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 480 802 928",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/jZ0i0VSw-dH3_BVEAOOrZP5VqmxpP713BZYEtcaC6IQ.webp",
+    "photo": "/images/shops/hobart-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "Qualms vape store",
+    "slug": "qualms-vape-store-hobart",
+    "address": "96 Bathurst St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.88101,
+      "longitude": 147.325912
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/XTmjlfs4in3p_wjIa3lxtvCFD1bkdbZU5rr1LDm5vw0.jpeg",
+    "photo": "/images/shops/hobart-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape shop AuS",
+    "slug": "vape-shop-aus-hobart-12",
+    "address": "Brisbane St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.880411,
+      "longitude": 147.322212
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 485 841 319",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/HLLJWVSnBdlRqIqleTeKBAOKnR_c-80dgbeZ7aIPfco.webp",
+    "photo": "/images/shops/hobart-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "FREECHOICE TOBACCONIST HOBART",
+    "slug": "freechoice-tobacconist-hobart-hobart",
+    "address": "384a Elizabeth St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.873366,
+      "longitude": 147.315438
+    },
+    "rating": 3.8,
+    "reviews": 19,
+    "phone": "+61 3 6200 2036",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/T0R2bNZn_CS_llaLq3-gpvEVWgPFJyst0HhAjER0vbc.jpeg",
+    "photo": "/images/shops/hobart-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "Cannabis Chemist",
+    "slug": "cannabis-chemist-hobart",
+    "address": "Davey St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.887238,
+      "longitude": 147.326192
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Medical clinic",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/JyOurDX8OjSLYRIZkqbRylNChSOoNEmb34Iez61LE9M.jpeg",
+    "photo": "/images/shops/hobart-15.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Shop Opn247",
+    "slug": "vape-shop-opn247-hobart",
+    "address": "Brisbane St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.88038,
+      "longitude": 147.322077
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Drug store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/hDMLmv2GqDeTJa6h_-lyoTN2fvOsEkX24YzpG6MmNV8.webp",
+    "photo": "/images/shops/hobart-16.jpg",
+    "hours": null
+  },
+  {
+    "name": "Xpress Vapour",
+    "slug": "xpress-vapour-hobart",
+    "address": "Brisbane St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.880411,
+      "longitude": 147.322212
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "+61 485 841 312",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/RhXt1MXmI2Zj0YJJnvdZ0e-J_GYpW4rTW4Z_92RqcOk.jpeg",
+    "photo": "/images/shops/hobart-17.jpg",
+    "hours": null
+  },
+  {
+    "name": "Tobacco Station Lloyds",
+    "slug": "tobacco-station-lloyds-hobart",
+    "address": "51 Murray St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.882609,
+      "longitude": 147.326968
+    },
+    "rating": 4.4,
+    "reviews": 5,
+    "phone": "+61 3 6234 5230",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/Kt-qJn4aMo5jOPl3x0QKCKh7oaDWbZmvDsc296xaYSk.jpeg",
+    "photo": "/images/shops/hobart-18.jpg",
+    "hours": null
+  },
+  {
+    "name": "The Tobacco Station",
+    "slug": "the-tobacco-station-hobart",
+    "address": "317 Elizabeth St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.873948,
+      "longitude": 147.316515
+    },
+    "rating": 4.4,
+    "reviews": 13,
+    "phone": "+61 3 6234 3409",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/HSzfkxWf7NXk5mXVgcwjmEat-5J90zwKkLNcxLeXtPk.jpeg",
+    "photo": "/images/shops/hobart-19.jpg",
+    "hours": null
+  },
+  {
+    "name": "TSG Upper Cat & Fiddle",
+    "slug": "tsg-upper-cat-fiddle-hobart",
+    "address": "Cat & Fiddle Arcade, Shop GF15/52 Elizabeth St",
+    "city": "hobart",
+    "state": "TAS",
+    "coordinates": {
+      "latitude": -42.881981,
+      "longitude": 147.327605
+    },
+    "rating": 2.6,
+    "reviews": 22,
+    "phone": "+61 3 6231 1337",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a3369233d36564aaa8122ce/images/KkZnjicWXe6OFuJ3Z5NlmqTb5kCm0xThTSKObE2FzeQ.jpeg",
+    "photo": "/images/shops/hobart-20.jpg",
+    "hours": null
+  },
+  {
+    "name": "Motion Wholesale Vape Store",
+    "slug": "motion-wholesale-vape-store-darwin",
+    "address": "7 Shepherd St",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.457887,
+      "longitude": 130.840134
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/SpYzPSaJMjVvvN7mWiUyyofzXvKMTLVHl_tTR0GOLwM.jpeg",
+    "photo": "/images/shops/darwin-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Super Vape Store",
+    "slug": "super-vape-store-darwin",
+    "address": "Shop 4/209 Stuart Hwy",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.432884,
+      "longitude": 130.848388
+    },
+    "rating": 4.4,
+    "reviews": 40,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/4kJZND_ZIRb7lKaue83vKgHs3-8klYPiAli1ddc27eU.png",
+    "photo": "/images/shops/darwin-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "IGET VAPE DISTRICT CLOUD",
+    "slug": "iget-vape-district-cloud-darwin",
+    "address": "Darwin Surf Club",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.361804,
+      "longitude": 130.868787
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 480 804 834",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/IjgXyiREm0BeNr5gpe9whxqregZ7aY1X6Yr--AI_bm4.webp",
+    "photo": "/images/shops/darwin-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Smoke & Vape Co",
+    "slug": "smoke-vape-co-darwin",
+    "address": "5 Tivendale Rd",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.443281,
+      "longitude": 130.945108
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "+61 468 248 570",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/0uuRA81o9ibvc2M8gt1o3W9TppacnbCl_HdEgypXOJA.jpeg",
+    "photo": "/images/shops/darwin-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "Disposable vape store",
+    "slug": "disposable-vape-store-darwin",
+    "address": "97 Bagot Rd",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.419814,
+      "longitude": 130.855891
+    },
+    "rating": 3,
+    "reviews": 2,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/fZQwfZf2GgffG4ovkhgNXOCGsF8JJ6d01YxKFlIesGE.jpeg",
+    "photo": "/images/shops/darwin-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "Darwin's Main Tobacconist",
+    "slug": "darwins-main-tobacconist-darwin",
+    "address": "Darwin's Main Tobacconist, darwin",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.47997,
+      "longitude": 130.970623
+    },
+    "rating": 3.9,
+    "reviews": 35,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/gIWaxOYc1hffevtfzwFZhI15Dej9iu-q7fnJi0mpZrU.webp",
+    "photo": "/images/shops/darwin-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Darwin 24",
+    "slug": "darwin-24-darwin",
+    "address": "12/14 Knuckey St",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.46355,
+      "longitude": 130.841259
+    },
+    "rating": 3.7,
+    "reviews": 13,
+    "phone": "+61 8 8941 1419",
+    "website": "",
+    "type": "General store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/1S7lJMyujNkVMj72PIFED_GKNipIZR4U2ZT555xFifg.jpeg",
+    "photo": "/images/shops/darwin-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Cloud Haven Vape shops",
+    "slug": "cloud-haven-vape-shops-darwin",
+    "address": "Gibb River, Wyndham Rd",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.383822,
+      "longitude": 130.893282
+    },
+    "rating": 4.7,
+    "reviews": 12,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/LoiMjWEwbtVCjW2HXxPGdK3YlDg_nJXXHU__EbLAdYs.webp",
+    "photo": "/images/shops/darwin-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "Cali vapes cannabis shop",
+    "slug": "cali-vapes-cannabis-shop-darwin",
+    "address": "Casuarina Dr",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.376665,
+      "longitude": 130.850329
+    },
+    "rating": 4,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/qWsUb_Oiki03BW739dRbS9R0QVtqgLGy12zL27vNYUM.jpeg",
+    "photo": "/images/shops/darwin-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Collective",
+    "slug": "vape-collective-darwin",
+    "address": "13 Canaris St",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.370851,
+      "longitude": 130.889875
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 228 264",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/n_0IzYkyV_x1WpLH1Wvp2HfOGC1GRhqmSqMwKJqgmYY.jpeg",
+    "photo": "/images/shops/darwin-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "Prime Vape Hub",
+    "slug": "prime-vape-hub-darwin",
+    "address": "8 Charlotte St",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.433978,
+      "longitude": 130.840399
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 250 945",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/A4x7hE5xarKHewrPK5KRfxUy6y1wnlFrVxxwM3YWcOE.jpeg",
+    "photo": "/images/shops/darwin-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "Disposable Vape Store",
+    "slug": "disposable-vape-store-darwin-11",
+    "address": "17 Craig Cres",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.389959,
+      "longitude": 130.852866
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/A4sXdVWymBYQL2U5a-HiJJWSAbqxDuZOFV8-JKab6Ew.jpeg",
+    "photo": "/images/shops/darwin-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Mapanda Vape Shop",
+    "slug": "mapanda-vape-shop-darwin",
+    "address": "Casuarina Dr",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.382995,
+      "longitude": 130.850758
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/rRnEsjdcjPR5IsQWi40zHezJmxs4PtSJQBqZuWXc0kg.jpeg",
+    "photo": "/images/shops/darwin-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "Darwin 24",
+    "slug": "darwin-24-darwin-13",
+    "address": "5/58 Mitchell St",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.462486,
+      "longitude": 130.839304
+    },
+    "rating": 3,
+    "reviews": 13,
+    "phone": "+61 439 366 621",
+    "website": "",
+    "type": "Convenience store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/vPn_PwNbLpZV7pHZyiPRWJ4vI07STzg9YIJPS1SUP1k.jpeg",
+    "photo": "/images/shops/darwin-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "Ox Thc vape smoke store",
+    "slug": "ox-thc-vape-smoke-store-darwin",
+    "address": "12 Kakadu Parade",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.487238,
+      "longitude": 130.992416
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 485 991 105",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/1JhXC7DzBR57cHGFUCMzwtYE-AecX1v4lTu7XgGexYE.jpeg",
+    "photo": "/images/shops/darwin-15.jpg",
+    "hours": null
+  },
+  {
+    "name": "Smokemart",
+    "slug": "smokemart-darwin",
+    "address": "Shop 24/247 Trower Rd",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.376284,
+      "longitude": 130.881552
+    },
+    "rating": 3.2,
+    "reviews": 19,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/99GjF5UEs55X0tMzAzokz4P4tcqSgFD4XJNIViwCx_I.jpeg",
+    "photo": "/images/shops/darwin-16.jpg",
+    "hours": null
+  },
+  {
+    "name": "Mr Convenient",
+    "slug": "mr-convenient-darwin",
+    "address": "21 Knuckey St",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.463138,
+      "longitude": 130.841116
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 421 163 970",
+    "website": "",
+    "type": "Convenience store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/SXcE0CPCLyywSIUZxOIrNrxowanF4dLqOj-beBN-mT4.webp",
+    "photo": "/images/shops/darwin-17.jpg",
+    "hours": null
+  },
+  {
+    "name": "Smokemart",
+    "slug": "smokemart-darwin-17",
+    "address": "Yarrawonga NT, Australia",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.471563,
+      "longitude": 130.983608
+    },
+    "rating": 3.4,
+    "reviews": 5,
+    "phone": "+61 8 8922 1783",
+    "website": "",
+    "type": "Hookah store",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/SznITQaYBFtvDalJH-Iu6EPruozjjudt8J2X7jP1V2g.jpeg",
+    "photo": "/images/shops/darwin-18.jpg",
+    "hours": null
+  },
+  {
+    "name": "Smokemart & GiftBox Palmerston Oasis",
+    "slug": "smokemart-giftbox-palmerston-oasis-darwin",
+    "address": "Oasis Shopping Village, Shop 26/15 Temple Terrace",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.483464,
+      "longitude": 130.985343
+    },
+    "rating": 3.1,
+    "reviews": 9,
+    "phone": "+61 8 8922 1784",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/t3bieiqM1-CAcZMbWYi9Sg_2-d70pzhaJM2D4yZ8j0c.jpeg",
+    "photo": "/images/shops/darwin-19.jpg",
+    "hours": null
+  },
+  {
+    "name": "Smokemart & GiftBox Palmerston",
+    "slug": "smokemart-giftbox-palmerston-darwin",
+    "address": "10 Temple Terrace",
+    "city": "darwin",
+    "state": "NT",
+    "coordinates": {
+      "latitude": -12.481354,
+      "longitude": 130.985249
+    },
+    "rating": 3.7,
+    "reviews": 12,
+    "phone": "+61 8 8922 1785",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33692f17bdbfb629fa5135/images/rP3Pi7Hg3tKZE7UplJ6pyA-0ARyqcfk9CB89LHd82So.jpeg",
+    "photo": "/images/shops/darwin-20.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Shop",
+    "slug": "vape-shop-newcastle",
+    "address": "Perkins St",
+    "city": "newcastle",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -32.928066,
+      "longitude": 151.778413
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+237 6 80 12 07 20",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336938bf04d5cac5543297/images/AdwiikVv1I5XzfbOnVO7bp4b6IXGzaCSY5wSu-HAMQc.jpeg",
+    "photo": "/images/shops/newcastle-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vapor vault",
+    "slug": "vapor-vault-newcastle",
+    "address": "180 King St",
+    "city": "newcastle",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -32.926926,
+      "longitude": 151.776433
+    },
+    "rating": 3.7,
+    "reviews": 3,
+    "phone": "+61 468 227 538",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336938bf04d5cac5543297/images/WdC5oBuU--2RshABMMmDhgK5Gw2bS_E-AvAuHi7X_io.jpeg",
+    "photo": "/images/shops/newcastle-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Super Vape Store",
+    "slug": "super-vape-store-newcastle",
+    "address": "260 Charlestown Rd",
+    "city": "newcastle",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -32.958408,
+      "longitude": 151.689673
+    },
+    "rating": 4.9,
+    "reviews": 543,
+    "phone": "+61 1300 432 447",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336938bf04d5cac5543297/images/9jd7AMvQJs7tQxm65E3thgIyxYIsRabvcq0D4ptQvdI.jpeg",
+    "photo": "/images/shops/newcastle-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "VAPE LOUNGE",
+    "slug": "vape-lounge-wollongong",
+    "address": "83 Crown St",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.42589,
+      "longitude": 150.898413
+    },
+    "rating": 2,
+    "reviews": 4,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/VcHv4UkE5TG1U_zc9WYwIsSsULiWAgIAO0wkzX4l3LA.jpeg",
+    "photo": "/images/shops/wollongong-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Wollongong Premium Vape Express",
+    "slug": "wollongong-premium-vape-express-wollongong",
+    "address": "63 Burelli St",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.426957,
+      "longitude": 150.896095
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 468 250 910",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/e1SR9CviQqogsvr8O4wYhcZcI2v5lwpYCXt8KajWuHM.jpeg",
+    "photo": "/images/shops/wollongong-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "TOBACCONIST WOLLONGONG",
+    "slug": "tobacconist-wollongong-wollongong",
+    "address": "305 Princes Hwy",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.425631,
+      "longitude": 150.890484
+    },
+    "rating": 4.8,
+    "reviews": 34,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/aEBSH-mzwnGwmC3Wjj2nowj6hpwBs5SbJzfo-DmbkNg.jpeg",
+    "photo": "/images/shops/wollongong-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "King Of The Pack",
+    "slug": "king-of-the-pack-wollongong",
+    "address": "341 Princes Hwy",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.425961,
+      "longitude": 150.888021
+    },
+    "rating": 4.4,
+    "reviews": 32,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/3L4mFLwb4SYcfYNDtV4SeFACmOUzaVwPbe9YqV7A70Y.jpeg",
+    "photo": "/images/shops/wollongong-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "ASH TOBACCONIST & SHISHA",
+    "slug": "ash-tobacconist-shisha-wollongong",
+    "address": "Shop 3/71-73 Burelli St",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.426479,
+      "longitude": 150.895133
+    },
+    "rating": 4.8,
+    "reviews": 53,
+    "phone": "+61 473 669 905",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/vdctWr0alVcoMkyMFuctelrXQe2_6s_ktWuzMCRntgg.jpeg",
+    "photo": "/images/shops/wollongong-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape shop AUS",
+    "slug": "vape-shop-aus-wollongong",
+    "address": "Crown St",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.425677,
+      "longitude": 150.88937
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/thmh_nA1HrdK1zk9Tm2012egKTYAHeUHJBEDugJo86M.webp",
+    "photo": "/images/shops/wollongong-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Southern Cross Gift Store Warrawong",
+    "slug": "southern-cross-gift-store-warrawong-wollongong",
+    "address": "254 Cowper St",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.485396,
+      "longitude": 150.88634
+    },
+    "rating": 4.8,
+    "reviews": 210,
+    "phone": "+61 466 680 166",
+    "website": "",
+    "type": "Gift shop",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/5k484b1cZp36TcXUTmmq_Gde8P4xbzIPNnn6Hr8lGYw.jpeg",
+    "photo": "/images/shops/wollongong-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Tobacco Land Wollongong",
+    "slug": "tobacco-land-wollongong-wollongong",
+    "address": "1/262 Crown St",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.424991,
+      "longitude": 150.89156
+    },
+    "rating": 4.5,
+    "reviews": 21,
+    "phone": "+61 2 4225 9234",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/b0_IKEUIjRqIO6eKzs3eV7uaoLMIKUka2-1kK-EUKmM.jpeg",
+    "photo": "/images/shops/wollongong-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "Shisha on crown tobbaconist",
+    "slug": "shisha-on-crown-tobbaconist-wollongong",
+    "address": "118 Crown St",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.42524,
+      "longitude": 150.896241
+    },
+    "rating": 4.7,
+    "reviews": 22,
+    "phone": "+61 452 614 700",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/Sv0J8M40Tvlgs2NTC_oIkaUPUxgfEwc7JIXKgghrEo4.jpeg",
+    "photo": "/images/shops/wollongong-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "POPEYE MINIMART",
+    "slug": "popeye-minimart-wollongong",
+    "address": "133/135 Keira St",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.422485,
+      "longitude": 150.893845
+    },
+    "rating": 4.2,
+    "reviews": 35,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/ThM9cDmZPpvut_yQ08_T8znfeVB8_fgKfl3l986BfpU.jpeg",
+    "photo": "/images/shops/wollongong-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "Piccadilly",
+    "slug": "piccadilly-wollongong",
+    "address": "341/343-349 Crown St",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.42617,
+      "longitude": 150.887858
+    },
+    "rating": 3.9,
+    "reviews": 16,
+    "phone": "+61 2 4228 6649",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/ZFFHypJXcXU3qTv6KJ5YWIBbt_fNeq0SbdHXJ-uZueY.jpeg",
+    "photo": "/images/shops/wollongong-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "flora",
+    "slug": "flora-wollongong",
+    "address": "3 Shaftesbury Ave",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.430853,
+      "longitude": 150.865196
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 2 4227 3690",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/i_Zf_7Gk4C1mPYh-jn4e22ADhuPmcLcQJTAUlHzp7lc.webp",
+    "photo": "/images/shops/wollongong-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Super Vape Store",
+    "slug": "super-vape-store-wollongong",
+    "address": "1/290 Crown St",
+    "city": "wollongong",
+    "state": "NSW",
+    "coordinates": {
+      "latitude": -34.425384,
+      "longitude": 150.89048
+    },
+    "rating": 4.7,
+    "reviews": 273,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33693d7d6e70a29016df26/images/vfaWIg5agVEgOGFohqvSs7Mm3wT5_o_kXOM8907SfVM.jpeg",
+    "photo": "/images/shops/wollongong-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "Geelong Premium Vape Trees",
+    "slug": "geelong-premium-vape-trees-geelong",
+    "address": "72 Bellerine St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.152372,
+      "longitude": 144.363637
+    },
+    "rating": 5,
+    "reviews": 3,
+    "phone": "+61 468 250 910",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/wZW_nHbetbGRWoyz0OkRIATsRGhYamao2nknRTVU9QA.jpeg",
+    "photo": "/images/shops/geelong-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Shop AUS",
+    "slug": "vape-shop-aus-geelong",
+    "address": "100 Western Beach Rd",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.144352,
+      "longitude": 144.361277
+    },
+    "rating": 4.7,
+    "reviews": 3,
+    "phone": "+61 468 247 351",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/gTMwuANKmgJhFqB-ocMb-Wa4aSHDspR5t1XqnNBgJpQ.jpeg",
+    "photo": "/images/shops/geelong-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Premium Vape Geelong",
+    "slug": "premium-vape-geelong-geelong",
+    "address": "Moorabool St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.157819,
+      "longitude": 144.355895
+    },
+    "rating": 1,
+    "reviews": 3,
+    "phone": "+61 468 108 384",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/T7C-jhzvbRAqutoTiKlWToOgvrk11tM52704gUT3EGI.jpeg",
+    "photo": "/images/shops/geelong-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Smoke Mate Tobacconist烟草专卖店",
+    "slug": "smoke-mate-tobacconist-geelong",
+    "address": "140 Ryrie St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.149436,
+      "longitude": 144.358875
+    },
+    "rating": 4.9,
+    "reviews": 65,
+    "phone": "+61 459 758 194",
+    "website": "",
+    "type": "Smoke shop",
+    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEYJ3bkcq0v4rG6Dss488YJOaUFT6KwnCeeV95xvtB0fyZ4aYdZjGL7qHYjOpPDImRWWQj0cADDwiWZyDiLU4mRVpqGCp-YVQqD3VshffS9f89HCIQGbwNVvJXGAttfXFiFDvhZUOIAQDI=w90-h90-n-k-no-l75",
+    "photo": "/images/shops/geelong-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "The vape lounge Australia",
+    "slug": "the-vape-lounge-australia-geelong",
+    "address": "73 Little Ryrie St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.151321,
+      "longitude": 144.362981
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/tU8mKn9dXyp7Nk6p6ORle9xbOs259R45zWZjyhFKpY0.webp",
+    "photo": "/images/shops/geelong-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "vape mill",
+    "slug": "vape-mill-geelong",
+    "address": "Yarra St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.153115,
+      "longitude": 144.360899
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 468 244 190",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/0RaBHMaFyvWUKnRYvIvgChHFDDx5wDLwVp13f-dikvQ.jpeg",
+    "photo": "/images/shops/geelong-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Aussie Convenience",
+    "slug": "aussie-convenience-geelong",
+    "address": "125A Pakington St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.139392,
+      "longitude": 144.34841
+    },
+    "rating": 3.1,
+    "reviews": 14,
+    "phone": "",
+    "website": "",
+    "type": "Convenience store",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/AN6_tlW9GrRBM9Fxxb6wTYzc_8QCWQs_RT3LcNeypzw.jpeg",
+    "photo": "/images/shops/geelong-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Letsave Convenience Store",
+    "slug": "letsave-convenience-store-geelong",
+    "address": "120 Moorabool St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.148056,
+      "longitude": 144.360107
+    },
+    "rating": 3.7,
+    "reviews": 22,
+    "phone": "+61 3 5298 1999",
+    "website": "",
+    "type": "Convenience store",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/iEosV6_wPItqK-TtGts3FacDtCza0KSnF4PFvGVhVH0.jpeg",
+    "photo": "/images/shops/geelong-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "CTC Pakington",
+    "slug": "ctc-pakington-geelong",
+    "address": "Kiosk 1/95-103 Pakington St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.137383,
+      "longitude": 144.347851
+    },
+    "rating": 4,
+    "reviews": 8,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/zct20V0Il-bAAqf1d3WnnGSqXDd9J-6WUG5UGJ-iapo.jpeg",
+    "photo": "/images/shops/geelong-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "Aussie Convenience",
+    "slug": "aussie-convenience-geelong-9",
+    "address": "157 Ryrie St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.149347,
+      "longitude": 144.360378
+    },
+    "rating": 4.2,
+    "reviews": 21,
+    "phone": "+61 3 4210 0866",
+    "website": "",
+    "type": "Convenience store",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/2BoFkOji5D8ht24L4IYTu1AbvjVFo_HIsD7-ASMsIzw.jpeg",
+    "photo": "/images/shops/geelong-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "Chemist Warehouse Geelong Westfield",
+    "slug": "chemist-warehouse-geelong-westfield-geelong",
+    "address": "Westfield Shopping Centre, Shop 1187 to 1188, 95 to/97 Malop St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.147548,
+      "longitude": 144.362528
+    },
+    "rating": 2.4,
+    "reviews": 118,
+    "phone": "+61 3 5222 5682",
+    "website": "",
+    "type": "Pharmacy",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/llgwI36kKb8bsTxSv75ic3ognIUiKo3BYB1oUe4WMVI.jpeg",
+    "photo": "/images/shops/geelong-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "Chemist Warehouse Geelong",
+    "slug": "chemist-warehouse-geelong-geelong",
+    "address": "179/181 Little Malop St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.149246,
+      "longitude": 144.364398
+    },
+    "rating": 3.2,
+    "reviews": 260,
+    "phone": "+61 3 5221 9940",
+    "website": "",
+    "type": "Pharmacy",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/Bv4a0ud2CTlFoAbNhheTPrtHHwF-IM84_q0sew6siVg.jpeg",
+    "photo": "/images/shops/geelong-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "The Geelong Vape Co.",
+    "slug": "the-geelong-vape-co-geelong",
+    "address": "82 Mercer St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.142832,
+      "longitude": 144.355953
+    },
+    "rating": 5,
+    "reviews": 213,
+    "phone": "+61 490 704 292",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/Ir-DCuiSYcNl5liNz4OKl5prxKfuc09we1ypmpY-Rew.jpeg",
+    "photo": "/images/shops/geelong-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "Stratus Vapes",
+    "slug": "stratus-vapes-geelong",
+    "address": "69 Yarra St",
+    "city": "geelong",
+    "state": "VIC",
+    "coordinates": {
+      "latitude": -38.149473,
+      "longitude": 144.3629
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336945ef15cee30dc340f8/images/fN7aQDxtsXHCOhw9m-HD8kwLLzdp9BoZlfE43JtAk3c.webp",
+    "photo": "/images/shops/geelong-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "Townsville Vape & Smoke",
+    "slug": "townsville-vape-smoke-townsville",
+    "address": "Flinders St",
+    "city": "townsville",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -19.263021,
+      "longitude": 146.814205
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 468 248 431",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33694e3f79e811d0dd374f/images/92nwGOBOodSChXYIIqQCtAZ4mvHI4WCRxNROQGID_pg.jpeg",
+    "photo": "/images/shops/townsville-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vaporizer store Australia",
+    "slug": "vaporizer-store-australia-townsville",
+    "address": "783 Flinders St",
+    "city": "townsville",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -19.267742,
+      "longitude": 146.807827
+    },
+    "rating": 5,
+    "reviews": 2,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33694e3f79e811d0dd374f/images/eVMfPM631-J8J1Za8M70gSwnyUUxy4ue5HKcJ5rGZT8.jpeg",
+    "photo": "/images/shops/townsville-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Skyline vape store",
+    "slug": "skyline-vape-store-townsville",
+    "address": "Flinders St",
+    "city": "townsville",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -19.260066,
+      "longitude": 146.814685
+    },
+    "rating": 4.7,
+    "reviews": 7,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33694e3f79e811d0dd374f/images/hFtLxFvSzOqjAuNxnXcW-6bQEvJs-67sc3rsOMCy7fE.jpeg",
+    "photo": "/images/shops/townsville-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Alibabars Vape Shop",
+    "slug": "alibabars-vape-shop-townsville",
+    "address": "Cleveland Terrace",
+    "city": "townsville",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -19.254833,
+      "longitude": 146.818903
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33694e3f79e811d0dd374f/images/iD1817U_YimCjRN4KPQWD4DVsEKiy9r9Z7PXM42317g.jpeg",
+    "photo": "/images/shops/townsville-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "The Vape District",
+    "slug": "the-vape-district-townsville",
+    "address": "Caroline St",
+    "city": "townsville",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -19.303256,
+      "longitude": 146.765923
+    },
+    "rating": 3.7,
+    "reviews": 3,
+    "phone": "+61 468 107 922",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33694e3f79e811d0dd374f/images/LcbQHRUXebzTYXrBHwyreLgirTI5qBZNTHqgrKdpELs.jpeg",
+    "photo": "/images/shops/townsville-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "Echo Vape Supply",
+    "slug": "echo-vape-supply-townsville",
+    "address": "33 Eleventh Ave",
+    "city": "townsville",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -19.274854,
+      "longitude": 146.818784
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "+61 468 108 541",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33694e3f79e811d0dd374f/images/grlyb4jT6WJtYkf80Uakfg9ma9kPGFqeE6X9ab14SQE.jpeg",
+    "photo": "/images/shops/townsville-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Mini Market Townsville Smoke Shop",
+    "slug": "mini-market-townsville-smoke-shop-townsville",
+    "address": "2/122 Charters Towers Rd",
+    "city": "townsville",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -19.277312,
+      "longitude": 146.80059
+    },
+    "rating": 4.6,
+    "reviews": 18,
+    "phone": "+61 404 040 404",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33694e3f79e811d0dd374f/images/xZb41gNemos08S8ARbwbErPQyFIxcoNQeTzLP6IDtLM.jpeg",
+    "photo": "/images/shops/townsville-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Cignall Townsville Tobacconist",
+    "slug": "cignall-townsville-tobacconist-townsville",
+    "address": "Shop T5A, City Arcade & City Lane, 383 Flinders St",
+    "city": "townsville",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -19.260546,
+      "longitude": 146.815846
+    },
+    "rating": 4.7,
+    "reviews": 28,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33694e3f79e811d0dd374f/images/_W9HNAobKdmRAESVOSp9gdWmMsRdCwjKBgfXanskZf4.jpeg",
+    "photo": "/images/shops/townsville-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "TSV Tobacconist",
+    "slug": "tsv-tobacconist-townsville",
+    "address": "268 Ross River Rd",
+    "city": "townsville",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -19.296958,
+      "longitude": 146.768495
+    },
+    "rating": 4.3,
+    "reviews": 56,
+    "phone": "+61 461 586 335",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33694e3f79e811d0dd374f/images/K4dUm5SVDAHanWVDLVZoj1jyA3tmMdaCDCFGGeL1O0E.png",
+    "photo": "/images/shops/townsville-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "Cairns Vape Express",
+    "slug": "cairns-vape-express-cairns",
+    "address": "Esplanade",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.917595,
+      "longitude": 145.775193
+    },
+    "rating": 4.1,
+    "reviews": 9,
+    "phone": "+61 468 108 319",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/Cg5FrD9BXOosIRJYX6UV7bfl5xWHfImzi15NImgCD_g.jpeg",
+    "photo": "/images/shops/cairns-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Premium Vape Spot Cairns",
+    "slug": "premium-vape-spot-cairns-cairns",
+    "address": "76 Sheridan St",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.923961,
+      "longitude": 145.774297
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 468 268 066",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/t8vaChKJ-DQavDsT_KYsXpSGrPKk9gT1wVGmWhXwdmk.jpeg",
+    "photo": "/images/shops/cairns-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Cairns Vape Tree Express",
+    "slug": "cairns-vape-tree-express-cairns",
+    "address": "213 Sheridan St",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.91359,
+      "longitude": 145.764491
+    },
+    "rating": 5,
+    "reviews": 4,
+    "phone": "+61 468 250 910",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/-axH3uiRGXeUZzuvQPYe9zEnP1i7yMuWoCJJpTc8dac.jpeg",
+    "photo": "/images/shops/cairns-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Get Disposable Vapes",
+    "slug": "get-disposable-vapes-cairns",
+    "address": "Lake St",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.91972,
+      "longitude": 145.763278
+    },
+    "rating": 4.3,
+    "reviews": 6,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/RiUXxQGDnmeCw0zQSe6ariCCwDfOg49NvOjEzqtuF3k.jpeg",
+    "photo": "/images/shops/cairns-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "Alpha vapes Co",
+    "slug": "alpha-vapes-co-cairns",
+    "address": "66 Creedy St",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.926452,
+      "longitude": 145.75309
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 248 570",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/_DuSP8MJBV3yPzlVAbq866bXMZDl3FY03AKTGOx_bn0.jpeg",
+    "photo": "/images/shops/cairns-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "Alibarbar Vape Delivery",
+    "slug": "alibarbar-vape-delivery-cairns",
+    "address": "165 Grafton St",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.916935,
+      "longitude": 145.769117
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 428 342 519",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/urcJFHev6vD0a_CO2ieOltWEUR2ZiLKRbmuNx32k6mQ.webp",
+    "photo": "/images/shops/cairns-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Smokemart & GiftBox Cairns City",
+    "slug": "smokemart-giftbox-cairns-city-cairns",
+    "address": "Shop 82/82 Lake St",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.922497,
+      "longitude": 145.776409
+    },
+    "rating": 4.8,
+    "reviews": 28,
+    "phone": "+61 7 3097 4489",
+    "website": "",
+    "type": "Gift shop",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/e3dYg_afCRAplWsuIGg7yOFgrH_3xG9wzBa5lJ5Eppg.jpeg",
+    "photo": "/images/shops/cairns-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "CTC Cairns Showgrounds Tobacconist",
+    "slug": "ctc-cairns-showgrounds-tobacconist-cairns",
+    "address": "CTC Cairns Showgrounds Tobacconist, cairns",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.880526,
+      "longitude": 145.716944
+    },
+    "rating": 4.2,
+    "reviews": 12,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/W9FKHiHNa0CAGVCdSrkRUr4IKwEMiLXwdpOwizSmawU.jpeg",
+    "photo": "/images/shops/cairns-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "Disposable vape store",
+    "slug": "disposable-vape-store-cairns",
+    "address": "23 Tryal St",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -17.006668,
+      "longitude": 145.739006
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/O6DTzLVG1jj8QGRwgDGeSkEVVCducTQHS2QMoER9AMA.jpeg",
+    "photo": "/images/shops/cairns-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "Freechoice Stores Tobacconist",
+    "slug": "freechoice-stores-tobacconist-cairns",
+    "address": "207 Mulgrave Rd",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.930649,
+      "longitude": 145.758306
+    },
+    "rating": 4.6,
+    "reviews": 70,
+    "phone": "+61 7 4031 5858",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE4vl4rbCwN2a7mvrrfDxtg5bMsBbOq0dxEN7p5UQCSTp8PGqiGjRx_bwJjYeaxdmjnTBHf0u6v1F__rRDJ_7iEWdoXNePvOPAJbqDAUFN_JnkvJocZShe6on4uWMR18FU1F-JW=w90-h90-n-k-no-l75",
+    "photo": "/images/shops/cairns-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "TSG Cairns Central",
+    "slug": "tsg-cairns-central-cairns",
+    "address": "Level 1, shop 120, 1/21 McLeod St",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.924182,
+      "longitude": 145.771123
+    },
+    "rating": 4,
+    "reviews": 34,
+    "phone": "+61 7 4031 0099",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/KBXki_jB5vphV5nWp7vXL_RB3VBJkaEgBqb0aa0CCeg.jpeg",
+    "photo": "/images/shops/cairns-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "Victory Vape Cairns",
+    "slug": "victory-vape-cairns-cairns",
+    "address": "Shop A/135 Abbott St",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.920691,
+      "longitude": 145.776058
+    },
+    "rating": 4.6,
+    "reviews": 80,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/saovXQbl-yDu9o8WfIwLfabwgEP0lF_BBzBRDCEkyBI.png",
+    "photo": "/images/shops/cairns-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Super Vape Store",
+    "slug": "super-vape-store-cairns",
+    "address": "Shop 2/381 Mulgrave Rd",
+    "city": "cairns",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -16.938249,
+      "longitude": 145.747092
+    },
+    "rating": 4.7,
+    "reviews": 63,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a336953dc74d027e6757029/images/5x6UmG3t42m-L-_ZTTKxjbiSAmMmh39uDJQwBtdR43A.jpeg",
+    "photo": "/images/shops/cairns-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "Sunshine Coast Vape & Smoke Shop",
+    "slug": "sunshine-coast-vape-smoke-shop-sunshine-coast",
+    "address": "Brisbane Rd",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.689318,
+      "longitude": 153.11539
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "+61 468 232 138",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/y0jIsRwN2vW_MkUcDaLXateAHunbg2qbdS4Q_9j46mE.jpeg",
+    "photo": "/images/shops/sunshine-coast-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "TSG Sunshine Plaza",
+    "slug": "tsg-sunshine-plaza-sunshine-coast",
+    "address": "Shop GD 107B Sunshine Plaza, 154-164 Horton Parade",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.65488,
+      "longitude": 153.087157
+    },
+    "rating": 4.4,
+    "reviews": 12,
+    "phone": "+61 7 9999 9999",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/JAi9DfsOgaXz7DcgMOYykk43WBveoQeDv1qqrIJTF8g.jpeg",
+    "photo": "/images/shops/sunshine-coast-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Get Disposable Vapes",
+    "slug": "get-disposable-vapes-sunshine-coast",
+    "address": "Hastings St",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.399948,
+      "longitude": 153.065251
+    },
+    "rating": 5,
+    "reviews": 3,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/ZGm9RwcNBp8VUMhkD3GXXxrbZhbkFJiTFUC7qCiq4ZE.jpeg",
+    "photo": "/images/shops/sunshine-coast-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Alibarbar Vape Delivery",
+    "slug": "alibarbar-vape-delivery-sunshine-coast",
+    "address": "128 Alexandra Parade",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.666363,
+      "longitude": 153.105618
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 428 342 519",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/I8D41ysl_HOzRNsTmsFlAwfbd0xj8e07WoXvI59Y3-g.webp",
+    "photo": "/images/shops/sunshine-coast-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "Coolum Tobacconist Vape Express",
+    "slug": "coolum-tobacconist-vape-express-sunshine-coast",
+    "address": "131 Coolum Ter",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.53766,
+      "longitude": 153.094506
+    },
+    "rating": 5,
+    "reviews": 5,
+    "phone": "+61 468 250 910",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/MwlwOd9cTruPa1wDNDNqIOR2J-62SIq9mX5VD4uUelo.jpeg",
+    "photo": "/images/shops/sunshine-coast-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "TSG Maroochydore",
+    "slug": "tsg-maroochydore-sunshine-coast",
+    "address": "Big Top Shopping Centre, 33a/12-20 Ocean St",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.652731,
+      "longitude": 153.09147
+    },
+    "rating": 4,
+    "reviews": 21,
+    "phone": "+61 7 5443 3333",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/9LbBu2FopGEI_p9-OBsILs6DRnkL9a-RWcchhafWztU.jpeg",
+    "photo": "/images/shops/sunshine-coast-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Cignall Minyama (Minyama News)",
+    "slug": "cignall-minyama-minyama-news-sunshine-coast",
+    "address": "Shop 3/1 Kensington Dr",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.700838,
+      "longitude": 153.123671
+    },
+    "rating": 4.6,
+    "reviews": 64,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/RydJLBsKLuuO1iLPxAqASYtDuFpQJNNrgaDfOxpLv8U.jpeg",
+    "photo": "/images/shops/sunshine-coast-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape prime",
+    "slug": "vape-prime-sunshine-coast",
+    "address": "Coastal Walk",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.37884,
+      "longitude": 153.109605
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "+61 468 108 077",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/o4NgLWwNLRZ-XCoGnLzenPxr0jHqtSYl_czDenjLCAw.jpeg",
+    "photo": "/images/shops/sunshine-coast-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "Noosa Vape House",
+    "slug": "noosa-vape-house-sunshine-coast",
+    "address": "Hastings St",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.386818,
+      "longitude": 153.090393
+    },
+    "rating": 5,
+    "reviews": 3,
+    "phone": "+61 468 108 319",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/2HdEAJmWzuaCczv2aQM5KhLs2Aw21aHvXX9_jnqrnPA.jpeg",
+    "photo": "/images/shops/sunshine-coast-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "Express Vape and Smoke shop",
+    "slug": "express-vape-and-smoke-shop-sunshine-coast",
+    "address": "4 Ridge Rd",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.65334,
+      "longitude": 153.0819
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 480 804 035",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/OrU2SRjQOXfccMT_EyQtIAlxySL9UZaRQocKE04lVLo.jpeg",
+    "photo": "/images/shops/sunshine-coast-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "Alibarbar Iget Vape Australia",
+    "slug": "alibarbar-iget-vape-australia-sunshine-coast",
+    "address": "110 Alexandra Parade",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.666099,
+      "longitude": 153.105889
+    },
+    "rating": 1.4,
+    "reviews": 8,
+    "phone": "+61 418 610 890",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/W-71EtFqDei15zu_ee8C2nL2W4S3EEYL480QqHwSLvo.webp",
+    "photo": "/images/shops/sunshine-coast-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape shop",
+    "slug": "vape-shop-sunshine-coast",
+    "address": "54 Croydon Ave",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.770661,
+      "longitude": 153.127708
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 480 802 410",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/7XqTHFd9smgCzMiyONUH7yhZMZBoYrxUgbfJ5eqAtEM.jpeg",
+    "photo": "/images/shops/sunshine-coast-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Noosa Vape Bars House",
+    "slug": "noosa-vape-bars-house-sunshine-coast",
+    "address": "9 Commerce Ct",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.413003,
+      "longitude": 153.045314
+    },
+    "rating": 5,
+    "reviews": 1,
+    "phone": "+61 468 250 910",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/EaMoMsXFgRRz16bGCq0sxTnL-PqIvU4XePcxKUVakuk.jpeg",
+    "photo": "/images/shops/sunshine-coast-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "VAPE STORE",
+    "slug": "vape-store-sunshine-coast",
+    "address": "Brisbane Rd",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.687767,
+      "longitude": 153.115579
+    },
+    "rating": 3.7,
+    "reviews": 3,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/N0CgUagaul1xqjdW-_79nKI7XzGK1h_xQvZ1jN1Zr8k.jpeg",
+    "photo": "/images/shops/sunshine-coast-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "Alibarbar vape au",
+    "slug": "alibarbar-vape-au-sunshine-coast",
+    "address": "20 Canberra Terrace",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.8024,
+      "longitude": 153.136921
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "+61 468 231 877",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/EM3qH8e31xZxxJpgwAa56mGaU9XjzyfK-JmjxCavaGk.webp",
+    "photo": "/images/shops/sunshine-coast-15.jpg",
+    "hours": null
+  },
+  {
+    "name": "TSG Caloundra",
+    "slug": "tsg-caloundra-sunshine-coast",
+    "address": "Shop 9/69 Bowman Rd",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.802742,
+      "longitude": 153.124926
+    },
+    "rating": 4.2,
+    "reviews": 25,
+    "phone": "+61 7 5438 2030",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/wBOtAsQhRCradYpEnRw9JioW3IQLSMiU2D4N-SiL22I.jpeg",
+    "photo": "/images/shops/sunshine-coast-16.jpg",
+    "hours": null
+  },
+  {
+    "name": "The Vape Plaza",
+    "slug": "the-vape-plaza-sunshine-coast",
+    "address": "Avocet Parade",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.467849,
+      "longitude": 153.097656
+    },
+    "rating": 5,
+    "reviews": 3,
+    "phone": "+61 480 803 856",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/gp5W_Hk1YdFLgV-OjrRckXMmgHE4Jzg9tWsCrQ8J_zc.jpeg",
+    "photo": "/images/shops/sunshine-coast-17.jpg",
+    "hours": null
+  },
+  {
+    "name": "Best Vape Store",
+    "slug": "best-vape-store-sunshine-coast",
+    "address": "10 Vitality Pl",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.748517,
+      "longitude": 153.117682
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 480 802 410",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/vpzl3Sw4gXoOIP8fAVjUtp9nMbpnw4hjCsh3J-p9Jq0.jpeg",
+    "photo": "/images/shops/sunshine-coast-18.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Spot AU",
+    "slug": "vape-spot-au-sunshine-coast",
+    "address": "Wyona Dr",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.403648,
+      "longitude": 153.086302
+    },
+    "rating": 5,
+    "reviews": 3,
+    "phone": "+61 480 803 856",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/vtj5IPxlsDf24WgADBSr958jkUvu7P1G3AlXfJ0BQGk.jpeg",
+    "photo": "/images/shops/sunshine-coast-19.jpg",
+    "hours": null
+  },
+  {
+    "name": "Mox thc vape smoke store",
+    "slug": "mox-thc-vape-smoke-store-sunshine-coast",
+    "address": "33 Viewland Dr",
+    "city": "sunshine-coast",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -26.39473,
+      "longitude": 153.094328
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 488 836 802",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33695c71a41df2479b6bf6/images/JW2riYivoJ-AgiS4xp2dTMMlkTK6vG4NbVLgE_SU1xY.jpeg",
+    "photo": "/images/shops/sunshine-coast-20.jpg",
+    "hours": null
+  },
+  {
+    "name": "420 King Clothing Alterations and Rare Collectables",
+    "slug": "420-king-clothing-alterations-and-rare-collectables-toowoomba",
+    "address": "213 Russell St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.556341,
+      "longitude": 151.936254
+    },
+    "rating": 4.9,
+    "reviews": 365,
+    "phone": "+61 459 929 945",
+    "website": "",
+    "type": "Variety store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/tY9kycvmhZr55vslpoMWqcphpSQhaITb8GDxsZ7FaCg.jpeg",
+    "photo": "/images/shops/toowoomba-1.jpg",
+    "hours": null
+  },
+  {
+    "name": "Get Disposable Vapes",
+    "slug": "get-disposable-vapes-toowoomba",
+    "address": "James St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.569117,
+      "longitude": 151.955106
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/WCjziXXaQfifllNIpoGP50w8uzNpMuRZmVz8gdyDlSw.png",
+    "photo": "/images/shops/toowoomba-2.jpg",
+    "hours": null
+  },
+  {
+    "name": "Pure cloud district Shop",
+    "slug": "pure-cloud-district-shop-toowoomba",
+    "address": "Perth St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.573755,
+      "longitude": 151.959853
+    },
+    "rating": 5,
+    "reviews": 4,
+    "phone": "+61 468 108 172",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/oDdNNH2NauwINtoZ8jjv-bR297Id2BtWK0G-6djipp4.jpeg",
+    "photo": "/images/shops/toowoomba-3.jpg",
+    "hours": null
+  },
+  {
+    "name": "Hillary Oben Vape shop",
+    "slug": "hillary-oben-vape-shop-toowoomba",
+    "address": "Riethmuller Rd",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.571931,
+      "longitude": 151.890811
+    },
+    "rating": 5,
+    "reviews": 3,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/xMALqI9bRlUJ04kWA2r2Wsy5r71y-Vc_piRGn3mgxNA.jpeg",
+    "photo": "/images/shops/toowoomba-4.jpg",
+    "hours": null
+  },
+  {
+    "name": "Aiden Lucas Vape Shop",
+    "slug": "aiden-lucas-vape-shop-toowoomba",
+    "address": "Perth St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.573755,
+      "longitude": 151.959853
+    },
+    "rating": 1,
+    "reviews": 1,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/hsZbvWCsa4BFMiUhdO_ty1odMVvX0fuCgKPGksvmhEs.jpeg",
+    "photo": "/images/shops/toowoomba-5.jpg",
+    "hours": null
+  },
+  {
+    "name": "Zone Tobacconist",
+    "slug": "zone-tobacconist-toowoomba",
+    "address": "267 Margaret St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.560594,
+      "longitude": 151.951667
+    },
+    "rating": 3.5,
+    "reviews": 21,
+    "phone": "",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/D6enZ6YXhIROKBedOHcKJrzaKzPHWQntAXJYtd4YUU8.jpeg",
+    "photo": "/images/shops/toowoomba-6.jpg",
+    "hours": null
+  },
+  {
+    "name": "Premium Vape Toowoomba",
+    "slug": "premium-vape-toowoomba-toowoomba",
+    "address": "532 Ruthven St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.563538,
+      "longitude": 151.953223
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 246 768",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/aKeod8cff8gAGYLxqNMetRkwxCVDE-bMCa7oXNOWUr8.jpeg",
+    "photo": "/images/shops/toowoomba-7.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape house",
+    "slug": "vape-house-toowoomba",
+    "address": "Perth St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.573755,
+      "longitude": 151.959853
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/QXVSHmpIlHE1A_ITaRMOWr11qn2_GU_FyfWkGwOpets.webp",
+    "photo": "/images/shops/toowoomba-8.jpg",
+    "hours": null
+  },
+  {
+    "name": "Prestige Vape Co.",
+    "slug": "prestige-vape-co-toowoomba",
+    "address": "Perth St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.573755,
+      "longitude": 151.959853
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 108 469",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/op7O5hcVWwRKa6-eoGlwIfteGoUTxWodx5b5vCiNEF8.jpeg",
+    "photo": "/images/shops/toowoomba-9.jpg",
+    "hours": null
+  },
+  {
+    "name": "Vape Cloudking",
+    "slug": "vape-cloudking-toowoomba",
+    "address": "Perth St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.573755,
+      "longitude": 151.959853
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 250 889",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/EFzAsq4cPeQNR7RwfLDCPymJtY9fn3so7lN6A-aSWIw.jpeg",
+    "photo": "/images/shops/toowoomba-10.jpg",
+    "hours": null
+  },
+  {
+    "name": "Tayler premium vape shop",
+    "slug": "tayler-premium-vape-shop-toowoomba",
+    "address": "Highfields Rd",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.450918,
+      "longitude": 151.94309
+    },
+    "rating": 5,
+    "reviews": 3,
+    "phone": "",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/DXZWrCdEbX-gXLVblSIvcgsAlSqEeUWQBcbcJuXKeMo.jpeg",
+    "photo": "/images/shops/toowoomba-11.jpg",
+    "hours": null
+  },
+  {
+    "name": "TSG TOOWOOMBA SOUTH",
+    "slug": "tsg-toowoomba-south-toowoomba",
+    "address": "299 Alderley St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.584926,
+      "longitude": 151.950903
+    },
+    "rating": 4.6,
+    "reviews": 86,
+    "phone": "+61 424 721 947",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/uVEhye3HFRav3aP3jtLunClyp-zo99VcCqxzIDBDyag.jpeg",
+    "photo": "/images/shops/toowoomba-12.jpg",
+    "hours": null
+  },
+  {
+    "name": "Free Choice Tobacconist Store",
+    "slug": "free-choice-tobacconist-store-toowoomba",
+    "address": "shop 11/187 Hume St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.566656,
+      "longitude": 151.956097
+    },
+    "rating": 4.6,
+    "reviews": 27,
+    "phone": "+61 7 4638 1888",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/MizVouxdjxoFZv1wLs6GfL8Telkke01ukAX1yaVG6lE.jpeg",
+    "photo": "/images/shops/toowoomba-13.jpg",
+    "hours": null
+  },
+  {
+    "name": "Freechoice Tobacconist & Giftwares",
+    "slug": "freechoice-tobacconist-giftwares-toowoomba",
+    "address": "Shop 1101 Margaret St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.561494,
+      "longitude": 151.951652
+    },
+    "rating": 4,
+    "reviews": 20,
+    "phone": "+61 7 7520 8099",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/6PENCanxieaEuM-TnpxhTKU-Wa5jFRWZd2dX7didRhc.jpeg",
+    "photo": "/images/shops/toowoomba-14.jpg",
+    "hours": null
+  },
+  {
+    "name": "Alibarbarss Vape Shop",
+    "slug": "alibarbarss-vape-shop-toowoomba",
+    "address": "Perth St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.574044,
+      "longitude": 151.959814
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Drug store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/kDPl0Cyr_co-yWcM5nk0TEFzoFDvCdDBnXRuECWq6nY.webp",
+    "photo": "/images/shops/toowoomba-15.jpg",
+    "hours": null
+  },
+  {
+    "name": "Mega vape shop",
+    "slug": "mega-vape-shop-toowoomba",
+    "address": "Vanity St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.535455,
+      "longitude": 151.941546
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "",
+    "website": "",
+    "type": "Store fixture supplier",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/0VNgT6DwL391UkEc_3VQg7QjuGDxMi2fmgwgWqrSTzs.webp",
+    "photo": "/images/shops/toowoomba-16.jpg",
+    "hours": null
+  },
+  {
+    "name": "Capital Vape Toowoomba",
+    "slug": "capital-vape-toowoomba-toowoomba",
+    "address": "Cohoe St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.573785,
+      "longitude": 151.974499
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+61 468 251 213",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/enFcgDkaLsAQ0ysS1wY_T3wNm58b_DHzPtenKb1Kq9U.jpeg",
+    "photo": "/images/shops/toowoomba-17.jpg",
+    "hours": null
+  },
+  {
+    "name": "Psychedelics and 420",
+    "slug": "psychedelics-and-420-toowoomba",
+    "address": "Perth St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.569927,
+      "longitude": 151.956839
+    },
+    "rating": 5,
+    "reviews": 5,
+    "phone": "",
+    "website": "",
+    "type": "Drug store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/6xbbTYf2qZJ1XwuHQZ2RrTdRgfx5IJ8DObzNY1KBSy4.jpeg",
+    "photo": "/images/shops/toowoomba-18.jpg",
+    "hours": null
+  },
+  {
+    "name": "Iget vape shop online in Australia",
+    "slug": "iget-vape-shop-online-in-australia-toowoomba",
+    "address": "Perth St",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.573755,
+      "longitude": 151.959853
+    },
+    "rating": 4,
+    "reviews": 0,
+    "phone": "+237 6 71 15 48 68",
+    "website": "",
+    "type": "Vaporizer store",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/O2WvYSm2UBJdOvIpypzXyRPfMYdnlUjCDOBH44NT05g.webp",
+    "photo": "/images/shops/toowoomba-19.jpg",
+    "hours": null
+  },
+  {
+    "name": "Smoke mart",
+    "slug": "smoke-mart-toowoomba",
+    "address": "125 Ruthven St Shop 12, Northpoint Shopping Centre",
+    "city": "toowoomba",
+    "state": "QLD",
+    "coordinates": {
+      "latitude": -27.540733,
+      "longitude": 151.953293
+    },
+    "rating": 3,
+    "reviews": 2,
+    "phone": "+61 7 3097 4494",
+    "website": "",
+    "type": "Tobacco shop",
+    "thumbnail": "https://serpapi.com/searches/6a33696bac1765246940e57e/images/bCtIjea4DJqpvXSsSSjXNs8pA7Zl_slyjeVSCGi-o6A.webp",
+    "photo": "/images/shops/toowoomba-20.jpg",
+    "hours": null
+  }
+]

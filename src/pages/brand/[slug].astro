@@ -8,143 +8,348 @@ import { generatePageTitle } from '../../utils/seo';
 import { brands } from '../../data/brands';
 import { shops } from '../../data/shops';
 import { categories, getCategoryBySlug } from '../../data/categories';
-import { getAllCities } from '../../data/locations';
-import type { Brand } from '../../data/types';
+import { locations, getAllCities } from '../../data/locations';
+import type { Brand, Location } from '../../data/types';
+
+const HOT_BRANDS = ['iget', 'alibarbar'];
 
 export function getStaticPaths() {
-  return brands.map((brand) => ({
-    params: { slug: brand.slug },
-    props: { brand },
-  }));
+  const hotBrands = ['iget', 'alibarbar'];
+  const paths: any[] = [];
+
+  // Brand-only pages: /brand/iget
+  for (const brand of brands) {
+    paths.push({
+      params: { slug: brand.slug },
+      props: { brand, location: null, pageType: 'brand' },
+    });
+  }
+
+  // Brand-in-location combo pages: /brand/iget-in-sydney
+  const cityAndSuburbs = locations.filter(l => l.type === 'city' || l.type === 'suburb');
+  for (const brand of brands) {
+    for (const loc of cityAndSuburbs) {
+      const matchingShops = shops.filter(s =>
+        s.brands.includes(brand.slug) &&
+        (s.city === loc.slug || s.suburb === loc.slug)
+      );
+      if (matchingShops.length > 0 || hotBrands.includes(brand.slug)) {
+        paths.push({
+          params: { slug: `${brand.slug}-in-${loc.slug}` },
+          props: { brand, location: loc, pageType: 'combo' },
+        });
+      }
+    }
+  }
+
+  return paths;
 }
 
-const { brand } = Astro.props;
-
-const brandShops = shops.filter(s => s.brands.includes(brand.slug)).sort((a, b) => b.rating - a.rating);
+const { brand, location, pageType } = Astro.props as { brand: Brand; location: Location | null; pageType: string };
 const brandCategories = brand.productTypes.map(pt => getCategoryBySlug(pt)).filter(Boolean);
 
-const title = generatePageTitle(`${brand.name} Vapes in Australia`, `Find ${brand.name} Near Me`);
-const description = `Find vape shops in Australia that stock ${brand.name}. ${brand.description} Browse ${brandShops.length} stores carrying ${brand.name} products with reviews and ratings.`;
+// --- Brand-only page data ---
+const brandShops = shops.filter(s => s.brands.includes(brand.slug)).sort((a, b) => b.rating - a.rating);
 
-const faqs = [
+// --- Combo page data ---
+const directShops = location
+  ? shops.filter(s => s.brands.includes(brand.slug) && (s.city === location.slug || s.suburb === location.slug)).sort((a, b) => b.rating - a.rating)
+  : [];
+
+const parentCity = location?.type === 'suburb' ? location.parentCity : location?.slug;
+const nearbyShops = location && directShops.length === 0
+  ? shops.filter(s => s.brands.includes(brand.slug) && (s.city === parentCity || s.state === location.state)).sort((a, b) => b.rating - a.rating).slice(0, 6)
+  : [];
+
+// --- SEO ---
+const title = pageType === 'combo'
+  ? generatePageTitle(`${brand.name} Vape Shop in ${location!.name}`, `Buy ${brand.name} Near Me`)
+  : generatePageTitle(`${brand.name} Vapes in Australia`, `Find ${brand.name} Near Me`);
+
+const description = pageType === 'combo'
+  ? `Find ${brand.name} vape products in ${location!.name}, ${location!.state}. ${directShops.length > 0 ? `${directShops.length} verified stores stocking ${brand.name}.` : `Browse nearby ${brand.name} stockists.`} Reviews, ratings, hours & contact info.`
+  : `Find vape shops in Australia that stock ${brand.name}. ${brand.description} Browse ${brandShops.length} stores carrying ${brand.name} products with reviews and ratings.`;
+
+const breadcrumbItems = pageType === 'combo'
+  ? [
+      { name: 'Brands', url: '/#brands' },
+      { name: brand.name, url: `/brand/${brand.slug}` },
+      { name: `${brand.name} in ${location!.name}`, url: `/brand/${brand.slug}-in-${location!.slug}` },
+    ]
+  : [
+      { name: 'Brands', url: '/#brands' },
+      { name: brand.name, url: `/brand/${brand.slug}` },
+    ];
+
+// --- FAQs ---
+const brandFaqs = [
   {
     question: `Where can I buy ${brand.name} vapes in Australia?`,
-    answer: `${brandShops.length > 0 ? `We list ${brandShops.length} verified vape shops across Australia that stock ${brand.name} products.` : `Many vape shops across Australia carry ${brand.name} products.`} Browse our directory to find a ${brand.name} stockist near you in Sydney, Melbourne, Brisbane, Perth, Adelaide, and other cities.`
+    answer: `${brandShops.length > 0 ? `We list ${brandShops.length} verified vape shops across Australia that stock ${brand.name} products.` : `Many vape shops across Australia carry ${brand.name} products.`} Browse our directory to find a ${brand.name} stockist near you in Sydney, Melbourne, Brisbane, Perth, Adelaide, and other cities.`,
   },
   {
     question: `What are the most popular ${brand.name} products?`,
-    answer: `The most popular ${brand.name} products in Australia include ${brand.popularProducts.slice(0, 3).map(p => p.name).join(', ')}. These are widely available at vape shops across the country.`
+    answer: `The most popular ${brand.name} products in Australia include ${brand.popularProducts.slice(0, 3).map(p => p.name).join(', ')}. These are widely available at vape shops across the country.`,
   },
   {
     question: `How much do ${brand.name} vapes cost in Australia?`,
-    answer: `${brand.name} products are competitively priced in Australia. Prices vary by product and retailer. Visit a local vape shop listed in our directory to compare current pricing and availability.`
+    answer: `${brand.name} products are competitively priced in Australia. Prices vary by product and retailer. Visit a local vape shop listed in our directory to compare current pricing and availability.`,
   },
   {
     question: `Is ${brand.name} a good vape brand?`,
-    answer: `${brand.name} is a well-established brand in the Australian vape market, known for quality products and consistent performance. Check our shop reviews to see what Australian customers say about ${brand.name} products.`
+    answer: `${brand.name} is a well-established brand in the Australian vape market, known for quality products and consistent performance. Check our shop reviews to see what Australian customers say about ${brand.name} products.`,
   },
 ];
+
+const comboFaqs = location ? [
+  {
+    question: `Where can I buy ${brand.name} vapes in ${location.name}?`,
+    answer: directShops.length > 0
+      ? `We list ${directShops.length} verified vape shop${directShops.length > 1 ? 's' : ''} in ${location.name} that stock ${brand.name} products. Browse our listings above for addresses, hours, and reviews.`
+      : `While we don't have a specific ${brand.name} stockist listed in ${location.name} yet, nearby shops in ${location.state} carry ${brand.name} products. Check the listings above or message us for help finding a local stockist.`,
+  },
+  {
+    question: `What ${brand.name} products are popular in ${location.name}?`,
+    answer: `The most popular ${brand.name} products among ${location.name} vapers include ${brand.popularProducts.slice(0, 3).map(p => p.name).join(', ')}. Visit a local stockist to see the full range and get expert advice.`,
+  },
+  {
+    question: `How much does ${brand.name} cost in ${location.name}?`,
+    answer: `${brand.name} prices in ${location.name} vary by product and retailer. Disposable vapes typically range from $18-$45. Visit one of the listed shops for current pricing, or message us for the best deals.`,
+  },
+  {
+    question: `Is there a ${brand.name} vape shop near me in ${location.name}?`,
+    answer: `${directShops.length > 0 ? `Yes! We have ${directShops.length} vape shop${directShops.length > 1 ? 's' : ''} in ${location.name} that carry ${brand.name} products.` : `We're working on adding more ${brand.name} stockists in ${location.name}.`} Use our directory to find the closest shop with reviews and directions.`,
+  },
+] : [];
+
+const faqs = pageType === 'combo' ? comboFaqs : brandFaqs;
+
+const otherCities = location
+  ? getAllCities().filter(c => c.slug !== location.slug && c.state === location.state).slice(0, 8)
+  : [];
+
+const allComboShops = pageType === 'combo' ? (directShops.length > 0 ? directShops : nearbyShops) : [];
+
+const schema = pageType === 'combo'
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: `${brand.name} Vape Shops in ${location!.name}`,
+      description,
+      numberOfItems: allComboShops.length,
+      itemListElement: allComboShops.map((shop, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        item: { '@type': 'LocalBusiness', name: shop.name, address: shop.address, url: `https://www.vapeshopaus.com.au/shop/${shop.slug}` },
+      })),
+    }
+  : undefined;
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} schema={schema}>
   <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
-    <Breadcrumb items={[
-      { name: 'Brands', url: '/#brands' },
-      { name: brand.name, url: `/brand/${brand.slug}` },
-    ]} />
+    <Breadcrumb items={breadcrumbItems} />
 
-    <!-- Brand Header -->
-    <div class="flex items-start gap-6 mb-8">
-      <div class="w-20 h-20 bg-bg-light rounded-xl flex items-center justify-center flex-shrink-0">
-        <span class="text-3xl font-heading font-extrabold text-primary">{brand.name.charAt(0)}</span>
-      </div>
-      <div>
-        <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-text-primary mb-2">
-          {brand.name} Vapes in Australia
-        </h1>
-        <p class="text-text-secondary">{brand.description}</p>
-        <div class="mt-2 flex flex-wrap gap-2">
-          <span class="text-xs bg-bg-light text-text-secondary px-2 py-1 rounded-full">Origin: {brand.origin}</span>
-          {brandCategories.map(cat => cat && (
-            <a href={`/category/${cat.slug}`} class="text-xs bg-primary/10 text-primary px-2 py-1 rounded-full hover:bg-primary/20 transition-colors">
-              {cat.name}
-            </a>
-          ))}
-        </div>
-      </div>
-    </div>
-
-    <!-- Brand Description -->
-    <section class="mb-10">
-      <div class="prose max-w-none text-text-secondary leading-relaxed whitespace-pre-line">
-        {brand.longDescription}
-      </div>
-    </section>
-
-    <!-- Popular Products -->
-    <section class="mb-10">
-      <h2 class="font-heading font-bold text-2xl text-text-primary mb-6">
-        Popular {brand.name} Products
-      </h2>
-      <div class="grid sm:grid-cols-2 gap-4">
-        {brand.popularProducts.map((product) => (
-          <div class="bg-white border border-border rounded-lg p-5 hover:shadow-md transition-shadow">
-            <h3 class="font-heading font-bold text-lg text-text-primary mb-1">{product.name}</h3>
-            {product.puffs && (
-              <span class="inline-block text-xs font-semibold text-primary bg-primary/10 px-2 py-0.5 rounded-full mb-2">
-                {product.puffs} puffs
-              </span>
-            )}
-            <p class="text-sm text-text-secondary">{product.description}</p>
+    {pageType === 'brand' ? (
+      <!-- ===================== BRAND-ONLY PAGE ===================== -->
+      <Fragment>
+        <div class="flex items-start gap-6 mb-8">
+          <div class="w-20 h-20 bg-bg-light rounded-xl flex items-center justify-center flex-shrink-0">
+            <span class="text-3xl font-heading font-extrabold text-primary">{brand.name.charAt(0)}</span>
           </div>
-        ))}
-      </div>
-    </section>
-
-    <!-- Shops Carrying This Brand -->
-    <section class="mb-10">
-      <h2 class="font-heading font-bold text-2xl text-text-primary mb-6">
-        {brandShops.length > 0
-          ? `Vape Shops Stocking ${brand.name} (${brandShops.length})`
-          : `Find ${brand.name} Near You`}
-      </h2>
-      {brandShops.length > 0 ? (
-        <div class="grid gap-4 md:grid-cols-2">
-          {brandShops.map((shop) => (
-            <ShopCard shop={shop} />
-          ))}
+          <div>
+            <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-text-primary mb-2">
+              {brand.name} Vapes in Australia
+            </h1>
+            <p class="text-text-secondary">{brand.description}</p>
+            <div class="mt-2 flex flex-wrap gap-2">
+              <span class="text-xs bg-bg-light text-text-secondary px-2 py-1 rounded-full">Origin: {brand.origin}</span>
+              {brandCategories.map(cat => cat && (
+                <a href={`/category/${cat.slug}`} class="text-xs bg-primary/10 text-primary px-2 py-1 rounded-full hover:bg-primary/20 transition-colors">
+                  {cat.name}
+                </a>
+              ))}
+            </div>
+          </div>
         </div>
-      ) : (
-        <div class="bg-bg-light rounded-xl p-8 text-center">
-          <p class="text-text-secondary mb-4">Looking for a shop that carries {brand.name}? Message us for recommendations.</p>
-          <MessengerCTA variant="inline" text="Find a Stockist" />
+
+        <section class="mb-10">
+          <div class="prose max-w-none text-text-secondary leading-relaxed whitespace-pre-line">
+            {brand.longDescription}
+          </div>
+        </section>
+
+        <section class="mb-10">
+          <h2 class="font-heading font-bold text-2xl text-text-primary mb-6">Popular {brand.name} Products</h2>
+          <div class="grid sm:grid-cols-2 gap-4">
+            {brand.popularProducts.map((product) => (
+              <div class="bg-white border border-border rounded-lg p-5 hover:shadow-md transition-shadow">
+                <h3 class="font-heading font-bold text-lg text-text-primary mb-1">{product.name}</h3>
+                {product.puffs && (
+                  <span class="inline-block text-xs font-semibold text-primary bg-primary/10 px-2 py-0.5 rounded-full mb-2">{product.puffs} puffs</span>
+                )}
+                <p class="text-sm text-text-secondary">{product.description}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section class="mb-10">
+          <h2 class="font-heading font-bold text-2xl text-text-primary mb-6">
+            {brandShops.length > 0 ? `Vape Shops Stocking ${brand.name} (${brandShops.length})` : `Find ${brand.name} Near You`}
+          </h2>
+          {brandShops.length > 0 ? (
+            <div class="grid gap-4 md:grid-cols-2">
+              {brandShops.map((shop) => <ShopCard shop={shop} />)}
+            </div>
+          ) : (
+            <div class="bg-bg-light rounded-xl p-8 text-center">
+              <p class="text-text-secondary mb-4">Looking for a shop that carries {brand.name}? Message us for recommendations.</p>
+              <MessengerCTA variant="inline" text="Find a Stockist" />
+            </div>
+          )}
+        </section>
+
+        <MessengerCTA variant="banner" text={`Need Help Finding ${brand.name}? Message Us`} />
+
+        <section class="mb-10 mt-10">
+          <h2 class="font-heading font-bold text-2xl text-text-primary mb-6">Find {brand.name} by City</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+            {getAllCities().slice(0, 20).map(city => (
+              <a href={`/brand/${brand.slug}-in-${city.slug}`} class="flex items-center gap-2 bg-white border border-border rounded-lg px-4 py-3 hover:shadow-md hover:border-primary/30 transition-all text-sm">
+                <svg class="w-4 h-4 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span class="text-text-primary font-semibold">{city.name}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <FAQ faqs={faqs} />
+      </Fragment>
+    ) : (
+      <!-- ===================== BRAND + LOCATION COMBO PAGE ===================== -->
+      <Fragment>
+        <div class="mb-8">
+          <div class="flex items-start gap-5 mb-4">
+            <div class="w-16 h-16 bg-bg-light rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-2xl font-heading font-extrabold text-primary">{brand.name.charAt(0)}</span>
+            </div>
+            <div>
+              <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-text-primary mb-2">
+                {brand.name} Vape Shop in {location!.name}
+              </h1>
+              <p class="text-text-secondary">
+                {directShops.length > 0
+                  ? `${directShops.length} verified vape shop${directShops.length > 1 ? 's' : ''} stocking ${brand.name} in ${location!.name}, ${location!.state}.`
+                  : `Find ${brand.name} products near ${location!.name} — browse nearby stockists in ${location!.state}.`}
+              </p>
+              <div class="mt-2 flex flex-wrap gap-2">
+                <a href={`/brand/${brand.slug}`} class="text-xs bg-primary/10 text-primary px-2 py-1 rounded-full hover:bg-primary/20 transition-colors">
+                  All {brand.name} Shops →
+                </a>
+                <a href={`/vape-shop-in-${location!.slug}`} class="text-xs bg-bg-light text-text-secondary px-2 py-1 rounded-full hover:bg-gray-200 transition-colors">
+                  All Vape Shops in {location!.name} →
+                </a>
+                {brandCategories.map(cat => cat && (
+                  <a href={`/category/${cat.slug}`} class="text-xs bg-bg-light text-text-secondary px-2 py-1 rounded-full hover:bg-gray-200 transition-colors">{cat.name}</a>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
-      )}
-    </section>
 
-    <MessengerCTA variant="banner" text={`Need Help Finding ${brand.name}? Message Us`} />
+        <div class="grid lg:grid-cols-3 gap-8">
+          <div class="lg:col-span-2">
+            {directShops.length > 0 ? (
+              <section class="mb-8">
+                <h2 class="font-heading font-bold text-xl text-text-primary mb-4">
+                  {brand.name} Stockists in {location!.name} ({directShops.length})
+                </h2>
+                <div class="grid gap-4">
+                  {directShops.map((shop, idx) => <ShopCard shop={shop} rank={idx + 1} />)}
+                </div>
+              </section>
+            ) : (
+              <section class="mb-8">
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-6 mb-6">
+                  <h2 class="font-heading font-bold text-lg text-amber-800 mb-2">No {brand.name} Shops Listed in {location!.name} Yet</h2>
+                  <p class="text-amber-700 text-sm">We're expanding our directory. In the meantime, check out these nearby {brand.name} stockists or message us for a recommendation.</p>
+                </div>
+                {nearbyShops.length > 0 && (
+                  <div>
+                    <h2 class="font-heading font-bold text-xl text-text-primary mb-4">Nearby {brand.name} Shops in {location!.state} ({nearbyShops.length})</h2>
+                    <div class="grid gap-4">
+                      {nearbyShops.map((shop) => <ShopCard shop={shop} />)}
+                    </div>
+                  </div>
+                )}
+              </section>
+            )}
 
-    <!-- Find Brand by City -->
-    <section class="mb-10 mt-10">
-      <h2 class="font-heading font-bold text-2xl text-text-primary mb-6">
-        Find {brand.name} by City
-      </h2>
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
-        {getAllCities().slice(0, 20).map(city => (
-          <a
-            href={`/brand/${brand.slug}/${city.slug}`}
-            class="flex items-center gap-2 bg-white border border-border rounded-lg px-4 py-3 hover:shadow-md hover:border-primary/30 transition-all text-sm"
-          >
-            <svg class="w-4 h-4 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-            </svg>
-            <span class="text-text-primary font-semibold">{city.name}</span>
-          </a>
-        ))}
-      </div>
-    </section>
+            <MessengerCTA variant="banner" text={`Need Help Finding ${brand.name} in ${location!.name}?`} />
 
-    <FAQ faqs={faqs} />
+            <section class="mt-8 mb-8">
+              <h2 class="font-heading font-bold text-xl text-text-primary mb-4">About {brand.name}</h2>
+              <p class="text-text-secondary leading-relaxed mb-4">{brand.description}</p>
+              <div class="grid sm:grid-cols-2 gap-3">
+                {brand.popularProducts.slice(0, 4).map((product) => (
+                  <div class="bg-white border border-border rounded-lg p-4">
+                    <h3 class="font-semibold text-sm text-text-primary mb-1">{product.name}</h3>
+                    {product.puffs && (
+                      <span class="inline-block text-[11px] font-semibold text-primary bg-primary/10 px-1.5 py-0.5 rounded-full mb-1">{product.puffs} puffs</span>
+                    )}
+                    <p class="text-xs text-text-muted">{product.description}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <FAQ faqs={faqs} />
+          </div>
+
+          <div class="lg:col-span-1">
+            <div class="sticky top-20 space-y-6">
+              <div class="bg-white border border-border rounded-xl p-5">
+                <h3 class="font-heading font-bold text-lg text-text-primary mb-4">{brand.name} in Other Cities</h3>
+                <div class="space-y-2">
+                  {otherCities.map(city => (
+                    <a href={`/brand/${brand.slug}-in-${city.slug}`} class="flex items-center justify-between text-sm text-text-secondary hover:text-primary transition-colors py-1">
+                      <span>{brand.name} in {city.name}</span>
+                      <svg class="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+                    </a>
+                  ))}
+                  <a href={`/brand/${brand.slug}`} class="block text-sm font-semibold text-primary hover:text-primary/80 pt-2 border-t border-border mt-2">
+                    View All {brand.name} Shops →
+                  </a>
+                </div>
+              </div>
+
+              <div class="bg-white border border-border rounded-xl p-5">
+                <h3 class="font-heading font-bold text-lg text-text-primary mb-4">Other Brands in {location!.name}</h3>
+                <div class="space-y-2">
+                  {brands.filter(b => b.slug !== brand.slug).slice(0, 8).map(b => (
+                    <a href={`/brand/${b.slug}-in-${location!.slug}`} class="flex items-center justify-between text-sm text-text-secondary hover:text-primary transition-colors py-1">
+                      <span>{b.name}</span>
+                      <svg class="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+                    </a>
+                  ))}
+                </div>
+              </div>
+
+              <div class="bg-primary/5 border border-primary/20 rounded-xl p-5 text-center">
+                <p class="text-sm text-text-secondary mb-3">Can't find what you're looking for?</p>
+                <a href="https://m.me/vapeshopaus" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 w-full bg-messenger hover:bg-messenger-hover text-white py-3 rounded-lg font-bold text-sm transition-colors">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.434 5.503 3.678 7.2V22l3.455-1.9c.92.256 1.894.393 2.867.393 5.523 0 10-4.145 10-9.243S17.523 2 12 2zm1.06 12.446l-2.55-2.724-4.98 2.724 5.476-5.81 2.613 2.724 4.917-2.724-5.476 5.81z"/></svg>
+                  Ask Us on Messenger
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </Fragment>
+    )}
   </div>
 </BaseLayout>

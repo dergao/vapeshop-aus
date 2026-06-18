@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(nvm list *)",
+      "Bash(nvm install *)",
+      "Bash(nvm use *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "mcp__plugin_everything-claude-code_github__create_repository",
+      "Bash(gh auth *)",
+      "Bash(where gh *)",
+      "Bash(git config *)",
+      "Bash(winget install *)",
+      "Bash(git remote *)",
+      "Bash(git branch *)",
+      "Bash(git push *)"
+    ]
+  }
+}
