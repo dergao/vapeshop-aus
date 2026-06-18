@@ -23,7 +23,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'relx', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/sydney-1.jpg'],
     description: 'Cloud Nine Vapes is Sydney CBD\'s premier destination for all things vaping. Located in the heart of George Street, we stock an extensive range of devices, e-liquids and accessories from top brands. Our knowledgeable staff are always on hand to help you find the perfect vape setup.',
     featured: true,
   },
@@ -50,7 +50,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['iget', 'hqd', 'elf-bar', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/sydney-2.jpg'],
     description: 'Vapour Hub Bondi serves the iconic Bondi Beach community with a curated selection of vaping products. Steps from the sand, we cater to locals and tourists alike with competitive prices and a relaxed beachside atmosphere. We carry all the popular disposable brands as well as premium e-liquids.',
   },
   {
@@ -76,7 +76,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['vape-mods', 'pod-systems', 'e-liquids', 'coils-tanks', 'accessories'],
     brands: ['smok', 'vaporesso', 'geek-vape', 'voopoo', 'nasty-juice'],
-    photos: [],
+    photos: ['/images/shops/sydney-3.jpg'],
     description: 'The Vape Bar in Newtown is a haven for vaping enthusiasts who appreciate quality and variety. Our King Street store is beloved by the local community for its wide selection of advanced mods, tanks, and artisan e-liquids. We host regular tasting sessions and offer expert guidance for vapers of all experience levels.',
     featured: true,
   },
@@ -102,7 +102,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'gunnpod', 'relx', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/sydney-4.jpg'],
     description: 'Puff Palace is Parramatta\'s go-to vape shop, conveniently located on Church Street near the Westfield. We offer a comprehensive range of disposable vapes, pod systems and starter kits perfect for those new to vaping. Our friendly staff provide honest advice to help every customer make the right choice.',
   },
   {
@@ -128,7 +128,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'vaporesso', 'smok', 'uwell', 'relx'],
-    photos: [],
+    photos: ['/images/shops/sydney-5.jpg'],
     description: 'Sydney Vape Co in Chatswood caters to the diverse and discerning community of Sydney\'s North Shore. Our Victoria Avenue store stocks everything from beginner-friendly starter kits to advanced mod setups. We pride ourselves on our knowledgeable service and competitive pricing.',
   },
   {
@@ -154,7 +154,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'pod-systems', 'accessories', 'coils-tanks', 'vape-mods'],
     brands: ['nasty-juice', 'naked-100', 'vaporesso', 'uwell', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/sydney-6.jpg'],
     description: 'Mist Emporium on Crown Street is Surry Hills\'s most stylish vape boutique. We curate a premium selection of e-liquids and devices that reflect the neighbourhood\'s creative spirit. Our knowledgeable staff are passionate vapers who love helping customers discover new flavours and devices.',
   },
   {
@@ -179,7 +179,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'hqd', 'gunnpod', 'relx'],
-    photos: [],
+    photos: ['/images/shops/sydney-7.jpg'],
     description: 'Fog Factory is Manly\'s favourite vape shop, nestled along the vibrant Corso pedestrian mall. We stock a great range of disposables and pod systems ideal for the beach lifestyle. Whether you\'re a visitor or a local regular, our team makes shopping for vapes a breeze.',
   },
   {
@@ -205,7 +205,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'coils-tanks'],
     brands: ['iget', 'smok', 'voopoo', 'aspire', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/sydney-8.jpg'],
     description: 'Steam Station in Hurstville is a reliable vape shop serving Sydney\'s south. We carry a solid range of mainstream and niche brands to cater to all budgets. Our experienced staff can help with device troubleshooting and coil replacements.',
   },
   {
@@ -231,7 +231,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'vape-mods', 'e-liquids', 'coils-tanks', 'accessories'],
     brands: ['iget', 'smok', 'geek-vape', 'voopoo', 'lost-vape'],
-    photos: [],
+    photos: ['/images/shops/sydney-9.jpg'],
     description: 'Vape Warehouse in Penrith offers western Sydney\'s largest selection of vaping products under one roof. We stock everything from simple disposables to high-end mods and mechanical builds. Our warehouse-style store means more stock and better prices for our customers.',
   },
   {
@@ -256,7 +256,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'elf-bar', 'gunnpod', 'relx'],
-    photos: [],
+    photos: ['/images/shops/sydney-10.jpg'],
     description: 'Cloud Chaser Liverpool provides south-western Sydney with a convenient and affordable range of vaping products. We focus on the most popular disposables and pod systems that our customers love. The team is friendly and always happy to help newcomers get started with vaping.',
   },
   {
@@ -282,7 +282,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'accessories', 'disposable-vapes', 'coils-tanks'],
     brands: ['relx', 'vaporesso', 'uwell', 'nasty-juice', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/sydney-11.jpg'],
     description: 'The Vape Lounge in Burwood is a comfortable and welcoming shop for vapers in the inner-west. We specialise in pod systems and premium e-liquids, with a particularly strong selection of nicotine salts. Our lounge-style layout invites customers to browse at their own pace.',
   },
   {
@@ -308,7 +308,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'pod-systems', 'vape-mods', 'accessories', 'disposable-vapes'],
     brands: ['elf-bar', 'vaporesso', 'smok', 'naked-100', 'nasty-juice'],
-    photos: [],
+    photos: ['/images/shops/sydney-12.jpg'],
     description: 'OZ Vapes on Oxford Street is one of Sydney\'s most vibrant and diverse vape shops, perfectly suited to the lively Darlinghurst neighbourhood. We stock an eclectic range of premium e-liquids alongside the latest devices. Extended hours mean we\'re always here when you need us.',
   },
   {
@@ -333,7 +333,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits', 'accessories'],
     brands: ['iget', 'hqd', 'gunnpod', 'relx', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/sydney-13.jpg'],
     description: 'VapeWorld in Bankstown City Plaza is conveniently located for south-western Sydney shoppers. We offer a wide variety of products at everyday low prices, with a particular focus on the most popular disposable brands. Our centrally located store makes it easy to pop in and grab what you need.',
   },
   {
@@ -359,7 +359,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'relx', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/sydney-14.jpg'],
     description: 'Inhale Exhale in Cronulla is the beachside vape specialist for Sydney\'s southern suburbs. We carry a great range of disposables and pod systems popular with the local surfing and beach community. Our laid-back store is a friendly spot to browse and chat about the latest products.',
   },
   {
@@ -384,7 +384,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['vape-mods', 'coils-tanks', 'e-liquids', 'pod-systems', 'accessories'],
     brands: ['smok', 'geek-vape', 'voopoo', 'uwell', 'vaporesso'],
-    photos: [],
+    photos: ['/images/shops/sydney-15.jpg'],
     description: 'Smoke Signal Vapes in Marrickville is the inner-west\'s hub for serious vapers. We specialise in advanced mods, tanks, and a wide selection of coils for the enthusiast community. Our team are experienced hobbyist vapers who can offer expert advice on any build or setup.',
   },
   {
@@ -410,7 +410,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'starter-kits', 'e-liquids'],
     brands: ['iget', 'hqd', 'relx', 'aspire', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/sydney-16.jpg'],
     description: 'Vapour Trail in Hornsby serves Sydney\'s northern suburbs with a friendly and straightforward vaping experience. We stock all the essentials including popular disposables, pod systems and starter kits. Conveniently located near Hornsby Station, we make it easy to grab what you need on the go.',
   },
   {
@@ -435,7 +435,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'gunnpod', 'elf-bar', 'relx'],
-    photos: [],
+    photos: ['/images/shops/sydney-17.jpg'],
     description: 'Pure Vape in Blacktown is a no-frills vape shop focused on value and convenience for western Sydney residents. We stock the most in-demand disposable brands and pod systems at competitive prices. Our staff keep things simple and help customers get what they need quickly.',
   },
   {
@@ -461,7 +461,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'disposable-vapes', 'accessories', 'coils-tanks'],
     brands: ['relx', 'uwell', 'vaporesso', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/sydney-18.jpg'],
     description: 'Capital Clouds is a sleek and modern vape shop in Strathfield catering to the area\'s cosmopolitan community. We carry a sophisticated range of pod systems and premium e-liquids sourced from around the world. Our well-designed store makes browsing a pleasure.',
   },
   {
@@ -486,7 +486,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['iget', 'hqd', 'relx', 'aspire', 'smok'],
-    photos: [],
+    photos: ['/images/shops/sydney-19.jpg'],
     description: 'Vape Central in Epping is a convenient vape shop for residents of Sydney\'s upper north shore and north-west. We carry a practical range of popular devices and e-liquids to cover all bases. The team is approachable and happy to assist customers at any stage of their vaping journey.',
   },
   {
@@ -512,7 +512,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'relx', 'nasty-juice', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/sydney-20.jpg'],
     description: 'Coastline Vapes in Dee Why is the Northern Beaches go-to for quality vaping products. Our beachside store carries everything from quick disposables to more advanced setups. We love serving the local community and welcome everyone from first-timers to experienced vapers.',
   },
   {
@@ -537,7 +537,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['vape-mods', 'pod-systems', 'e-liquids', 'coils-tanks', 'accessories'],
     brands: ['vaporesso', 'smok', 'geek-vape', 'lost-vape', 'voopoo'],
-    photos: [],
+    photos: ['/images/shops/melbourne-1.jpg'],
     description: 'Vapour Labs on Swanston Street is Melbourne\'s most celebrated vape destination. Our CBD flagship store offers an unrivalled selection of premium devices, coils and e-liquids curated by a team of passionate vaping experts. We run regular workshops and are the go-to shop for Melbourne\'s vaping community.',
     featured: true,
   },
@@ -564,7 +564,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'pod-systems', 'vape-mods', 'accessories', 'coils-tanks'],
     brands: ['nasty-juice', 'naked-100', 'vaporesso', 'uwell', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/melbourne-2.jpg'],
     description: 'Cloud Culture in Fitzroy embodies the suburb\'s eclectic and artistic spirit. Our Brunswick Street store is stocked with the most interesting and innovative vaping products available in Australia. We pride ourselves on sourcing unique e-liquid flavours and cutting-edge devices.',
   },
   {
@@ -590,7 +590,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['elf-bar', 'relx', 'vaporesso', 'nasty-juice', 'iget'],
-    photos: [],
+    photos: ['/images/shops/melbourne-3.jpg'],
     description: 'The Vape Den on Acland Street is St Kilda\'s favourite vape shop, known for its welcoming atmosphere and excellent product range. Our knowledgeable staff make every customer feel at home whether they\'re picking up a quick disposable or building a complete setup. We\'re a proud part of St Kilda\'s vibrant community.',
     featured: true,
   },
@@ -616,7 +616,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'hqd', 'gunnpod', 'relx'],
-    photos: [],
+    photos: ['/images/shops/melbourne-4.jpg'],
     description: 'Puff Bar on Richmond\'s Bridge Road is a popular stop for locals and visitors exploring this shopping strip. We carry a well-rounded selection of disposables and pod systems at fair prices. Our approachable team is happy to guide shoppers toward the best products for their needs.',
   },
   {
@@ -642,7 +642,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'accessories', 'disposable-vapes', 'vape-mods'],
     brands: ['relx', 'vaporesso', 'uwell', 'nasty-juice', 'lost-vape'],
-    photos: [],
+    photos: ['/images/shops/melbourne-5.jpg'],
     description: 'Melbourne Vape House on the iconic Chapel Street strip brings a premium vaping experience to South Yarra. We stock sophisticated devices and carefully curated e-liquids to match the tastes of this fashionable suburb. Our stylish store is a great place to discover the latest in vaping innovation.',
   },
   {
@@ -667,7 +667,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'vape-mods', 'coils-tanks', 'pod-systems', 'accessories'],
     brands: ['smok', 'geek-vape', 'voopoo', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/melbourne-6.jpg'],
     description: 'Fog City Vapes on Sydney Road is a Brunswick institution catering to the suburb\'s creative and independent community. We stock a thoughtfully chosen range of mods, tanks and e-liquids at reasonable prices. The store has a relaxed DIY vibe and the staff are always up for a chat about the hobby.',
   },
   {
@@ -693,7 +693,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['vape-mods', 'coils-tanks', 'e-liquids', 'accessories', 'pod-systems'],
     brands: ['geek-vape', 'lost-vape', 'voopoo', 'vaporesso', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/melbourne-7.jpg'],
     description: 'The Steam Room in Collingwood is renowned throughout Melbourne as the destination for advanced vapers and hobbyists. Our Smith Street store is stocked with the finest mods, RDAs, and premium e-liquids available in Australia. The expert team offers unrivalled technical knowledge and passionate customer service.',
   },
   {
@@ -718,7 +718,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits', 'accessories'],
     brands: ['iget', 'hqd', 'elf-bar', 'gunnpod', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/melbourne-8.jpg'],
     description: 'Vape Haven in Footscray caters to the diverse and multicultural community of Melbourne\'s inner west. We offer a broad range of products at accessible prices, with a focus on the most popular disposable and pod brands. Our friendly staff are welcoming to all and happy to assist shoppers in finding what they need.',
   },
   {
@@ -744,7 +744,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'accessories', 'disposable-vapes', 'coils-tanks'],
     brands: ['relx', 'uwell', 'vaporesso', 'nasty-juice', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/melbourne-9.jpg'],
     description: 'Cloud Nine Carlton is a well-regarded vape shop along the famous Lygon Street cafe strip. We serve Melbourne University students and Carlton locals with a handpicked range of pod systems and e-liquids. Our warm and inviting store is a great place to discover your next favourite product.',
   },
   {
@@ -769,7 +769,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'gunnpod', 'elf-bar', 'relx'],
-    photos: [],
+    photos: ['/images/shops/melbourne-10.jpg'],
     description: 'Pure Mist in Dandenong serves Melbourne\'s south-east with a reliable range of popular vaping products. We focus on the brands and products our customers come back for time and time again. Our unpretentious shop is all about value and convenience for the local community.',
   },
   {
@@ -795,7 +795,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'vape-mods', 'accessories', 'coils-tanks'],
     brands: ['vaporesso', 'uwell', 'lost-vape', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/melbourne-11.jpg'],
     description: 'Vapour Lounge on Glenferrie Road is Hawthorn\'s premier vaping destination, combining great product selection with a genuinely relaxing in-store experience. We specialise in premium e-liquids and high-quality pod systems. Our team stays current with all the latest releases to keep our customers well-informed.',
   },
   {
@@ -820,7 +820,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['elf-bar', 'iget', 'relx', 'vaporesso', 'nasty-juice'],
-    photos: [],
+    photos: ['/images/shops/melbourne-12.jpg'],
     description: 'The Fog Bar on Chapel Street sits at the heart of Prahran\'s vibrant retail and nightlife scene. We stock a fashionable range of vaping products to suit the tastes of this trendy inner-city neighbourhood. Late Friday hours make us the perfect after-work stop.',
   },
   {
@@ -846,7 +846,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'hqd', 'elf-bar', 'relx', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/melbourne-13.jpg'],
     description: 'OZ Cloud Vapes in Box Hill is a popular stop for Melbourne\'s eastern suburbs. Conveniently located near Box Hill Central, we carry a diverse range of products reflecting the area\'s multicultural population. We offer multilingual service and a wide range of products to suit every preference.',
   },
   {
@@ -871,7 +871,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'gunnpod', 'smok', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/melbourne-14.jpg'],
     description: 'Vape Nation in Frankston serves Melbourne\'s Mornington Peninsula gateway with a practical range of vaping essentials. We focus on competitive pricing and a good selection of the most popular brands. Our team is friendly and always willing to help customers new to vaping get started on the right foot.',
   },
   {
@@ -897,7 +897,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['vape-mods', 'coils-tanks', 'e-liquids', 'pod-systems', 'accessories'],
     brands: ['smok', 'voopoo', 'geek-vape', 'vaporesso', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/melbourne-15.jpg'],
     description: 'Steam Works in Preston is a well-stocked vape shop on Melbourne\'s busy High Street corridor. We specialise in mods and advanced setups while also carrying a solid range of pod systems and e-liquids. Our knowledgeable team can help vapers at every level upgrade their experience.',
   },
   {
@@ -923,7 +923,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['coils-tanks', 'vape-mods', 'e-liquids', 'accessories', 'pod-systems'],
     brands: ['geek-vape', 'uwell', 'voopoo', 'lost-vape', 'nasty-juice'],
-    photos: [],
+    photos: ['/images/shops/melbourne-16.jpg'],
     description: 'The Coil House in Northcote has earned a stellar reputation as one of Melbourne\'s most knowledgeable vape stores. Specialising in tanks, coils and advanced setups, we cater to the serious vaping hobbyist community. Our Friday evening events and build workshops are legendary among Melbourne vapers.',
   },
   {
@@ -948,7 +948,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'elf-bar', 'gunnpod', 'relx'],
-    photos: [],
+    photos: ['/images/shops/melbourne-17.jpg'],
     description: 'CloudZone in Werribee brings a convenient vaping solution to Melbourne\'s growing western growth corridor. We stock the essentials at prices to suit the local community. Our friendly team makes it easy for anyone to find the right product.',
   },
   {
@@ -974,7 +974,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'disposable-vapes', 'accessories', 'vape-mods'],
     brands: ['relx', 'vaporesso', 'uwell', 'smok', 'nasty-juice'],
-    photos: [],
+    photos: ['/images/shops/melbourne-18.jpg'],
     description: 'Vape Emporium in Glen Waverley is a comprehensive vaping store serving Melbourne\'s outer east. We carry an impressive range of pod systems and e-liquids alongside the latest disposables and mod setups. Our modern, well-organised store makes finding what you need a pleasure.',
   },
   {
@@ -999,7 +999,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits', 'accessories'],
     brands: ['iget', 'elf-bar', 'hqd', 'relx', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/melbourne-19.jpg'],
     description: 'Misty Peaks in Ringwood is a reliable vape shop for Melbourne\'s eastern suburbs residents near Eastland. We offer a wide range of products from the top brands at competitive prices. Our team is well-versed in both beginner-friendly products and more advanced options.',
   },
   {
@@ -1025,7 +1025,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['iget', 'hqd', 'gunnpod', 'elf-bar', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/melbourne-20.jpg'],
     description: 'Southside Vapes in Moorabbin is a no-fuss vape shop serving Melbourne\'s bayside southern suburbs. We stock a solid range of popular disposables and pod systems for the everyday vaper. Conveniently located near Moorabbin Station, we\'re easy to reach from across the south.',
   },
   {
@@ -1050,7 +1050,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'smok', 'relx'],
-    photos: [],
+    photos: ['/images/shops/brisbane-1.jpg'],
     description: 'Brisbane Vape House is the Queensland capital\'s leading vape destination, situated in the bustling Queen Street Mall precinct. Our CBD store offers an outstanding range of devices and e-liquids from the world\'s top vaping brands. Professional, knowledgeable staff ensure every customer leaves with exactly what they need.',
     featured: true,
   },
@@ -1077,7 +1077,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['elf-bar', 'iget', 'relx', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/brisbane-2.jpg'],
     description: 'Cloud Lounge in Fortitude Valley is perfectly placed for Brisbane\'s vibrant entertainment and shopping hub. We carry a great range of vaping products with extended hours to suit Valley visitors and nightlife crowds. Our cool, laid-back store is a welcome stop on any Valley outing.',
   },
   {
@@ -1103,7 +1103,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'pod-systems', 'vape-mods', 'coils-tanks', 'accessories'],
     brands: ['vaporesso', 'geek-vape', 'uwell', 'nasty-juice', 'voopoo'],
-    photos: [],
+    photos: ['/images/shops/brisbane-3.jpg'],
     description: 'The Vape Shed in West End captures the community spirit of one of Brisbane\'s most beloved neighbourhoods. We offer a carefully curated selection of e-liquids and devices that appeal to the local progressive crowd. Our team are enthusiastic vapers who love talking shop and sharing their recommendations.',
   },
   {
@@ -1128,7 +1128,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'elf-bar', 'gunnpod', 'relx'],
-    photos: [],
+    photos: ['/images/shops/brisbane-4.jpg'],
     description: 'Puff City in Chermside is a convenient vape shop for Brisbane\'s northern suburbs. Located near Westfield Chermside, we offer an accessible range of popular products for shoppers passing through. Our staff are always happy to assist customers in choosing the best product for their budget.',
   },
   {
@@ -1154,7 +1154,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'disposable-vapes', 'accessories', 'coils-tanks'],
     brands: ['relx', 'uwell', 'vaporesso', 'nasty-juice', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/brisbane-5.jpg'],
     description: 'Vapour Room in Carindale serves Brisbane\'s eastern suburbs with a quality range of vaping products. Convenient to Westfield Carindale, we provide an excellent shopping experience for regular customers and newcomers alike. We specialise in pod systems and have one of the best e-liquid ranges in east Brisbane.',
   },
   {
@@ -1180,7 +1180,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'pod-systems', 'vape-mods', 'accessories', 'disposable-vapes'],
     brands: ['nasty-juice', 'naked-100', 'vaporesso', 'smok', 'geek-vape'],
-    photos: [],
+    photos: ['/images/shops/brisbane-6.jpg'],
     description: 'Fog House on Given Terrace is Paddington\'s most beloved vape boutique. Set in the heart of this charming inner-city suburb, we offer an exceptional range of premium e-liquids and sophisticated devices. Our warm and knowledgeable team reflects the strong community feel of Paddington.',
   },
   {
@@ -1205,7 +1205,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits', 'accessories'],
     brands: ['iget', 'elf-bar', 'hqd', 'relx', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/brisbane-7.jpg'],
     description: 'QLD Vapes in Indooroopilly is a trusted vape shop for Brisbane\'s western suburbs. Close to Indooroopilly Shopping Centre, we cater to a broad range of customers from students to working professionals. Our well-stocked store has something for everyone at every price point.',
   },
   {
@@ -1231,7 +1231,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'disposable-vapes', 'accessories', 'vape-mods'],
     brands: ['relx', 'vaporesso', 'uwell', 'elf-bar', 'nasty-juice'],
-    photos: [],
+    photos: ['/images/shops/brisbane-8.jpg'],
     description: 'Cloud Street in South Brisbane is ideally situated near the cultural precinct and South Bank parklands. We offer a premium range of vaping products in a welcoming modern store environment. Our central location makes us the perfect pit stop for workers, students and visitors to the area.',
   },
   {
@@ -1256,7 +1256,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['iget', 'hqd', 'elf-bar', 'gunnpod', 'relx'],
-    photos: [],
+    photos: ['/images/shops/brisbane-9.jpg'],
     description: 'Vape Bros on Logan Road is a well-known stop for south Brisbane vapers. We stock all the staple brands and products that our regular customers love at prices that keep them coming back. Straightforward, honest service with no upselling - just good vapes at fair prices.',
   },
   {
@@ -1282,7 +1282,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'disposable-vapes', 'coils-tanks', 'accessories'],
     brands: ['vaporesso', 'smok', 'uwell', 'relx', 'nasty-juice'],
-    photos: [],
+    photos: ['/images/shops/brisbane-10.jpg'],
     description: 'Steam Hub in Nundah is a popular vape shop for Brisbane\'s northside residents. We carry a broad range of quality products to suit every vaping style, from casual disposable users to dedicated mod enthusiasts. Friendly service and a clean, welcoming store make us a cut above.',
   },
   {
@@ -1307,7 +1307,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'hqd', 'gunnpod', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/brisbane-11.jpg'],
     description: 'The Puff Shop in Wynnum serves Brisbane\'s eastern bayside suburbs with a practical selection of vaping products. Our friendly shop is a favourite among the local community for its consistent stock and helpful service. We\'re convenient to reach from across Wynnum and the surrounding bayside suburbs.',
   },
   {
@@ -1333,7 +1333,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'hqd', 'elf-bar', 'relx', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/brisbane-12.jpg'],
     description: 'Mist Factory in Springfield caters to the rapidly growing Ipswich corridor community. As one of the newer vape shops in outer Brisbane, we\'ve quickly built a loyal following thanks to great product selection and attentive service. We offer all the popular brands alongside helpful advice for first-time buyers.',
   },
   {
@@ -1358,7 +1358,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'hqd', 'relx', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/brisbane-13.jpg'],
     description: 'VapeLand on the Redcliffe Parade is a local favourite serving the Redcliffe Peninsula community. Our seafront-adjacent location makes us a popular stop for locals enjoying the waterfront. We stock a broad range of products from budget-friendly disposables to quality pod systems.',
   },
   {
@@ -1384,7 +1384,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'disposable-vapes', 'accessories', 'vape-mods'],
     brands: ['relx', 'vaporesso', 'uwell', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/brisbane-14.jpg'],
     description: 'Brisbane Cloud Co in Bulimba is a refined vaping boutique on Oxford Street, one of Brisbane\'s most charming shopping strips. We stock quality devices and curated e-liquids to match the tastes of this sought-after riverside suburb. Our friendly team is knowledgeable and always ready to assist.',
   },
   {
@@ -1409,7 +1409,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'elf-bar', 'gunnpod', 'relx'],
-    photos: [],
+    photos: ['/images/shops/brisbane-15.jpg'],
     description: 'Northside Vapes in Aspley is a trusted local vape shop serving Brisbane\'s outer northern suburbs. Conveniently located on Gympie Road, we provide a reliable range of popular products at fair prices. Our experienced team is happy to help customers of all experience levels find the right product.',
   },
   {
@@ -1434,7 +1434,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'smok', 'relx'],
-    photos: [],
+    photos: ['/images/shops/perth-1.jpg'],
     description: 'Perth Vape Co is Western Australia\'s flagship vaping destination, located in the heart of Perth\'s CBD on Murray Street. Our extensive range of products covers everything from beginner disposables to advanced mod setups. Highly trained staff ensure every customer receives personalised expert advice.',
     featured: true,
   },
@@ -1461,7 +1461,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'pod-systems', 'vape-mods', 'accessories', 'coils-tanks'],
     brands: ['nasty-juice', 'naked-100', 'vaporesso', 'geek-vape', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/perth-2.jpg'],
     description: 'Cloud West in Fremantle embodies the port city\'s legendary laid-back vibe. Our High Street store carries a carefully selected range of premium e-liquids and quality devices that suits Freo\'s eclectic community perfectly. We\'re proud to be a local institution in this iconic WA town.',
   },
   {
@@ -1486,7 +1486,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits', 'accessories'],
     brands: ['iget', 'hqd', 'elf-bar', 'relx', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/perth-3.jpg'],
     description: 'Vapour Kings in Joondalup is the go-to vape shop for Perth\'s northern suburbs. Conveniently located near Joondalup City Centre, we offer a wide selection of popular brands at competitive prices. Our helpful team makes every visit straightforward and satisfying.',
   },
   {
@@ -1512,7 +1512,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'disposable-vapes', 'accessories', 'vape-mods'],
     brands: ['relx', 'vaporesso', 'uwell', 'elf-bar', 'nasty-juice'],
-    photos: [],
+    photos: ['/images/shops/perth-4.jpg'],
     description: 'The Vape Spot on Albany Highway is a vibrant and well-stocked vape shop in the heart of Victoria Park. We serve Perth\'s inner-southern suburbs with a quality range of devices and e-liquids. Our enthusiastic team loves helping customers discover new flavours and upgrade their setups.',
   },
   {
@@ -1538,7 +1538,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'pod-systems', 'vape-mods', 'accessories', 'coils-tanks'],
     brands: ['vaporesso', 'uwell', 'lost-vape', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/perth-5.jpg'],
     description: 'Fog Lounge in Subiaco is a premium vaping boutique serving one of Perth\'s most fashionable suburbs. Our Rokeby Road store features a sophisticated range of devices and a superb e-liquid wall with hundreds of flavours. The expert team offers thorough, patient service to every visitor.',
   },
   {
@@ -1563,7 +1563,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'gunnpod', 'elf-bar', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/perth-6.jpg'],
     description: 'Steam City in Cannington is a practical vape shop serving Perth\'s south-eastern suburbs. Close to Carousel Shopping Centre, we provide a solid range of popular disposable brands and pod systems. Our team keeps it simple and ensures customers get what they came in for.',
   },
   {
@@ -1589,7 +1589,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'hqd', 'relx', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/perth-7.jpg'],
     description: 'Puff House in Scarborough is a beachside vape shop catering to Perth\'s northern coastal community. Our laid-back store near Scarborough Beach is well-loved by locals for its friendly atmosphere and reliable product range. We keep a great stock of the most popular disposables for beach-goers.',
   },
   {
@@ -1614,7 +1614,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits', 'accessories'],
     brands: ['iget', 'hqd', 'gunnpod', 'elf-bar', 'smok'],
-    photos: [],
+    photos: ['/images/shops/perth-8.jpg'],
     description: 'WA Vape Supply in Midland serves Perth\'s eastern suburbs and the Swan Valley gateway with essential vaping products. We carry the most in-demand brands at everyday prices. Our no-frills approach means customers get genuine value without fuss.',
   },
   {
@@ -1640,7 +1640,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'hqd', 'relx', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/perth-9.jpg'],
     description: 'Cloud Empire in Rockingham is the go-to vape shop for Perth\'s southern coastal suburbs. We serve the Rockingham community with a reliable range of products at competitive prices. Our team is friendly and knowledgeable, making every visit a pleasant experience.',
   },
   {
@@ -1666,7 +1666,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'pod-systems', 'vape-mods', 'accessories', 'coils-tanks'],
     brands: ['vaporesso', 'smok', 'geek-vape', 'nasty-juice', 'voopoo'],
-    photos: [],
+    photos: ['/images/shops/perth-10.jpg'],
     description: 'Vape Culture on Beaufort Street is Mount Lawley\'s premier vaping destination. Our stylish store complements the suburb\'s vibrant cafe and bar scene, offering a premium range of e-liquids and devices for the discerning vaper. We host tasting nights and are active in the local community.',
   },
   {
@@ -1691,7 +1691,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'smok', 'relx'],
-    photos: [],
+    photos: ['/images/shops/adelaide-1.jpg'],
     description: 'Adelaide Vape Lounge in Rundle Mall is South Australia\'s premier vaping destination. Located in the heart of Australia\'s festival city, our flagship store offers an outstanding range of products and expert advice. Extended Thursday and Friday trading hours cater to Adelaide\'s busy retail strip.',
     featured: true,
   },
@@ -1718,7 +1718,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'relx', 'nasty-juice', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/adelaide-2.jpg'],
     description: 'Cloud Nine Glenelg serves Adelaide\'s favourite beachside suburb from its Jetty Road location. We offer a great range of popular vaping products to suit the relaxed coastal lifestyle. Our bright and welcoming store is a local favourite for both regular vapers and curious first-timers.',
   },
   {
@@ -1744,7 +1744,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'pod-systems', 'vape-mods', 'accessories', 'coils-tanks'],
     brands: ['vaporesso', 'uwell', 'lost-vape', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/adelaide-3.jpg'],
     description: 'Vapour Room Norwood on The Parade is Adelaide\'s most stylish vaping destination outside the CBD. Our premium range of e-liquids and devices perfectly complements the sophisticated shopping precinct. Knowledgeable staff and a beautiful store layout make us a standout experience.',
   },
   {
@@ -1769,7 +1769,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'vape-mods', 'coils-tanks', 'pod-systems', 'accessories'],
     brands: ['smok', 'geek-vape', 'voopoo', 'vaporesso', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/adelaide-4.jpg'],
     description: 'The Vape Cellar in Prospect is a hidden gem for Adelaide\'s discerning vaping community. Our Prospect Road store specialises in advanced mods, quality tanks, and a thoughtfully curated e-liquid selection. We\'re a beloved local institution known for expert knowledge and passionate service.',
   },
   {
@@ -1795,7 +1795,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits', 'accessories'],
     brands: ['iget', 'hqd', 'elf-bar', 'gunnpod', 'relx'],
-    photos: [],
+    photos: ['/images/shops/adelaide-5.jpg'],
     description: 'SA Vapes in Modbury caters to Adelaide\'s north-eastern suburbs with a practical and affordable range of vaping products. We stock all the popular brands that our customers love at prices that represent genuine value. Our helpful team is always on hand for advice and support.',
   },
   {
@@ -1821,7 +1821,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'disposable-vapes', 'accessories', 'vape-mods'],
     brands: ['relx', 'vaporesso', 'uwell', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/adelaide-6.jpg'],
     description: 'Fog Junction on Unley Road is a well-regarded vaping shop in the heart of one of Adelaide\'s most desirable shopping strips. We carry a premium selection of pod systems and e-liquids that appeal to the area\'s sophisticated shoppers. Great service and excellent product knowledge set us apart.',
   },
   {
@@ -1846,7 +1846,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'gunnpod', 'elf-bar', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/adelaide-7.jpg'],
     description: 'Steam Adelaide in Port Adelaide brings convenient vaping access to Adelaide\'s historic port district. We stock a reliable range of popular products to serve the local community. Our straightforward shop offers honest service and fair prices to the hardworking people of Port Adelaide.',
   },
   {
@@ -1871,7 +1871,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'hqd', 'relx', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/adelaide-8.jpg'],
     description: 'Puff Stop in Marion serves Adelaide\'s southern suburbs with a convenient and well-stocked vape shop. Close to Westfield Marion, we benefit from strong foot traffic and serve a loyal base of regular customers. We make vaping simple and affordable for everyone in the area.',
   },
   {
@@ -1897,7 +1897,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'relx', 'nasty-juice', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/gold-coast-1.jpg'],
     description: 'Gold Coast Vape Co on Cavill Avenue is the Gold Coast\'s leading vaping store, right in the heart of Surfers Paradise. We cater to the massive tourist trade as well as Gold Coast locals with an extensive product range and extended trading hours. Our buzzing store is as lively as the strip it sits on.',
     featured: true,
   },
@@ -1924,7 +1924,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'vape-mods'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'relx', 'nasty-juice'],
-    photos: [],
+    photos: ['/images/shops/gold-coast-2.jpg'],
     description: 'Cloud Nine Burleigh is the definitive vape shop for Burleigh Heads and the surrounding southern Gold Coast suburbs. We combine great product selection with the unmistakable Burleigh village atmosphere. Surf culture meets vape culture in our relaxed and welcoming store.',
   },
   {
@@ -1949,7 +1949,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['iget', 'hqd', 'elf-bar', 'gunnpod', 'relx'],
-    photos: [],
+    photos: ['/images/shops/gold-coast-3.jpg'],
     description: 'Vapour Beach in Broadbeach is perfectly positioned for the Gold Coast\'s entertainment and casino precinct. We stock a great range of popular vaping products with extended weekend hours to suit the busy Broadbeach lifestyle. Tourists and locals alike rely on us for quality products and fast service.',
   },
   {
@@ -1975,7 +1975,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits', 'accessories'],
     brands: ['iget', 'elf-bar', 'hqd', 'relx', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/gold-coast-4.jpg'],
     description: 'The Vape Shack in Southport is a popular local vape store serving the Gold Coast\'s business and residential hub. We offer a comprehensive range of products at accessible prices. Our helpful team is always ready to assist, whether you\'re a regular or visiting the area for the first time.',
   },
   {
@@ -2000,7 +2000,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'gunnpod', 'relx', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/gold-coast-5.jpg'],
     description: 'Puff Coast in Robina is conveniently located near Robina Town Centre, serving the southern Gold Coast\'s inland suburbs. We offer a no-fuss shopping experience with a solid range of popular vaping products. Our team provides honest and friendly service to every customer.',
   },
   {
@@ -2026,7 +2026,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'relx', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/gold-coast-6.jpg'],
     description: 'Fog Surf in Coolangatta captures the spirit of the Gold Coast\'s most authentic surf town. Our Griffith Street store serves both locals and visitors who appreciate the relaxed southern end of the coast. We stock quality products that suit every budget and vaping style.',
   },
   {
@@ -2051,7 +2051,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'gunnpod', 'elf-bar', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/gold-coast-7.jpg'],
     description: 'Steam Gold in Nerang serves the Gold Coast\'s hinterland and western suburbs with essential vaping products. We stock all the basics at honest prices to keep our local community well-supplied. A simple, friendly shop focused on giving customers what they need without any fuss.',
   },
   {
@@ -2077,7 +2077,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'relx', 'uwell', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/gold-coast-8.jpg'],
     description: 'Coastline Vapes GC in Palm Beach is a popular stop on the southern Gold Coast Highway strip. We serve a loyal base of Palm Beach locals and passers-through with a quality range of vaping products. Friendly service and a breezy beachside atmosphere make us a pleasure to visit.',
   },
   {
@@ -2103,7 +2103,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'smok', 'relx'],
-    photos: [],
+    photos: ['/images/shops/canberra-1.jpg'],
     description: 'Canberra Vape Hub is the nation\'s capital\'s premier vaping destination, situated in the thriving Braddon precinct. Our well-stocked store serves Canberra\'s diverse community of public servants, students and locals with an outstanding range of products. Professional, informed service is our hallmark.',
     featured: true,
   },
@@ -2130,7 +2130,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits', 'accessories'],
     brands: ['iget', 'hqd', 'elf-bar', 'relx', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/canberra-2.jpg'],
     description: 'Cloud Capital in Woden serves Canberra\'s southern districts with a reliable range of vaping products. Conveniently located near the Woden Town Centre, we cater to the area\'s busy working population. Our friendly team makes every visit quick and satisfying.',
   },
   {
@@ -2155,7 +2155,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'coils-tanks'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'relx', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/canberra-3.jpg'],
     description: 'The Vape Room in Belconnen serves Canberra\'s large north-western district with quality vaping products. Close to the Belconnen Town Centre and the University of Canberra, we serve a diverse mix of students, residents and workers. We pride ourselves on helpful service and a well-rounded product range.',
   },
   {
@@ -2181,7 +2181,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['pod-systems', 'e-liquids', 'vape-mods', 'accessories', 'coils-tanks'],
     brands: ['vaporesso', 'uwell', 'lost-vape', 'nasty-juice', 'naked-100'],
-    photos: [],
+    photos: ['/images/shops/canberra-4.jpg'],
     description: 'Vapour ACT in Kingston is Canberra\'s most sophisticated vaping boutique, nestled in the charming Kingston Foreshore precinct. We stock a premium range of devices and e-liquids that appeal to the area\'s discerning residents. Our knowledgeable team brings genuine passion and expertise to every interaction.',
   },
   {
@@ -2206,7 +2206,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'gunnpod', 'elf-bar', 'relx'],
-    photos: [],
+    photos: ['/images/shops/canberra-5.jpg'],
     description: 'Fog Canberra in Tuggeranong serves Canberra\'s southernmost district with a practical range of vaping essentials. We focus on the most popular and affordable products that the Tuggeranong community needs. Our no-nonsense shop provides straightforward service and competitive prices.',
   },
   {
@@ -2231,7 +2231,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'smok', 'relx'],
-    photos: [],
+    photos: ['/images/shops/newcastle-1.jpg'],
     description: 'Newcastle Vape House is the Hunter region\'s leading vaping store, located on the iconic Hunter Street mall. We serve Newcastle\'s diverse population with an extensive range of products from all the top brands. Our experienced team provides the kind of personal service that big-city chains can\'t match.',
   },
   {
@@ -2256,7 +2256,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'hqd', 'elf-bar', 'relx', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/newcastle-2.jpg'],
     description: 'Cloud Harbour in Charlestown serves the southern Lake Macquarie area with quality vaping products at fair prices. Close to Charlestown Square, we enjoy strong foot traffic and serve a loyal customer base from across the suburb and beyond. We stock all the popular brands that our customers consistently come back for.',
   },
   {
@@ -2282,7 +2282,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['e-liquids', 'pod-systems', 'vape-mods', 'accessories', 'coils-tanks'],
     brands: ['vaporesso', 'uwell', 'smok', 'nasty-juice', 'voopoo'],
-    photos: [],
+    photos: ['/images/shops/newcastle-3.jpg'],
     description: 'The Puff Room on Beaumont Street is Hamilton\'s beloved vape shop, perfectly situated on Newcastle\'s most popular dining and bar strip. We offer a premium range of e-liquids and devices that complement an evening out in Hamilton. Our enthusiastic team are always up for a conversation about the latest releases.',
   },
   {
@@ -2307,7 +2307,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'smok', 'relx'],
-    photos: [],
+    photos: ['/images/shops/wollongong-1.jpg'],
     description: 'Wollongong Vape Co is the Illawarra region\'s leading vape shop, located on Crown Street in the heart of the CBD. We serve Wollongong\'s thriving student, worker and local population with an excellent range of vaping products. Our dedicated team provides genuine expertise and great customer service.',
   },
   {
@@ -2332,7 +2332,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'relx', 'hqd', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/wollongong-2.jpg'],
     description: 'Fog Coast in Thirroul serves the beautiful northern Illawarra coastal villages with quality vaping products. Our Lawrence Hargrave Drive store is popular with the local creative and beach community. We offer a handpicked range of products perfectly suited to the relaxed coastal lifestyle.',
   },
   {
@@ -2357,7 +2357,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'smok', 'relx'],
-    photos: [],
+    photos: ['/images/shops/geelong-1.jpg'],
     description: 'Geelong Vape Hub is Victoria\'s second city\'s premier vaping destination. Our central Moorabool Street store serves the Geelong CBD community with a comprehensive range of devices and e-liquids. A friendly, professional team and great product knowledge make us the first choice for Geelong vapers.',
   },
   {
@@ -2382,7 +2382,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'relx', 'hqd', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/geelong-2.jpg'],
     description: 'Cloud Bay in Ocean Grove is the Bellarine Peninsula\'s go-to vape shop, serving the popular coastal holiday town year-round. We stock a broad range of popular products to suit tourists and permanent residents alike. Our team shares the relaxed and welcoming attitude of this beautiful coastal community.',
   },
   {
@@ -2407,7 +2407,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'smok', 'relx'],
-    photos: [],
+    photos: ['/images/shops/hobart-1.jpg'],
     description: 'Hobart Vape Lounge is Tasmania\'s premier vaping destination, situated on Elizabeth Street in the heart of Hobart\'s CBD. We offer a comprehensive range of products from all the leading brands. Our warm and welcoming store reflects the friendly character of Australia\'s most southern capital city.',
   },
   {
@@ -2432,7 +2432,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'relx', 'uwell', 'innokin'],
-    photos: [],
+    photos: ['/images/shops/hobart-2.jpg'],
     description: 'Vapour South on Sandy Bay Road serves Hobart\'s most sought-after residential suburb with a quality range of vaping products. We cater to the University of Tasmania community and Sandy Bay locals alike. Our knowledgeable team provides a welcoming experience in a comfortable neighbourhood setting.',
   },
   {
@@ -2457,7 +2457,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'relx', 'hqd', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/darwin-1.jpg'],
     description: 'Darwin Vape Co on Mitchell Street is the Top End\'s leading vaping destination. Our central Darwin store serves the diverse Northern Territory community with a solid range of popular products. We welcome everyone from backpackers and workers to long-term locals with friendly, efficient service.',
   },
   {
@@ -2482,7 +2482,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'gunnpod', 'elf-bar', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/darwin-2.jpg'],
     description: 'Top End Vapes in Palmerston serves Darwin\'s satellite city with essential vaping products. We keep things simple and accessible for the Palmerston community, stocking the most popular brands at fair prices. Our team is friendly and always happy to help.',
   },
   {
@@ -2507,7 +2507,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'relx', 'smok'],
-    photos: [],
+    photos: ['/images/shops/cairns-1.jpg'],
     description: 'Cairns Vape House is Far North Queensland\'s premier vaping destination. Located on Lake Street in central Cairns, we serve the tropical city\'s residents and vast tourist population with an extensive product range. Our knowledgeable team brings expertise and tropical hospitality to every customer interaction.',
     featured: true,
   },
@@ -2533,7 +2533,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'hqd', 'elf-bar', 'gunnpod', 'relx'],
-    photos: [],
+    photos: ['/images/shops/cairns-2.jpg'],
     description: 'Cloud Tropics in Smithfield serves Cairns\' northern suburbs and the Tablelands gateway with quality vaping products. Conveniently located on the Captain Cook Highway near Smithfield Shopping Centre, we are a popular stop for locals. We stock all the leading brands at competitive prices.',
   },
   {
@@ -2558,7 +2558,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'smok', 'relx'],
-    photos: [],
+    photos: ['/images/shops/townsville-1.jpg'],
     description: 'Townsville Vape Co is North Queensland\'s largest city\'s premier vaping shop, situated on the pedestrianised Flinders Street mall. We serve Townsville\'s diverse community of workers, students and military personnel with a comprehensive range of products. Professional service and expert knowledge are our calling cards.',
   },
   {
@@ -2583,7 +2583,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits'],
     brands: ['iget', 'hqd', 'gunnpod', 'elf-bar', 'aspire'],
-    photos: [],
+    photos: ['/images/shops/townsville-2.jpg'],
     description: 'Fog North in Aitkenvale serves Townsville\'s southern suburbs with a practical range of popular vaping products. We focus on the everyday needs of our local customers, stocking the brands and products they rely on. Our friendly team makes shopping for vapes simple and enjoyable.',
   },
   {
@@ -2609,7 +2609,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'starter-kits'],
     brands: ['iget', 'elf-bar', 'relx', 'nasty-juice', 'uwell'],
-    photos: [],
+    photos: ['/images/shops/sunshine-coast-1.jpg'],
     description: 'Sunshine Vapes in Maroochydore is the Sunshine Coast\'s most popular vaping store, serving the regional commercial hub. We carry a broad range of products to suit the diverse and growing coastal community. Our knowledgeable team provides friendly service with a true Sunshine Coast attitude.',
   },
   {
@@ -2635,7 +2635,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'accessories', 'vape-mods'],
     brands: ['iget', 'elf-bar', 'relx', 'vaporesso', 'nasty-juice'],
-    photos: [],
+    photos: ['/images/shops/sunshine-coast-2.jpg'],
     description: 'Cloud Coast on Hastings Street is Noosa\'s most sophisticated vape shop, befitting one of Australia\'s most glamorous holiday destinations. We stock a premium range of devices and e-liquids that appeal to Noosa\'s discerning visitors and year-round residents. The team brings a relaxed Noosa hospitality to every interaction.',
   },
   {
@@ -2660,7 +2660,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'vape-mods', 'e-liquids', 'accessories'],
     brands: ['iget', 'elf-bar', 'vaporesso', 'smok', 'relx'],
-    photos: [],
+    photos: ['/images/shops/toowoomba-1.jpg'],
     description: 'Toowoomba Vape House is the Garden City\'s leading vaping store, centrally located on Ruthven Street. We serve the Darling Downs community with a comprehensive range of products from all the major brands. Our professional team brings big-city expertise to regional Queensland.',
   },
   {
@@ -2684,7 +2684,7 @@ export const shops: Shop[] = [
     ],
     productTypes: ['disposable-vapes', 'pod-systems', 'e-liquids', 'starter-kits', 'accessories'],
     brands: ['iget', 'hqd', 'gunnpod', 'elf-bar', 'relx'],
-    photos: [],
+    photos: ['/images/shops/toowoomba-2.jpg'],
     description: 'Range Vapes on the northern end of Ruthven Street offers Toowoomba residents a convenient alternative vaping option. We stock the essentials that our customers need at honest everyday prices. A no-fuss, friendly shop that\'s become a reliable part of the local community.',
   },
 ];
